@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="VR 立体视觉：左右眼各有一套视图与投影，头部追踪驱动双视图">
+  <defs>
+    <marker id="st-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#706f67"/></marker>
+  </defs>
+  <text x="40" y="30" font-size="13" font-weight="600" fill="#6d53ff" font-family="PingFang SC,Hiragino Sans GB,sans-serif">VR：左右眼各一套视图，头部追踪驱动双视图</text>
+  <rect x="40" y="96" width="100" height="92" rx="10" fill="#fbfaf4" stroke="#171713" stroke-width="1.5"/>
+  <text x="58" y="176" font-size="11" fill="#706f67" font-family="PingFang SC,Hiragino Sans GB,sans-serif">头显</text>
+  <circle cx="60" cy="140" r="9" fill="#171713"/><circle cx="120" cy="140" r="9" fill="#171713"/>
+  <text x="90" y="128" font-size="10" fill="#706f67" text-anchor="middle" font-family="monospace">L  R</text>
+  <path d="M 60 140 L 470 84 L 470 196 Z" fill="#6d53ff" opacity=".14"/>
+  <path d="M 120 140 L 470 84 L 470 196 Z" fill="#d6ff4d" opacity=".18"/>
+  <text x="250" y="76" font-size="11" fill="#706f67" font-family="PingFang SC,Hiragino Sans GB,sans-serif">左眼 view + projection</text>
+  <text x="250" y="226" font-size="11" fill="#706f67" font-family="PingFang SC,Hiragino Sans GB,sans-serif">右眼 view + projection</text>
+  <circle cx="560" cy="140" r="58" fill="#171713"/>
+  <circle cx="548" cy="130" r="16" fill="#6d53ff"/>
+  <text x="560" y="236" font-size="11" fill="#706f67" text-anchor="middle" font-family="PingFang SC,Hiragino Sans GB,sans-serif">生成的规则空间</text>
+  <path d="M 90 96 C 90 56 150 56 150 92" fill="none" stroke="#ff6b96" stroke-width="2" marker-end="url(#st-arrow)"/>
+  <text x="120" y="52" font-size="11" fill="#ff6b96" text-anchor="middle" font-family="PingFang SC,Hiragino Sans GB,sans-serif">head pose</text>
+  <line x1="638" y1="140" x2="672" y2="140" stroke="#706f67" stroke-width="2" marker-end="url(#st-arrow)"/>
+  <rect x="686" y="96" width="92" height="60" rx="4" fill="#f2f0e8" stroke="#171713"/>
+  <text x="732" y="120" font-size="11" fill="#171713" text-anchor="middle" font-family="PingFang SC,Hiragino Sans GB,sans-serif">左眼视图</text>
+  <rect x="686" y="168" width="92" height="60" rx="4" fill="#f2f0e8" stroke="#171713"/>
+  <text x="732" y="192" font-size="11" fill="#171713" text-anchor="middle" font-family="PingFang SC,Hiragino Sans GB,sans-serif">右眼视图</text>
+  <text x="732" y="262" font-size="11" fill="#706f67" text-anchor="middle" font-family="PingFang SC,Hiragino Sans GB,sans-serif">双眼视差 → 立体</text>
+</svg>

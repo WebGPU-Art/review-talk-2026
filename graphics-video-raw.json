@@ -1,0 +1,3180 @@
+{
+  "dataset": "tiye-bilibili-graphics-related",
+  "creator": {
+    "name": "题叶",
+    "mid": "14227306",
+    "profile": "https://space.bilibili.com/14227306"
+  },
+  "collected_at": "2026-08-13",
+  "scope": "从 2026-08-14 登录态抓取的 454 条完整投稿中，按标题/简介人工筛出的图形学与生成式艺术相关视频；保留页面原文字段。",
+  "collection_notes": [
+    "全量归档见 bilibili-upload-full.json（454 条）。",
+    "分类依据标题与简介人工整理，不代表最终文章分类。",
+    "repository_status 仅表示简介是否明确出现代码仓库链接。"
+  ],
+  "category_names": {
+    "fractal": "分形与迭代几何（Mandelbrot/Julia/四元数/牛顿/Mandelbox/Apollonian/树状分形）",
+    "attractor": "奇异吸引子与动力系统（Lorenz/Chen/Four Wing/Aizawa 等）",
+    "shader-webgpu": "Shader / WebGPU / WebGL / WGSL / Ray Marching",
+    "procedural-pattern": "程序化图案与粒子（万花筒/烟花/球面/默比乌斯/庞加莱圆盘）",
+    "vr-spatial": "VR / 手柄 / 空间交互 / visionOS",
+    "cellular-rule": "元胞自动机与规则生成",
+    "generative-ui": "Generative UI 与创作工具",
+    "geometry-math": "几何与数学可视化（四元数/4D 投影/球极投影）",
+    "framework-demo": "框架与创作工具 demo（Three.js/PixiJS/Triadica/Caterfoil/Protea/Quatrefoil/Phlox）"
+  },
+  "videos": [
+    {
+      "bvid": "BV1eAKB6jEF4",
+      "url": "https://www.bilibili.com/video/BV1eAKB6jEF4/",
+      "title": "Mandelbox 切片探索",
+      "published_at": "2026-07-19 05:04:15",
+      "duration": "03:27",
+      "play": 406,
+      "category": "fractal",
+      "raw_description": "代码 https://github.com/WebGPU-Art/nav-in-cube",
+      "repositories": [
+        {
+          "url": "https://github.com/WebGPU-Art/nav-in-cube",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV13h5m6tEGW",
+      "url": "https://www.bilibili.com/video/BV13h5m6tEGW/",
+      "title": "3D Apollonian Twist",
+      "published_at": "2026-05-13 14:35:23",
+      "duration": "01:07",
+      "play": 426,
+      "category": "fractal",
+      "raw_description": "https://repo.webgpu.art/soluble/?tab=apollonian-twist",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://repo.webgpu.art/soluble/?tab=apollonian-twist",
+          "kind": "demo",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1YX4y1i7wP",
+      "url": "https://www.bilibili.com/video/BV1YX4y1i7wP/",
+      "title": "分形摩天轮 3D 图案",
+      "published_at": "2023-06-22 16:40:52",
+      "duration": "02:09",
+      "play": 2924,
+      "category": "fractal",
+      "raw_description": "bgm: reflected-light-147979 .",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Tu411a79L",
+      "url": "https://www.bilibili.com/video/BV1Tu411a79L/",
+      "title": "3D 谢尔宾斯基三角形缩放",
+      "published_at": "2023-06-19 17:33:56",
+      "duration": "02:30",
+      "play": 1982,
+      "category": "fractal",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Ch411N7Vw",
+      "url": "https://www.bilibili.com/video/BV1Ch411N7Vw/",
+      "title": "立方阵列 3D 图案",
+      "published_at": "2023-06-17 19:35:17",
+      "duration": "01:53",
+      "play": 1061,
+      "category": "fractal",
+      "raw_description": "相关代码 https://github.com/Triadica/soluble/pull/2 .",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/soluble",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1Pc411g7Yv",
+      "url": "https://www.bilibili.com/video/BV1Pc411g7Yv/",
+      "title": "3D 树状分形图案一(小花伞)缩放版",
+      "published_at": "2023-06-11 09:27:10",
+      "duration": "02:02",
+      "play": 633,
+      "category": "fractal",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1ZP411B7oC",
+      "url": "https://www.bilibili.com/video/BV1ZP411B7oC/",
+      "title": "3D 树状分形图案一(小花伞)",
+      "published_at": "2023-06-10 08:39:18",
+      "duration": "01:13",
+      "play": 325,
+      "category": "fractal",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1tV4y1m7cD",
+      "url": "https://www.bilibili.com/video/BV1tV4y1m7cD/",
+      "title": "3D 树状分形图案二(小花伞), 分支4, 仰角0.875, 缩小0.5, 迭代11",
+      "published_at": "2023-06-11 12:10:17",
+      "duration": "02:16",
+      "play": 1791,
+      "category": "fractal",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV12u411Y72x",
+      "url": "https://www.bilibili.com/video/BV12u411Y72x/",
+      "title": "3D 树状分形图案三, 分支4, 迭代11, 仰角0.25, 缩放0.52",
+      "published_at": "2023-06-11 15:11:28",
+      "duration": "02:31",
+      "play": 742,
+      "category": "fractal",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV16M4y1Y7kT",
+      "url": "https://www.bilibili.com/video/BV16M4y1Y7kT/",
+      "title": "3D 树状分形图案四, 分支8, 仰角0.25, 缩放0.42, 迭代7",
+      "published_at": "2023-06-11 16:07:04",
+      "duration": "02:01",
+      "play": 1927,
+      "category": "fractal",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Ug4y1P7Dy",
+      "url": "https://www.bilibili.com/video/BV1Ug4y1P7Dy/",
+      "title": "四元数分形，空中楼阁图案，4K重制",
+      "published_at": "2023-06-23 20:11:22",
+      "duration": "03:56",
+      "play": 6384,
+      "category": "fractal",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1dP411v75k",
+      "url": "https://www.bilibili.com/video/BV1dP411v75k/",
+      "title": "四元数分形，神树图案，4K重制",
+      "published_at": "2023-06-23 19:27:31",
+      "duration": "02:27",
+      "play": 1508,
+      "category": "fractal",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Xh4y117sm",
+      "url": "https://www.bilibili.com/video/BV1Xh4y117sm/",
+      "title": "四元数分形，星舰图案，4K重制",
+      "published_at": "2023-07-18 17:20:26",
+      "duration": "02:30",
+      "play": 1261,
+      "category": "fractal",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1KS4y1D79t",
+      "url": "https://www.bilibili.com/video/BV1KS4y1D79t/",
+      "title": "四元数计算线段分形，三维空间显示，例子1",
+      "published_at": "2022-03-14 06:03:33",
+      "duration": "02:35",
+      "play": 172,
+      "category": "fractal",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1FU4y1d7u4",
+      "url": "https://www.bilibili.com/video/BV1FU4y1d7u4/",
+      "title": "四元数线段分形，三维空间，例2，战舰",
+      "published_at": "2022-03-14 07:29:30",
+      "duration": "03:09",
+      "play": 105,
+      "category": "fractal",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1dS4y1u7hU",
+      "url": "https://www.bilibili.com/video/BV1dS4y1u7hU/",
+      "title": "四元数线段分形，例3，神树",
+      "published_at": "2022-03-14 19:10:41",
+      "duration": "04:29",
+      "play": 121,
+      "category": "fractal",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1uU4y1Z7AF",
+      "url": "https://www.bilibili.com/video/BV1uU4y1Z7AF/",
+      "title": "四元数线段分形，例4，空中楼阁",
+      "published_at": "2022-03-15 13:38:29",
+      "duration": "02:34",
+      "play": 97,
+      "category": "fractal",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1gY411n74Q",
+      "url": "https://www.bilibili.com/video/BV1gY411n74Q/",
+      "title": "四元数线段分形，例5，刺绣菱角",
+      "published_at": "2022-03-15 16:52:47",
+      "duration": "02:06",
+      "play": 93,
+      "category": "fractal",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1XL4y1T7tm",
+      "url": "https://www.bilibili.com/video/BV1XL4y1T7tm/",
+      "title": "四元数线段分形，例6合集，雪后",
+      "published_at": "2022-03-16 08:35:50",
+      "duration": "06:12",
+      "play": 93,
+      "category": "fractal",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1CL411P78f",
+      "url": "https://www.bilibili.com/video/BV1CL411P78f/",
+      "title": "四元数线段分形，例7合集，冰晶",
+      "published_at": "2022-03-16 13:34:41",
+      "duration": "02:57",
+      "play": 92,
+      "category": "fractal",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV14S4y1u7vg",
+      "url": "https://www.bilibili.com/video/BV14S4y1u7vg/",
+      "title": "四元数树状分形，小花伞，晶格，等等...",
+      "published_at": "2022-03-18 12:47:58",
+      "duration": "10:13",
+      "play": 143,
+      "category": "fractal",
+      "raw_description": "https://r.tiye.me/Quatrefoil-GL/play-ruled-surface/",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://r.tiye.me/Quatrefoil-GL/play-ruled-surface/",
+          "kind": "demo",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1vi4y1a7kR",
+      "url": "https://www.bilibili.com/video/BV1vi4y1a7kR/",
+      "title": "Julia 分形缩放",
+      "published_at": "2023-12-20 01:00:00",
+      "duration": "02:41",
+      "play": 2779,
+      "category": "fractal",
+      "raw_description": "基于 https://compute.toys/view/837 生成",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://compute.toys/view/837",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1hu4y1M7j9",
+      "url": "https://www.bilibili.com/video/BV1hu4y1M7j9/",
+      "title": "Mandelbrot 分形缩放",
+      "published_at": "2023-12-17 17:29:39",
+      "duration": "03:54",
+      "play": 8563,
+      "category": "fractal",
+      "raw_description": "使用 https://compute.toys/view/916 生成.\n\n基于原上游代码修改:\nhttps://www.shadertoy.com/view/7tffDj\nhttps://compute.toys/view/677",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://compute.toys/view/916",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://www.shadertoy.com/view/7tffDj",
+          "kind": "shadertoy",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://compute.toys/view/677",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1fZvxeQETT",
+      "url": "https://www.bilibili.com/video/BV1fZvxeQETT/",
+      "title": "牛顿分形 cosh(z)-1 染色",
+      "published_at": "2024-07-31 17:03:43",
+      "duration": "02:52",
+      "play": 595,
+      "category": "fractal",
+      "raw_description": "公式 https://codegolf.stackexchange.com/questions/249439/draw-this-fractal-generated-by-applying-newtons-method-to-coshx-1\n\n代码仓库 https://github.com/WebGPU-Art/soluble",
+      "repositories": [
+        {
+          "url": "https://github.com/WebGPU-Art/soluble",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://codegolf.stackexchange.com/questions/249439/draw-this-fractal-generated-by-applying-newtons-method-to-coshx-1",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1ZciGe7EZw",
+      "url": "https://www.bilibili.com/video/BV1ZciGe7EZw/",
+      "title": "牛顿分形 z^5*sin(z)-1 素材",
+      "published_at": "2024-08-02 18:33:41",
+      "duration": "01:08",
+      "play": 2227,
+      "category": "fractal",
+      "raw_description": "p(z) = z^5*sin(z) - 1\n\nhttps://en.wikipedia.org/wiki/Newton_fractal\n\nhttps://webgpu.art/soluble/?tab=newton",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Newton_fractal",
+          "kind": "documentation",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://webgpu.art/soluble/?tab=newton",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1apYXeyEV9",
+      "url": "https://www.bilibili.com/video/BV1apYXeyEV9/",
+      "title": "牛顿分形 cosh(z) + cos(z) - 1 素材",
+      "published_at": "2024-08-11 13:21:34",
+      "duration": "03:20",
+      "play": 888,
+      "category": "fractal",
+      "raw_description": "cosh(z) + cos(z) - 1",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV15FP7erEok",
+      "url": "https://www.bilibili.com/video/BV15FP7erEok/",
+      "title": "Hopf 纤维丛图案",
+      "published_at": "2025-02-26 14:18:56",
+      "duration": "01:23",
+      "play": 251,
+      "category": "fractal",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1inXUYMEW6",
+      "url": "https://www.bilibili.com/video/BV1inXUYMEW6/",
+      "title": "Hopf 纤维丛图案其二",
+      "published_at": "2025-02-28 18:42:32",
+      "duration": "01:25",
+      "play": 121,
+      "category": "fractal",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Pz4y1p7Vs",
+      "url": "https://www.bilibili.com/video/BV1Pz4y1p7Vs/",
+      "title": "操作花絮，仿Hopf纤维丛",
+      "published_at": "2023-06-24 15:46:46",
+      "duration": "03:07",
+      "play": 676,
+      "category": "fractal",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1sV4y1y7gd",
+      "url": "https://www.bilibili.com/video/BV1sV4y1y7gd/",
+      "title": "仿Hopf纤维丛，4K重制",
+      "published_at": "2023-06-24 15:50:04",
+      "duration": "03:56",
+      "play": 927,
+      "category": "fractal",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV18L411p7x1",
+      "url": "https://www.bilibili.com/video/BV18L411p7x1/",
+      "title": "仿 Hopf 纤维丛生成 3D 图形",
+      "published_at": "2021-07-02 10:10:24",
+      "duration": "23:00",
+      "play": 821,
+      "category": "fractal",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1qq4y1o7uK",
+      "url": "https://www.bilibili.com/video/BV1qq4y1o7uK/",
+      "title": "仿 Hyperbolic Helicoid 的美丽图形",
+      "published_at": "2021-09-25 16:57:59",
+      "duration": "05:08",
+      "play": 406,
+      "category": "fractal",
+      "raw_description": "参考资料:\n\nThe Girl with the Hyperbolic Helicoid Tattoo - Numberphile  https://www.youtube.com/watch?v=0e5vzTsLh2s\nhttps://roice3-gplus.blogspot.com/2015/11/helicoid-in-h3.html\n\nDemo 体验地址(需要 Pad 触摸屏才能操作): \nhttp://r.quamolit.org/quatrefoil.calcit/",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://www.youtube.com/watch?v=0e5vzTsLh2s",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://roice3-gplus.blogspot.com/2015/11/helicoid-in-h3.html",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1oxANe3ESK",
+      "url": "https://www.bilibili.com/video/BV1oxANe3ESK/",
+      "title": "Hyperbolic Helicoid 动效(还是有点晃)",
+      "published_at": "2025-02-15 07:52:03",
+      "duration": "01:03",
+      "play": 144,
+      "category": "fractal",
+      "raw_description": "参考资料\nhttps://mathworld.wolfram.com/HyperbolicHelicoid.html\nhttps://gist.github.com/Dan-Piker/f7d790b3967d41bff8b0291f4cf7bd9e\nhttps://www.desmos.com/3d/gl6fnutnck",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://mathworld.wolfram.com/HyperbolicHelicoid.html",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://www.desmos.com/3d/gl6fnutnck",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Gx3Qz2Ezg",
+      "url": "https://www.bilibili.com/video/BV1Gx3Qz2Ezg/",
+      "title": "Bifurcation 细节展示",
+      "published_at": "2025-07-05 03:45:05",
+      "duration": "04:32",
+      "play": 380,
+      "category": "fractal",
+      "raw_description": "3D Bifurcation 直接展示. 单眼视角有点晃.",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1pX4y1u7j6",
+      "url": "https://www.bilibili.com/video/BV1pX4y1u7j6/",
+      "title": "双平衡三进制的图形演示补充",
+      "published_at": "2020-12-18 07:49:32",
+      "duration": "06:21",
+      "play": 1102,
+      "category": "fractal",
+      "raw_description": "介绍文档 https://segmentfault.com/a/1190000038478182\n演示程序 https://github.com/dual-balanced-ternary/grids-playground",
+      "repositories": [
+        {
+          "url": "https://github.com/dual-balanced-ternary/grids-playground",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://segmentfault.com/a/1190000038478182",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1ck4y1H7NH",
+      "url": "https://www.bilibili.com/video/BV1ck4y1H7NH/",
+      "title": "Lorenz 奇异吸引子图案",
+      "published_at": "2023-06-14 17:49:52",
+      "duration": "02:04",
+      "play": 29435,
+      "category": "attractor",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1ah4y197k1",
+      "url": "https://www.bilibili.com/video/BV1ah4y197k1/",
+      "title": "Lorenz Attractor 演示",
+      "published_at": "2023-06-04 15:21:18",
+      "duration": "04:12",
+      "play": 2039,
+      "category": "attractor",
+      "raw_description": "背景音乐 https://pixabay.com/zh/music/reflected-light-147979/\n生成工具 https://github.com/Triadica/protea",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/protea",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://pixabay.com/zh/music/reflected-light-147979/",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1Uo4y1G79X",
+      "url": "https://www.bilibili.com/video/BV1Uo4y1G79X/",
+      "title": "Four Wing 奇异吸引子图案",
+      "published_at": "2023-05-21 13:02:58",
+      "duration": "01:46",
+      "play": 9386,
+      "category": "attractor",
+      "raw_description": "https://www.dynamicmath.xyz/calculus/velfields/Wang-Sun/",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://www.dynamicmath.xyz/calculus/velfields/Wang-Sun/",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1yV4y1U7jH",
+      "url": "https://www.bilibili.com/video/BV1yV4y1U7jH/",
+      "title": "Four Wing 奇异吸引子线条",
+      "published_at": "2023-06-04 09:47:42",
+      "duration": "13:20",
+      "play": 1872,
+      "category": "attractor",
+      "raw_description": "背景音乐 https://pixabay.com/zh/music/reflected-light-147979/",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://pixabay.com/zh/music/reflected-light-147979/",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV19k4y1H7Wd",
+      "url": "https://www.bilibili.com/video/BV19k4y1H7Wd/",
+      "title": "Four Wing Attractor 演示",
+      "published_at": "2023-06-04 14:27:32",
+      "duration": "07:07",
+      "play": 807,
+      "category": "attractor",
+      "raw_description": "背景音乐 https://pixabay.com/zh/music/reflected-light-147979/\n吸引子 https://www.scielo.br/j/bjp/a/PZsxkWyBdyDpS3sHTQVwKZq/?lang=en",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://pixabay.com/zh/music/reflected-light-147979/",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://www.scielo.br/j/bjp/a/PZsxkWyBdyDpS3sHTQVwKZq/?lang=en",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1CaNDeQETC",
+      "url": "https://www.bilibili.com/video/BV1CaNDeQETC/",
+      "title": "Fourwing 吸引子近距离案例（视野晃动）",
+      "published_at": "2025-02-09 17:01:05",
+      "duration": "02:02",
+      "play": 273,
+      "category": "attractor",
+      "raw_description": "下盘不稳。。。",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1he411J7aN",
+      "url": "https://www.bilibili.com/video/BV1he411J7aN/",
+      "title": "Chen 奇异吸引子图案",
+      "published_at": "2024-01-28 14:16:16",
+      "duration": "04:40",
+      "play": 6826,
+      "category": "attractor",
+      "raw_description": "https://webgpu.art/protea/?tab=chen\nhttps://www.dynamicmath.xyz/strange-attractors/",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/protea/?tab=chen",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://www.dynamicmath.xyz/strange-attractors/",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Qj411v7dQ",
+      "url": "https://www.bilibili.com/video/BV1Qj411v7dQ/",
+      "title": "Aizawa 奇异吸引子图案",
+      "published_at": "2023-10-22 05:03:45",
+      "duration": "02:42",
+      "play": 2411,
+      "category": "attractor",
+      "raw_description": "参考 https://www.youtube.com/watch?v=wFpQ0fiMGeI",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://www.youtube.com/watch?v=wFpQ0fiMGeI",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV13D421A7p9",
+      "url": "https://www.bilibili.com/video/BV13D421A7p9/",
+      "title": "Burke Shaw Attractor 素材",
+      "published_at": "2024-05-10 16:28:49",
+      "duration": "00:56",
+      "play": 254,
+      "category": "attractor",
+      "raw_description": "https://webgpu.art/protea/?tab=burke-shaw\n\n公式来源 https://makersplace.com/chaoticatmospheres/gallery/created/strange-attractors",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/protea/?tab=burke-shaw",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://makersplace.com/chaoticatmospheres/gallery/created/strange-attractors",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1PS411c7UW",
+      "url": "https://www.bilibili.com/video/BV1PS411c7UW/",
+      "title": "Halvorsen Attractor 素材(固定视角)",
+      "published_at": "2024-05-10 15:27:38",
+      "duration": "00:45",
+      "play": 205,
+      "category": "attractor",
+      "raw_description": "https://webgpu.art/protea/?tab=halvorsen\n\n需要手柄操作.",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/protea/?tab=halvorsen",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Sf42127UH",
+      "url": "https://www.bilibili.com/video/BV1Sf42127UH/",
+      "title": "Dequan Li Attractor(固定视角 demo)",
+      "published_at": "2024-05-10 13:45:16",
+      "duration": "01:29",
+      "play": 212,
+      "category": "attractor",
+      "raw_description": "https://webgpu.art/protea/?tab=dequanli\n\n需要手柄连上才能切换视角.\n\n迭代公式参考了 https://gist.github.com/gcalmettes/b470179e1707700463d236525a0c3613#file-index-html-L202 .",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/protea/?tab=dequanli",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1ki421d7Mf",
+      "url": "https://www.bilibili.com/video/BV1ki421d7Mf/",
+      "title": "仿 Den Tsucs 奇异吸引子图案",
+      "published_at": "2024-03-10 15:34:55",
+      "duration": "02:29",
+      "play": 787,
+      "category": "attractor",
+      "raw_description": "基于 https://paulbourke.net/fractals/tsucs/ , 但生成结果有一些差别, 不精确.",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://paulbourke.net/fractals/tsucs/",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1TC4y1H7Co",
+      "url": "https://www.bilibili.com/video/BV1TC4y1H7Co/",
+      "title": "基于 Protea WebGPU 绘制吸引子代码补充说明",
+      "published_at": "2023-10-29 07:58:27",
+      "duration": "39:44",
+      "play": 427,
+      "category": "attractor",
+      "raw_description": "https://github.com/Triadica\nhttps://webgpu.github.io/webgpu-samples/",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.github.io/webgpu-samples/",
+          "kind": "documentation",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1mi4Se1E8s",
+      "url": "https://www.bilibili.com/video/BV1mi4Se1E8s/",
+      "title": "Render Lorenz attractor in VR",
+      "published_at": "2024-09-15 13:39:35",
+      "duration": "09:27",
+      "play": 304,
+      "category": "attractor",
+      "raw_description": "演示代码 https://github.com/Triadica/immersive-triangle/\nLowLevelMesh https://developer.apple.com/documentation/realitykit/lowlevelmesh",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/immersive-triangle",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://developer.apple.com/documentation/realitykit/lowlevelmesh",
+          "kind": "documentation",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1Uw411d79p",
+      "url": "https://www.bilibili.com/video/BV1Uw411d79p/",
+      "title": "Quatrefoil 演示 Lorenz attractor (洛伦茨吸引子)",
+      "published_at": "2021-07-16 09:08:15",
+      "duration": "11:32",
+      "play": 607,
+      "category": "attractor",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1gm411m7Em",
+      "url": "https://www.bilibili.com/video/BV1gm411m7Em/",
+      "title": "一些 Orbits 图案",
+      "published_at": "2024-04-26 13:24:27",
+      "duration": "00:58",
+      "play": 248,
+      "category": "attractor",
+      "raw_description": "模仿国外大佬的 Orbits 公式图案 https://webgpu.art/protea/?tab=orbits2",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/protea/?tab=orbits2",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1KdReBLEpj",
+      "url": "https://www.bilibili.com/video/BV1KdReBLEpj/",
+      "title": "Ray Marching 大法好!",
+      "published_at": "2026-05-04 09:27:36",
+      "duration": "26:41",
+      "play": 598,
+      "category": "shader-webgpu",
+      "raw_description": "代码 https://github.com/Triadica/vr-dive/tree/greddysnake",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/vr-dive/tree/greddysnake",
+          "kind": "github_branch",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1htGH62EiV",
+      "url": "https://www.bilibili.com/video/BV1htGH62EiV/",
+      "title": "VR RayMarching 更多图案",
+      "published_at": "2026-05-24 14:07:40",
+      "duration": "32:15",
+      "play": 444,
+      "category": "shader-webgpu",
+      "raw_description": "- 代码分支 https://github.com/ShapeShading/vr-dive/tree/greddysnake \n- ShaderToy https://www.shadertoy.com/",
+      "repositories": [
+        {
+          "url": "https://github.com/ShapeShading/vr-dive/tree/greddysnake",
+          "kind": "github_branch",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://www.shadertoy.com/",
+          "kind": "shadertoy",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV14s4y1p7Ts",
+      "url": "https://www.bilibili.com/video/BV14s4y1p7Ts/",
+      "title": "WGSL Shadertoy 小工具展示",
+      "published_at": "2023-03-19 09:45:28",
+      "duration": "14:59",
+      "play": 1515,
+      "category": "shader-webgpu",
+      "raw_description": "工具页面 https://r.tiye.me/Triadica/wgsl-shadertoy/\n参考渲染代码 https://alain.xyz/blog/raw-webgpu\nChrome Canary 开启 WebGPU 功能 https://developer.chrome.com/docs/web-platform/webgpu/#use",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://r.tiye.me/Triadica/wgsl-shadertoy/",
+          "kind": "demo",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://alain.xyz/blog/raw-webgpu",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://developer.chrome.com/docs/web-platform/webgpu/#use",
+          "kind": "documentation",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1jX4y1k7PU",
+      "url": "https://www.bilibili.com/video/BV1jX4y1k7PU/",
+      "title": "Triadica 开发记录： WGSL Shadertoy 更新，Lagopus 介绍",
+      "published_at": "2023-04-02 10:09:23",
+      "duration": "16:36",
+      "play": 658,
+      "category": "shader-webgpu",
+      "raw_description": "WebGPU from WebGL https://webgpufundamentals.org/webgpu/lessons/webgpu-from-webgl.html\nLagopus https://github.com/Triadica/lagopus.ts/\nWebGPU https://www.w3.org/TR/webgpu/\nRaw GPU https://alain.xyz/blog/raw-webgpu\nWGSL Shadertoy https://r.tiye.me/Triadica",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/lagopus.ts",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-from-webgl.html",
+          "kind": "documentation",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://www.w3.org/TR/webgpu/",
+          "kind": "documentation",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://alain.xyz/blog/raw-webgpu",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://r.tiye.me/Triadica",
+          "kind": "demo",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV18s4y1Q7Bm",
+      "url": "https://www.bilibili.com/video/BV18s4y1Q7Bm/",
+      "title": "WebGPU 新闻汇编 2023-05",
+      "published_at": "2023-05-13 14:20:44",
+      "duration": "29:39",
+      "play": 3570,
+      "category": "shader-webgpu",
+      "raw_description": "Google IO https://twitter.com/Ta_nush/status/1656670709119328257\nCompute toys demo https://twitter.com/wrightwrighter/status/1654062685107961858\n... https://twitter.com/Michael_Moroz_/status/1656841157702299648\n... https://twitter.com/Michael_Moroz_/statu",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://twitter.com/Ta_nush/status/1656670709119328257",
+          "kind": "social_post",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://twitter.com/wrightwrighter/status/1654062685107961858",
+          "kind": "social_post",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://twitter.com/Michael_Moroz_/status/1656841157702299648",
+          "kind": "social_post",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://twitter.com/Michael_Moroz_/statu",
+          "kind": "social_post",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1rQ4y1g7pT",
+      "url": "https://www.bilibili.com/video/BV1rQ4y1g7pT/",
+      "title": "关于 compute.toys 用法的记录和介绍",
+      "published_at": "2023-12-17 14:39:39",
+      "duration": "29:05",
+      "play": 2549,
+      "category": "shader-webgpu",
+      "raw_description": "帮助 https://gist.github.com/tiye/746ac3b9defc092361a863140a014c2d/\n示例 https://compute.toys/view/910",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://compute.toys/view/910",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV13YtUeXEmw",
+      "url": "https://www.bilibili.com/video/BV13YtUeXEmw/",
+      "title": "WebGPU Compute Shader 新手教程(机翻校对)",
+      "published_at": "2024-09-22 05:32:37",
+      "duration": "20:01",
+      "play": 1755,
+      "category": "shader-webgpu",
+      "raw_description": "英文版 https://www.youtube.com/watch?v=47bgA5TQwmc",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://www.youtube.com/watch?v=47bgA5TQwmc",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1FTHxeDEjS",
+      "url": "https://www.bilibili.com/video/BV1FTHxeDEjS/",
+      "title": "两分钟解释 React Native WebGPU",
+      "published_at": "2024-09-03 16:13:24",
+      "duration": "01:25",
+      "play": 460,
+      "category": "shader-webgpu",
+      "raw_description": "https://www.youtube.com/watch?v=DQrO2LFnrOw\n喜欢视频可以去给原作者点赞 https://x.com/kacperkapusciak/status/1830984267113087205",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://www.youtube.com/watch?v=DQrO2LFnrOw",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://x.com/kacperkapusciak/status/1830984267113087205",
+          "kind": "social_post",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1v3NS62EPN",
+      "url": "https://www.bilibili.com/video/BV1v3NS62EPN/",
+      "title": "一些三维空间中的精度不足",
+      "published_at": "2026-07-13 16:20:16",
+      "duration": "03:14",
+      "play": 1624,
+      "category": "shader-webgpu",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1uusGzAEX2",
+      "url": "https://www.bilibili.com/video/BV1uusGzAEX2/",
+      "title": "台风眼花纹的球",
+      "published_at": "2025-10-23 14:45:19",
+      "duration": "01:01",
+      "play": 572,
+      "category": "shader-webgpu",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1MrdfBRECk",
+      "url": "https://www.bilibili.com/video/BV1MrdfBRECk/",
+      "title": "多面体镜面反射图案",
+      "published_at": "2026-04-19 14:35:19",
+      "duration": "02:32",
+      "play": 587,
+      "category": "shader-webgpu",
+      "raw_description": "https://repo.webgpu.art/soluble/?tab=tetrahedron-mirror",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://repo.webgpu.art/soluble/?tab=tetrahedron-mirror",
+          "kind": "demo",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1hCovBFEjR",
+      "url": "https://www.bilibili.com/video/BV1hCovBFEjR/",
+      "title": "多面体镜面反射图案二",
+      "published_at": "2026-04-26 14:00:05",
+      "duration": "02:18",
+      "play": 346,
+      "category": "shader-webgpu",
+      "raw_description": "https://repo.webgpu.art/soluble/?tab=crystal-refraction\n\nhttps://github.com/WebGPU-Art/soluble/",
+      "repositories": [
+        {
+          "url": "https://github.com/WebGPU-Art/soluble",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://repo.webgpu.art/soluble/?tab=crystal-refraction",
+          "kind": "demo",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV12hyWBsEEJ",
+      "url": "https://www.bilibili.com/video/BV12hyWBsEEJ/",
+      "title": "用 Shader 做桌面背景动画的尝试",
+      "published_at": "2025-10-29 15:06:15",
+      "duration": "09:18",
+      "play": 1754,
+      "category": "shader-webgpu",
+      "raw_description": "源码 https://github.com/Triadica/shader-bg/tree/0.0.1\n\n目前实现比较粗糙, 会写代码的可以耍耍.",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/shader-bg/tree/0.0.1",
+          "kind": "github_branch",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV19iCtBCEaq",
+      "url": "https://www.bilibili.com/video/BV19iCtBCEaq/",
+      "title": "shader-bg 开发记录 11-13",
+      "published_at": "2025-11-13 14:27:01",
+      "duration": "12:47",
+      "play": 629,
+      "category": "shader-webgpu",
+      "raw_description": "代码 https://github.com/Triadica/shader-bg/tree/0.0.2\n主要功能: 移植了更多个 shadertoy 艺术家作品, 增加了自动截图功能用于静态背景和卡片预览",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/shader-bg/tree/0.0.2",
+          "kind": "github_branch",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1ae2HBaEn3",
+      "url": "https://www.bilibili.com/video/BV1ae2HBaEn3/",
+      "title": "shader bg 项目阶段收尾",
+      "published_at": "2025-12-06 04:37:37",
+      "duration": "06:23",
+      "play": 965,
+      "category": "shader-webgpu",
+      "raw_description": "站点地址 https://shader-bg.tiye.me/",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://shader-bg.tiye.me/",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1XY4y1G7yK",
+      "url": "https://www.bilibili.com/video/BV1XY4y1G7yK/",
+      "title": "Shader 实现万花筒（重复多，建议拖进度条浏览",
+      "published_at": "2022-06-13 10:56:43",
+      "duration": "08:19",
+      "play": 244,
+      "category": "shader-webgpu",
+      "raw_description": "也就背景图用到一些原神图案。。： \n演示工具的地址https://r.tiye.me/Phlox-GL/shader-kneading/?image=input",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://r.tiye.me/Phlox-GL/shader-kneading/?image=input",
+          "kind": "demo",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1eZ4y1i78c",
+      "url": "https://www.bilibili.com/video/BV1eZ4y1i78c/",
+      "title": "shader 万花筒实现原理介绍",
+      "published_at": "2022-06-24 09:09:32",
+      "duration": "18:31",
+      "play": 2008,
+      "category": "shader-webgpu",
+      "raw_description": "工具地址 http://r.tiye.me/Phlox-GL/shader-kaleidoscope/ 。",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1iZ4y1h7xM",
+      "url": "https://www.bilibili.com/video/BV1iZ4y1h7xM/",
+      "title": "演示一份很新手的 WebGL Shader 代码",
+      "published_at": "2022-05-07 12:11:28",
+      "duration": "10:59",
+      "play": 489,
+      "category": "shader-webgpu",
+      "raw_description": "代码 https://github.com/minimal-xyz/minimal-webgl-shader\n\n运行 http://r.tiye.me/minimal-xyz/minimal-webgl-shader/",
+      "repositories": [
+        {
+          "url": "https://github.com/minimal-xyz/minimal-webgl-shader",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1Rr4y1g7V8",
+      "url": "https://www.bilibili.com/video/BV1Rr4y1g7V8/",
+      "title": "shader 孔明灯（模仿 teamlab）",
+      "published_at": "2022-06-30 10:28:50",
+      "duration": "02:16",
+      "play": 194,
+      "category": "shader-webgpu",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1t24y1g7fv",
+      "url": "https://www.bilibili.com/video/BV1t24y1g7fv/",
+      "title": "由 Zed 编辑器 GPU 渲染介绍展开",
+      "published_at": "2023-03-12 05:14:42",
+      "duration": "29:16",
+      "play": 19242,
+      "category": "shader-webgpu",
+      "raw_description": "文章\n\n- 利用 Rust 和 GPU 以 120 FPS 的速度呈现用户界面 https://zed.dev/blog/videogame\n\nCSS\n\n- Chrome 中的 GPU 加速合成 https://www.chromium.org/developers/design-documents/gpu-accelerated-compositing-in-chrome/\n- Auto-Sizing Columns in CSS Grid: `auto-fill` vs `auto-fit` http",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://zed.dev/blog/videogame",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://www.chromium.org/developers/design-documents/gpu-accelerated-compositing-in-chrome/",
+          "kind": "documentation",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1uR4y1c78o",
+      "url": "https://www.bilibili.com/video/BV1uR4y1c78o/",
+      "title": "Three.js Tutorial on Shaders (beginners)",
+      "published_at": "2022-03-19 18:43:38",
+      "duration": "12:44",
+      "play": 370,
+      "category": "shader-webgpu",
+      "raw_description": "https://www.youtube.com/watch?v=C8Cuwq1eqDw\nThree.js Tutorial on Shaders (beginners)\n\n搬运 https://www.youtube.com/watch?v=C8Cuwq1eqDw\n作者 SimonDev",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://www.youtube.com/watch?v=C8Cuwq1eqDw",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV174421D7o4",
+      "url": "https://www.bilibili.com/video/BV174421D7o4/",
+      "title": "Use.GPU - Declarative_Reactive 3D Graphics by Steven Wittens(机翻校对)",
+      "published_at": "2024-07-06 13:42:32",
+      "duration": "67:37",
+      "play": 383,
+      "category": "shader-webgpu",
+      "raw_description": "转载自 https://www.youtube.com/watch?v=TAQ7yBLRZ3U",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://www.youtube.com/watch?v=TAQ7yBLRZ3U",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV12x4y1n7s6",
+      "url": "https://www.bilibili.com/video/BV12x4y1n7s6/",
+      "title": "(another variant)Shader Art Coding Introduction",
+      "published_at": "2024-05-26 05:06:02",
+      "duration": "00:45",
+      "play": 329,
+      "category": "shader-webgpu",
+      "raw_description": "https://www.shadertoy.com/view/lXd3zS (基于另一个 shader fork, 修改了一些时间参数, 风格基本一致)",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://www.shadertoy.com/view/lXd3zS",
+          "kind": "shadertoy",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1vG4y1v7y2",
+      "url": "https://www.bilibili.com/video/BV1vG4y1v7y2/",
+      "title": "乞巧节 WebGL 花艺",
+      "published_at": "2022-08-04 12:50:59",
+      "duration": "13:23",
+      "play": 380,
+      "category": "shader-webgpu",
+      "raw_description": "https://r.tiye.me/Triadica/triadica-space/?effect=off&tab=rose&hide-tabs=true",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://r.tiye.me/Triadica/triadica-space/?effect=off&tab=rose&hide-tabs=true",
+          "kind": "demo",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Fy5FzWENG",
+      "url": "https://www.bilibili.com/video/BV1Fy5FzWENG/",
+      "title": "Game On(React Native Skia 更新)",
+      "published_at": "2025-05-11 01:00:00",
+      "duration": "37:02",
+      "play": 278,
+      "category": "shader-webgpu",
+      "raw_description": "https://www.youtube.com/watch?v=t9t-VXwIc4I\nYouTube 自动中文字幕加校对.\n\nhttps://gist.github.com/tiye/7d614825dbd8d81300103ff48bce1ffa",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://www.youtube.com/watch?v=t9t-VXwIc4I",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1eM4m1z7BL",
+      "url": "https://www.bilibili.com/video/BV1eM4m1z7BL/",
+      "title": "万花筒菱形反射试验",
+      "published_at": "2024-06-01 03:59:56",
+      "duration": "01:26",
+      "play": 1479,
+      "category": "procedural-pattern",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1fS411N71d",
+      "url": "https://www.bilibili.com/video/BV1fS411N71d/",
+      "title": "万花筒小角度试验",
+      "published_at": "2024-05-31 15:13:49",
+      "duration": "01:10",
+      "play": 428,
+      "category": "procedural-pattern",
+      "raw_description": "灵感来源 https://www.bilibili.com/video/BV1kn4y1R7oC/?spm_id_from=333.880.my_history.page.click&vd_source=856977e0dfd83a275bdad8d030c9115d",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://www.bilibili.com/video/BV1kn4y1R7oC/?spm_id_from=333.880.my_history.page.click&vd_source=856977e0dfd83a275bdad8d030c9115d",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV17M4m1d7Er",
+      "url": "https://www.bilibili.com/video/BV17M4m1d7Er/",
+      "title": "六边形万花筒涟漪",
+      "published_at": "2024-05-05 05:23:02",
+      "duration": "02:24",
+      "play": 286,
+      "category": "procedural-pattern",
+      "raw_description": "https://webgpu.art/soluble/?tab=ripple&hide-tabs=true&interval=0",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/soluble/?tab=ripple&hide-tabs=true&interval=0",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1aD421P7yT",
+      "url": "https://www.bilibili.com/video/BV1aD421P7yT/",
+      "title": "五边形万花筒流动",
+      "published_at": "2024-05-04 04:57:23",
+      "duration": "02:07",
+      "play": 257,
+      "category": "procedural-pattern",
+      "raw_description": "https://webgpu.art/soluble/?tab=clocking&hide-tabs=true&interval=0",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/soluble/?tab=clocking&hide-tabs=true&interval=0",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1em411U71y",
+      "url": "https://www.bilibili.com/video/BV1em411U71y/",
+      "title": "七边形万花筒图案",
+      "published_at": "2024-04-17 18:07:14",
+      "duration": "04:10",
+      "play": 256,
+      "category": "procedural-pattern",
+      "raw_description": "相关代码 https://github.com/Triadica/soluble/pull/13/files\n\n手柄操作方法同上一个视频. 部分图片来着 Pinterest.",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/soluble",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1Dm421L7M4",
+      "url": "https://www.bilibili.com/video/BV1Dm421L7M4/",
+      "title": "五边形万花筒",
+      "published_at": "2024-04-13 13:06:42",
+      "duration": "03:55",
+      "play": 286,
+      "category": "procedural-pattern",
+      "raw_description": "预览地址 https://webgpu.art/soluble/?tab=kaleidoscope&interval=0&hide-tabs=true\n性能较差.\n需要手柄操作:\nface1 切换模式\nface2 切换粗细\n各种方向键改变位置\n\n\n代码实现 https://github.com/Triadica/soluble/pull/12",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/soluble",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/soluble/?tab=kaleidoscope&interval=0&hide-tabs=true",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1Zb421v7JL",
+      "url": "https://www.bilibili.com/video/BV1Zb421v7JL/",
+      "title": "镜面图案(但是个 Bug)",
+      "published_at": "2024-05-27 17:07:43",
+      "duration": "00:51",
+      "play": 261,
+      "category": "procedural-pattern",
+      "raw_description": "本来想模拟镜面来着. 结果 bug 挺好看的... copilot 生成的代码, 但是取错了顶点....",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Yi421e7RQ",
+      "url": "https://www.bilibili.com/video/BV1Yi421e7RQ/",
+      "title": "球面反射素材(8+1)",
+      "published_at": "2024-06-25 17:38:40",
+      "duration": "02:06",
+      "play": 315,
+      "category": "procedural-pattern",
+      "raw_description": "Online DEMO https://webgpu.art/soluble/?tab=sphere-mirror",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/soluble/?tab=sphere-mirror",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1qrmzYNEts",
+      "url": "https://www.bilibili.com/video/BV1qrmzYNEts/",
+      "title": "菱形十二面体镜面素材",
+      "published_at": "2024-11-10 12:27:44",
+      "duration": "02:02",
+      "play": 498,
+      "category": "procedural-pattern",
+      "raw_description": "https://webgpu.art/soluble/?tab=rhombic-mirror",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/soluble/?tab=rhombic-mirror",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1XqUjYaEUm",
+      "url": "https://www.bilibili.com/video/BV1XqUjYaEUm/",
+      "title": "塑料雪花素材",
+      "published_at": "2024-11-17 17:13:01",
+      "duration": "01:27",
+      "play": 212,
+      "category": "procedural-pattern",
+      "raw_description": "https://webgpu.art/lutra-crafts/?tab=snowing",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/lutra-crafts/?tab=snowing",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1sepQzhEU2",
+      "url": "https://www.bilibili.com/video/BV1sepQzhEU2/",
+      "title": "花环",
+      "published_at": "2025-09-20 03:07:52",
+      "duration": "01:29",
+      "play": 405,
+      "category": "procedural-pattern",
+      "raw_description": "可惜没能处理好性能问题, 一段时间就会自动退出 immersive scene 导致没法从正常角度完整录一遍,, 只能用两个录的片段先拼起来.",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1iap8zpEUq",
+      "url": "https://www.bilibili.com/video/BV1iap8zpEUq/",
+      "title": "魔力弹珠",
+      "published_at": "2025-09-17 15:02:38",
+      "duration": "02:24",
+      "play": 404,
+      "category": "procedural-pattern",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1rnQ5YjE76",
+      "url": "https://www.bilibili.com/video/BV1rnQ5YjE76/",
+      "title": "冷焰火",
+      "published_at": "2025-03-12 12:00:00",
+      "duration": "00:32",
+      "play": 191,
+      "category": "procedural-pattern",
+      "raw_description": "试验....",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1rhAsezEY4",
+      "url": "https://www.bilibili.com/video/BV1rhAsezEY4/",
+      "title": "放烟花",
+      "published_at": "2025-02-20 17:44:16",
+      "duration": "04:06",
+      "play": 757,
+      "category": "procedural-pattern",
+      "raw_description": "(部分镜头有点晃)",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV15k4y1K7EM",
+      "url": "https://www.bilibili.com/video/BV15k4y1K7EM/",
+      "title": "二次炸裂烟花图案试验",
+      "published_at": "2023-07-06 16:06:25",
+      "duration": "01:29",
+      "play": 590,
+      "category": "procedural-pattern",
+      "raw_description": "webgpu compute shader 试验",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1CV4y1h7AQ",
+      "url": "https://www.bilibili.com/video/BV1CV4y1h7AQ/",
+      "title": "烟花图案试验4K重制",
+      "published_at": "2023-06-29 18:00:40",
+      "duration": "01:36",
+      "play": 561,
+      "category": "procedural-pattern",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1dXKLe5EkG",
+      "url": "https://www.bilibili.com/video/BV1dXKLe5EkG/",
+      "title": "赛博打铁花(视野较晃)",
+      "published_at": "2025-02-12 12:49:17",
+      "duration": "01:14",
+      "play": 387,
+      "category": "procedural-pattern",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1hAKjeBEcX",
+      "url": "https://www.bilibili.com/video/BV1hAKjeBEcX/",
+      "title": "赛博打铁花, 带状 (视野较晃)",
+      "published_at": "2025-02-12 13:11:11",
+      "duration": "01:52",
+      "play": 397,
+      "category": "procedural-pattern",
+      "raw_description": "模拟粒子在球壳内部碰撞的效果",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1P1ZwYPEcm",
+      "url": "https://www.bilibili.com/video/BV1P1ZwYPEcm/",
+      "title": "赛博赏花",
+      "published_at": "2025-03-29 06:09:04",
+      "duration": "00:52",
+      "play": 278,
+      "category": "procedural-pattern",
+      "raw_description": "参数:\n\n    buildUmbrella(\n      p0: SIMD3<Float>(0, 0, 0), v0: v0, relative: v1, parts: 7, elevation: 0.32 * Float.pi,\n      decay: 0.46,\n      step: 7,\n      write: write, middle: true)",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1m4XhYgEDc",
+      "url": "https://www.bilibili.com/video/BV1m4XhYgEDc/",
+      "title": "大屋顶看樱花",
+      "published_at": "2025-03-23 11:00:00",
+      "duration": "01:28",
+      "play": 198,
+      "category": "procedural-pattern",
+      "raw_description": "良渚大屋顶. 新人运镜. 背景音乐是活动里歌手唱的海芋恋片段. 减掉了点片段尽量避开路人正脸.",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1MFV3zFEF6",
+      "url": "https://www.bilibili.com/video/BV1MFV3zFEF6/",
+      "title": "纸糊的夜景",
+      "published_at": "2025-05-02 06:44:34",
+      "duration": "03:51",
+      "play": 388,
+      "category": "procedural-pattern",
+      "raw_description": "Metal Shader 画的一些纸盒子, 实现了简单的手势控制.",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1h179zAEV6",
+      "url": "https://www.bilibili.com/video/BV1h179zAEV6/",
+      "title": "王心凌画质(VR视角2D)",
+      "published_at": "2025-05-12 14:33:22",
+      "duration": "01:23",
+      "play": 1045,
+      "category": "procedural-pattern",
+      "raw_description": "套了一个 WebView 用来打开 B 站, 然后全屏, 窗口放大, 代码自取 https://github.com/Memkits/bilibili-viewer/pull/1\n\n感想:\n我的手好小\nB 站没有提前布局 VR 可惜了(一起加电)",
+      "repositories": [
+        {
+          "url": "https://github.com/Memkits/bilibili-viewer",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1o5jtzeEmB",
+      "url": "https://www.bilibili.com/video/BV1o5jtzeEmB/",
+      "title": "嵌套球面默比乌斯变换",
+      "published_at": "2025-05-24 04:18:29",
+      "duration": "02:40",
+      "play": 433,
+      "category": "procedural-pattern",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1fi9HYKEh1",
+      "url": "https://www.bilibili.com/video/BV1fi9HYKEh1/",
+      "title": "默比乌斯变换是保角的",
+      "published_at": "2025-03-04 14:45:48",
+      "duration": "01:44",
+      "play": 695,
+      "category": "procedural-pattern",
+      "raw_description": "众所周知, 莫比乌斯变换中, 一个球, 变换之后仍然表现得像一个球.",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1mJRTYyEHD",
+      "url": "https://www.bilibili.com/video/BV1mJRTYyEHD/",
+      "title": "假花+默比乌斯变换",
+      "published_at": "2025-03-06 17:59:43",
+      "duration": "01:16",
+      "play": 1256,
+      "category": "procedural-pattern",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1wf9PYtE5h",
+      "url": "https://www.bilibili.com/video/BV1wf9PYtE5h/",
+      "title": "Mobius 变换网格",
+      "published_at": "2025-02-27 18:32:22",
+      "duration": "01:50",
+      "play": 336,
+      "category": "procedural-pattern",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1C7RvYSEzC",
+      "url": "https://www.bilibili.com/video/BV1C7RvYSEzC/",
+      "title": "粒子小旋涡特例",
+      "published_at": "2025-03-11 14:00:00",
+      "duration": "01:03",
+      "play": 233,
+      "category": "procedural-pattern",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1XN411T7pi",
+      "url": "https://www.bilibili.com/video/BV1XN411T7pi/",
+      "title": "粒子测试微调(FEDAY 后前)",
+      "published_at": "2023-11-20 17:31:10",
+      "duration": "02:27",
+      "play": 296,
+      "category": "procedural-pattern",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Hj411J7NX",
+      "url": "https://www.bilibili.com/video/BV1Hj411J7NX/",
+      "title": "粒子文字图案试验微调(FEDAY)",
+      "published_at": "2023-11-19 19:01:47",
+      "duration": "02:01",
+      "play": 283,
+      "category": "procedural-pattern",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV18u4y1L7bo",
+      "url": "https://www.bilibili.com/video/BV18u4y1L7bo/",
+      "title": "粒子效果试验",
+      "published_at": "2023-11-18 01:35:57",
+      "duration": "02:34",
+      "play": 268,
+      "category": "procedural-pattern",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Ew411W7Ct",
+      "url": "https://www.bilibili.com/video/BV1Ew411W7Ct/",
+      "title": "粒子球壳内喷泉碰撞试验",
+      "published_at": "2023-11-14 18:47:24",
+      "duration": "10:19",
+      "play": 396,
+      "category": "procedural-pattern",
+      "raw_description": "粒子喷泉 示例 webgpu.art/soluble/",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1gC4y1j7k9",
+      "url": "https://www.bilibili.com/video/BV1gC4y1j7k9/",
+      "title": "粒子碰撞四叶草图案",
+      "published_at": "2023-11-14 16:50:56",
+      "duration": "02:04",
+      "play": 354,
+      "category": "procedural-pattern",
+      "raw_description": "https://webgpu.art/protea/?tab=bounce",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/protea/?tab=bounce",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1hz32zaEDx",
+      "url": "https://www.bilibili.com/video/BV1hz32zaEDx/",
+      "title": "球壳在引力中震荡试验",
+      "published_at": "2025-07-07 14:34:02",
+      "duration": "03:36",
+      "play": 612,
+      "category": "procedural-pattern",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1bX3DzuEvd",
+      "url": "https://www.bilibili.com/video/BV1bX3DzuEvd/",
+      "title": "球壳内粒子碰撞试验",
+      "published_at": "2025-07-05 03:52:00",
+      "duration": "05:51",
+      "play": 343,
+      "category": "procedural-pattern",
+      "raw_description": "单眼视野有点晃.",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1onXUYMESX",
+      "url": "https://www.bilibili.com/video/BV1onXUYMESX/",
+      "title": "立方体坠落图案",
+      "published_at": "2025-02-28 18:43:55",
+      "duration": "01:11",
+      "play": 398,
+      "category": "procedural-pattern",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Ze41197Ar",
+      "url": "https://www.bilibili.com/video/BV1Ze41197Ar/",
+      "title": "十万以内素数转换路径3D图形",
+      "published_at": "2023-10-29 15:54:16",
+      "duration": "04:35",
+      "play": 1140,
+      "category": "procedural-pattern",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1ha41197v6",
+      "url": "https://www.bilibili.com/video/BV1ha41197v6/",
+      "title": "Boyd-Maxwell 2D circle packing，Poincaré Disc 堆积 3D 投影（ShaderToy 转）",
+      "published_at": "2022-08-23 11:23:50",
+      "duration": "02:37",
+      "play": 217,
+      "category": "procedural-pattern",
+      "raw_description": "https://www.shadertoy.com/view/WdGBz3",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://www.shadertoy.com/view/WdGBz3",
+          "kind": "shadertoy",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1q14y1t7GG",
+      "url": "https://www.bilibili.com/video/BV1q14y1t7GG/",
+      "title": "庞加莱圆盘图案，Poincaré Disc（ShaderToy 转）",
+      "published_at": "2022-08-23 11:10:27",
+      "duration": "01:02",
+      "play": 1094,
+      "category": "procedural-pattern",
+      "raw_description": "https://www.shadertoy.com/view/NlSyRd\n原作者 https://twitter.com/stevejtrettel/status/1515110952936501254",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://www.shadertoy.com/view/NlSyRd",
+          "kind": "shadertoy",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://twitter.com/stevejtrettel/status/1515110952936501254",
+          "kind": "social_post",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1ov4y1g7LY",
+      "url": "https://www.bilibili.com/video/BV1ov4y1g7LY/",
+      "title": "关于 Poincaré Disc 画图案的一些碎碎念",
+      "published_at": "2022-06-20 08:05:30",
+      "duration": "30:39",
+      "play": 266,
+      "category": "procedural-pattern",
+      "raw_description": "演示例子 https://github.com/Phlox-GL/try-poincare-disc\n参考文档 http://www.malinc.se/noneuclidean/en/poincaretiling.php\n相关工具 http://www.malinc.se/m/ImageTiling.php\nWiki https://en.wikipedia.org/wiki/Hyperbolic_geometry#Models_of_the_hyperbolic_plane",
+      "repositories": [
+        {
+          "url": "https://github.com/Phlox-GL/try-poincare-disc",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hyperbolic_geometry#Models_of_the_hyperbolic_plane",
+          "kind": "documentation",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1vZ421N7GK",
+      "url": "https://www.bilibili.com/video/BV1vZ421N7GK/",
+      "title": "糟糕, 世界变成 Low Poly 了",
+      "published_at": "2024-07-27 14:22:35",
+      "duration": "06:54",
+      "play": 355,
+      "category": "procedural-pattern",
+      "raw_description": "Earth Quest, 京都鸭川八阪神社清水寺一带. 没啥解说.",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1F2UNBTEMm",
+      "url": "https://www.bilibili.com/video/BV1F2UNBTEMm/",
+      "title": "VR 测试手柄, 晕车勿入",
+      "published_at": "2025-11-23 10:40:31",
+      "duration": "09:45",
+      "play": 768,
+      "category": "vr-spatial",
+      "raw_description": "VisionOS 连接了 PS5 蓝牙手柄, 通过手柄控制移动和转向. 画面有不少晃动. 移动效果还好.",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1WiSFBaEzh",
+      "url": "https://www.bilibili.com/video/BV1WiSFBaEzh/",
+      "title": "测试手柄, 晕车勿入",
+      "published_at": "2025-11-29 11:57:33",
+      "duration": "01:50",
+      "play": 361,
+      "category": "vr-spatial",
+      "raw_description": "逼着 Claude Opus 4.5 给我写了一个. 细节不好, 转弯的时候很容易晕.\n\nhttps://github.com/Triadica/vr-drive",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/vr-drive",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1MpUvBNE8k",
+      "url": "https://www.bilibili.com/video/BV1MpUvBNE8k/",
+      "title": "VR PongWar 试验",
+      "published_at": "2025-11-26 13:46:44",
+      "duration": "10:00",
+      "play": 356,
+      "category": "vr-spatial",
+      "raw_description": "代码还在分支上 https://github.com/Triadica/vr-dive\n\n人工智能生成的封面真骚气...",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/vr-dive",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1wY2RBGEyC",
+      "url": "https://www.bilibili.com/video/BV1wY2RBGEyC/",
+      "title": "VR 俄罗斯方块试玩",
+      "published_at": "2025-12-06 16:54:49",
+      "duration": "06:51",
+      "play": 432,
+      "category": "vr-spatial",
+      "raw_description": "代码在分支上 https://github.com/Triadica/vr-dive/tree/pagoda",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/vr-dive/tree/pagoda",
+          "kind": "github_branch",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1d6miBmERV",
+      "url": "https://www.bilibili.com/video/BV1d6miBmERV/",
+      "title": "VR测试, 144 柄飞剑",
+      "published_at": "2025-12-14 13:22:12",
+      "duration": "01:15",
+      "play": 648,
+      "category": "vr-spatial",
+      "raw_description": "老魔视角 144 柄飞剑环绕(假如一化二)\n受害者被飞剑命中\n\n做得比较粗糙, 飞剑速度比较低.\n\n复用了一段音频 https://www.bilibili.com/video/BV1VKwNewEuU/",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://www.bilibili.com/video/BV1VKwNewEuU/",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1aWspzaEuw",
+      "url": "https://www.bilibili.com/video/BV1aWspzaEuw/",
+      "title": "B站\"丐版\" visionOS 客户端",
+      "published_at": "2025-10-24 16:52:32",
+      "duration": "07:28",
+      "play": 244,
+      "category": "vr-spatial",
+      "raw_description": "都说了是丐版应用了...请千万降低预期!!! 只是包了一个 WebView!!! 欢迎 Fork!!!\n\n源码地址, 请本地使用 XCode 安装 https://github.com/Memkits/bilibili-viewer \n\n具体 XCode 安装操作步骤我也头疼, 请使用 DeepSeek/ChatGPT 等工具, 对照网上的 XCode 文档了解. 凑合看看 https://developer.apple.com/cn/videos/play/wwdc2019/404/ 当前这个应用...",
+      "repositories": [
+        {
+          "url": "https://github.com/Memkits/bilibili-viewer",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://developer.apple.com/cn/videos/play/wwdc2019/404/",
+          "kind": "documentation",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1khQMBRE3u",
+      "url": "https://www.bilibili.com/video/BV1khQMBRE3u/",
+      "title": "VR 看正多胞体球极投影",
+      "published_at": "2026-04-11 06:53:59",
+      "duration": "17:35",
+      "play": 601,
+      "category": "vr-spatial",
+      "raw_description": "- X https://x.com/mananself/status/2042604850811408563\n- 5 https://zh.wikipedia.org/wiki/%E6%AD%A3%E4%BA%94%E8%83%9E%E4%BD%93\n- 18 https://zh.wikipedia.org/zh-cn/%E5%9B%9B%E7%B6%AD%E8%B6%85%E6%AD%A3%E6%96%B9%E9%AB%94\n- 16 https://zh.wikipedia.org/wiki/%E6",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://x.com/mananself/status/2042604850811408563",
+          "kind": "social_post",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E6%AD%A3%E4%BA%94%E8%83%9E%E4%BD%93",
+          "kind": "documentation",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://zh.wikipedia.org/zh-cn/%E5%9B%9B%E7%B6%AD%E8%B6%85%E6%AD%A3%E6%96%B9%E9%AB%94",
+          "kind": "documentation",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E6",
+          "kind": "documentation",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1SaXVBpEz4",
+      "url": "https://www.bilibili.com/video/BV1SaXVBpEz4/",
+      "title": "3D贪食蛇",
+      "published_at": "2026-03-28 03:47:19",
+      "duration": "21:05",
+      "play": 515,
+      "category": "vr-spatial",
+      "raw_description": "代码 https://github.com/Triadica/vr-dive/pull/3/changes",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/vr-dive/pull/3/changes",
+          "kind": "github_pull_request",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1D1XkBTEa9",
+      "url": "https://www.bilibili.com/video/BV1D1XkBTEa9/",
+      "title": "3D 贪食蛇(改进)",
+      "published_at": "2026-03-31 17:02:46",
+      "duration": "05:29",
+      "play": 528,
+      "category": "vr-spatial",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1BA9wBqEmY",
+      "url": "https://www.bilibili.com/video/BV1BA9wBqEmY/",
+      "title": "3D 贪食蛇(改进二)",
+      "published_at": "2026-04-02 17:10:34",
+      "duration": "19:09",
+      "play": 496,
+      "category": "vr-spatial",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1XHVDz7EAh",
+      "url": "https://www.bilibili.com/video/BV1XHVDz7EAh/",
+      "title": "VR 手搓烟花",
+      "published_at": "2025-05-09 14:32:52",
+      "duration": "02:14",
+      "play": 356,
+      "category": "vr-spatial",
+      "raw_description": "",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV12kTm6eEXJ",
+      "url": "https://www.bilibili.com/video/BV12kTm6eEXJ/",
+      "title": "太空电梯(但是 AI 随便画的)",
+      "published_at": "2026-07-05 17:08:27",
+      "duration": "07:17",
+      "play": 552,
+      "category": "vr-spatial",
+      "raw_description": "Claude Sonnet 5 生成, 需要手柄链接控制.\n代码 https://github.com/ShapeShading/vr-dive/tree/greddysnake/vr-dive/Demos/LunarSurface",
+      "repositories": [
+        {
+          "url": "https://github.com/ShapeShading/vr-dive/tree/greddysnake/vr-dive/Demos/LunarSurface",
+          "kind": "github_branch",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1Kz421Q7FT",
+      "url": "https://www.bilibili.com/video/BV1Kz421Q7FT/",
+      "title": "手柄操作 3D 视野功能演示(基于 Protea 页面)",
+      "published_at": "2024-03-03 04:33:17",
+      "duration": "11:25",
+      "play": 406,
+      "category": "vr-spatial",
+      "raw_description": "演示地址(需要 Chrome 浏览器) https://webgpu.art/protea/?tabs=lamps&gamepad=true&mode=dev&threshold=0.2&interval=8\nController.js https://samiare.github.io/Controller.js/\nGamepad API https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/protea/?tabs=lamps&gamepad=true&mode=dev&threshold=0.2&interval=8",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://samiare.github.io/Controller.js/",
+          "kind": "documentation",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API",
+          "kind": "documentation",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1fY4y1N7gu",
+      "url": "https://www.bilibili.com/video/BV1fY4y1N7gu/",
+      "title": "Touch Control 三维视角控制组件的演示介绍",
+      "published_at": "2022-09-22 13:50:22",
+      "duration": "06:59",
+      "play": 83,
+      "category": "vr-spatial",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1cgy7YKEED",
+      "url": "https://www.bilibili.com/video/BV1cgy7YKEED/",
+      "title": "元胞菌子机（含闪烁画面）",
+      "published_at": "2024-10-21 16:58:07",
+      "duration": "04:37",
+      "play": 6210,
+      "category": "cellular-rule",
+      "raw_description": "https://webgpu.art/fungi",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/fungi",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1AG1tYBE8n",
+      "url": "https://www.bilibili.com/video/BV1AG1tYBE8n/",
+      "title": "元胞菌子机(第二弹)（含闪烁画面）",
+      "published_at": "2024-10-26 17:59:25",
+      "duration": "03:56",
+      "play": 416,
+      "category": "cellular-rule",
+      "raw_description": "https://webgpu.art/fungi-collection",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/fungi-collection",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1jr14YfEdV",
+      "url": "https://www.bilibili.com/video/BV1jr14YfEdV/",
+      "title": "元胞菌子机(第三弹)（含闪烁画面）",
+      "published_at": "2024-10-26 18:16:27",
+      "duration": "03:55",
+      "play": 612,
+      "category": "cellular-rule",
+      "raw_description": "https://webgpu.art/fungi-collection",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/fungi-collection",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Jq14YaEiw",
+      "url": "https://www.bilibili.com/video/BV1Jq14YaEiw/",
+      "title": "元胞菌子机(第四弹)（含闪烁画面）",
+      "published_at": "2024-10-26 18:28:30",
+      "duration": "03:41",
+      "play": 281,
+      "category": "cellular-rule",
+      "raw_description": "https://webgpu.art/fungi-collection",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/fungi-collection",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1EZDiYqEze",
+      "url": "https://www.bilibili.com/video/BV1EZDiYqEze/",
+      "title": "元胞菌子机(第五弹)（含闪烁画面）",
+      "published_at": "2024-11-09 05:39:34",
+      "duration": "02:49",
+      "play": 284,
+      "category": "cellular-rule",
+      "raw_description": "https://webgpu.art/fungi-collection/",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/fungi-collection/",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1sd1uYxEXe",
+      "url": "https://www.bilibili.com/video/BV1sd1uYxEXe/",
+      "title": "\"元胞菌子机\"代码实现的说明",
+      "published_at": "2024-10-27 13:44:48",
+      "duration": "12:37",
+      "play": 3601,
+      "category": "cellular-rule",
+      "raw_description": "https://github.com/WebGPU-Art/fungi/tree/expriment\nhttps://webgpu.art/fungi-collection/",
+      "repositories": [
+        {
+          "url": "https://github.com/WebGPU-Art/fungi/tree/expriment",
+          "kind": "github_branch",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/fungi-collection/",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV12w411f7Zv",
+      "url": "https://www.bilibili.com/video/BV12w411f7Zv/",
+      "title": "2048 游戏重复\"上右下左\"会怎样?",
+      "published_at": "2021-09-03 06:52:11",
+      "duration": "01:25",
+      "play": 362,
+      "category": "cellular-rule",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1xN411X7zh",
+      "url": "https://www.bilibili.com/video/BV1xN411X7zh/",
+      "title": "生命游戏变种的玩法的一个工具(life-patterns)",
+      "published_at": "2021-03-27 12:55:53",
+      "duration": "18:05",
+      "play": 332,
+      "category": "cellular-rule",
+      "raw_description": "* 生成规则的页面 http://repo.memkits.org/life-patterns/\n* 运行页面 http://repo.memkits.org/random-lives/?size=80",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1jem3B1EaR",
+      "url": "https://www.bilibili.com/video/BV1jem3B1EaR/",
+      "title": "三仙归洞 / 字典序分数索引",
+      "published_at": "2025-12-11 15:51:55",
+      "duration": "05:16",
+      "play": 273,
+      "category": "cellular-rule",
+      "raw_description": "DEMO 只做了 Chrome 桌面浏览器的支持.. https://r.tiye.me/Cumulo/demo-lexicon-fractional-index/\n\n算法详细文档 https://observablehq.com/@dgreensp/implementing-fractional-indexing\n\nMoonBit 版本的代码 https://github.com/Cumulo/lexicon-fractional-index.mbt",
+      "repositories": [
+        {
+          "url": "https://github.com/Cumulo/lexicon-fractional-index.mbt",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://r.tiye.me/Cumulo/demo-lexicon-fractional-index/",
+          "kind": "demo",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://observablehq.com/@dgreensp/implementing-fractional-indexing",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1DFVV6oEQP",
+      "url": "https://www.bilibili.com/video/BV1DFVV6oEQP/",
+      "title": "A2UI 思路的 edn-renderer 小工具",
+      "published_at": "2026-05-30 14:45:35",
+      "duration": "20:01",
+      "play": 351,
+      "category": "generative-ui",
+      "raw_description": "- renderer https://github.com/Erigeron/edn-renderer/tree/renderers\n- relay CLI https://github.com/worktools/cirru-edn-relay/tree/multi-channel\n- https://a2ui.org/",
+      "repositories": [
+        {
+          "url": "https://github.com/Erigeron/edn-renderer/tree/renderers",
+          "kind": "github_branch",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://github.com/worktools/cirru-edn-relay/tree/multi-channel",
+          "kind": "github_branch",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://a2ui.org/",
+          "kind": "demo",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1DU5xz1ErJ",
+      "url": "https://www.bilibili.com/video/BV1DU5xz1ErJ/",
+      "title": "神笔码良",
+      "published_at": "2025-04-19 07:16:18",
+      "duration": "26:20",
+      "play": 121,
+      "category": "generative-ui",
+      "raw_description": "Gemini 剧本, 即梦图片, 剪映语音.\n\n本故事纯属虚构。测试 AI 效果和成本。bug 比较多. 逗一笑.",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1S5u7zuEnD",
+      "url": "https://www.bilibili.com/video/BV1S5u7zuEnD/",
+      "title": "我负责胡说八道, AI 负责瞎编乱画",
+      "published_at": "2025-07-12 04:47:54",
+      "duration": "14:37",
+      "play": 527,
+      "category": "generative-ui",
+      "raw_description": "这个视频演示了用 Metal 写的 compute shader 在 VR 3D 空间当中控制粒子移动的 demo. 通过 AI 生成函数, 可以试验各种稀奇古怪的想法, 看看生成什么样的粒子轨迹, 形成什么样的图案. 当然, prompt 质量不佳的话大部分时候就瞎画了.\n\nTry.metal 文件模版 https://gist.github.com/tiye/b77db4c3b2488a01eea8e109d6de4e74 . 生成后的代码需要用 XCode 才能校验正确性, 不过一般 Claude ",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV11We6zZEMJ",
+      "url": "https://www.bilibili.com/video/BV11We6zZEMJ/",
+      "title": "糟糕! AI 写起代码比我强多了!",
+      "published_at": "2025-08-23 14:35:13",
+      "duration": "32:40",
+      "play": 912,
+      "category": "generative-ui",
+      "raw_description": "模块发布在 https://crates.io/crates/ruled-router\n代码在分支上 https://github.com/Respo/ruled-router.rs/tree/enum\nargh https://docs.rs/argh/latest/argh/\n古老的生成路由代码脚本 https://github.com/jimengio/router-code-generator\n\n(声音有点哑, 放大音量吧)",
+      "repositories": [
+        {
+          "url": "https://github.com/Respo/ruled-router.rs/tree/enum",
+          "kind": "github_branch",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://github.com/jimengio/router-code-generator",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://crates.io/crates/ruled-router",
+          "kind": "documentation",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://docs.rs/argh/latest/argh/",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1GVogYPE3x",
+      "url": "https://www.bilibili.com/video/BV1GVogYPE3x/",
+      "title": "关于 Warp 小贵程序员不想买这件事",
+      "published_at": "2025-04-16 15:24:59",
+      "duration": "16:40",
+      "play": 865,
+      "category": "generative-ui",
+      "raw_description": "项目地址 https://github.com/Termina/macrophylla/\n\n演示内容当中仍有细小错误, 敬请理解.\n\n如果有调教 Gemini 的好办法请支招. 感谢.\n\n当然 Warp 挺好的, 免费版也还耐用 https://www.warp.dev/",
+      "repositories": [
+        {
+          "url": "https://github.com/Termina/macrophylla",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://www.warp.dev/",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1if4y1t7Yq",
+      "url": "https://www.bilibili.com/video/BV1if4y1t7Yq/",
+      "title": "四元数乘法可视化（Pad 操作）",
+      "published_at": "2021-06-23 14:14:13",
+      "duration": "21:18",
+      "play": 3114,
+      "category": "geometry-math",
+      "raw_description": "代码 https://github.com/Quatrefoil-GL/play-quaternion-multiply\nDemo http://r.tiye.me/Quatrefoil-GL/play-quaternion-multiply/",
+      "repositories": [
+        {
+          "url": "https://github.com/Quatrefoil-GL/play-quaternion-multiply",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1ib4y1C7GK",
+      "url": "https://www.bilibili.com/video/BV1ib4y1C7GK/",
+      "title": "a visualization of Quaternion Multiplication in Three.js",
+      "published_at": "2021-06-25 05:30:24",
+      "duration": "25:49",
+      "play": 139,
+      "category": "geometry-math",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1YQ4y1o7ga",
+      "url": "https://www.bilibili.com/video/BV1YQ4y1o7ga/",
+      "title": "three.js 演示四元数乘法旋转原理（旧视频，建议看改进 Pad 演示版本）",
+      "published_at": "2021-05-14 06:16:55",
+      "duration": "42:01",
+      "play": 2243,
+      "category": "geometry-math",
+      "raw_description": "静态 Demo 发布在 http://r.quamolit.org/quatrefoil.calcit/ 其中 Multiply 页面.\n源码托管 https://github.com/Quamolit/quatrefoil.calcit .\n\n操作快捷键, 方向键(上下左右), 以及 WASD(前后左右移动), 另外 Shift up, Shift down 可以移动视角.",
+      "repositories": [
+        {
+          "url": "https://github.com/Quamolit/quatrefoil.calcit",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV14U4y1o7Au",
+      "url": "https://www.bilibili.com/video/BV14U4y1o7Au/",
+      "title": "四元数乘法和三维绕轴旋转过程的一个截面演示",
+      "published_at": "2022-03-13 08:11:12",
+      "duration": "12:25",
+      "play": 1971,
+      "category": "geometry-math",
+      "raw_description": "演示地址（Pad Chrome）https://r.tiye.me/Quatrefoil-GL/play-quaternion-grid/",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://r.tiye.me/Quatrefoil-GL/play-quaternion-grid/",
+          "kind": "demo",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1ZnrcYkE4U",
+      "url": "https://www.bilibili.com/video/BV1ZnrcYkE4U/",
+      "title": "4D 超立方体固定位置视角移动试验",
+      "published_at": "2025-01-01 18:14:10",
+      "duration": "01:44",
+      "play": 1768,
+      "category": "geometry-math",
+      "raw_description": "这个例子当中随着视角移动, 看似立方体在移动, 但实际上并没有位移, 是摄像机移动和转动, 导致四维空间当中的物体在二维的屏幕上产生移动的效果. https://webgpu.art/caterfoil.mbt/\n\n当前试验案例没有严密计算验证, 仅作为参考.\n\n目前已知一个渲染的 bug 是过于靠近视角位置的三角形被强行设置为透明了, 但还是残留了一些残影, 暂时没好的办法修复.",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/caterfoil.mbt/",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1dei6YBEkQ",
+      "url": "https://www.bilibili.com/video/BV1dei6YBEkQ/",
+      "title": "Caterfoil: 四维空间 hypercube 投影到二维屏幕试验",
+      "published_at": "2024-12-06 14:02:19",
+      "duration": "13:43",
+      "play": 970,
+      "category": "geometry-math",
+      "raw_description": "Caterfoil\n代码 https://github.com/WebGPU-Art/caterfoil.ts\n在线示例 https://webgpu.art/caterfoil.ts/ (需要浏览器 WebGPU 支持)\n\n手柄操作\n\n右摇杆左右, 在 x 轴移动\n右摇杆上下, 在 y 轴移动\n左遥感左右, 在 xz 平面转动朝向\n左遥感上下, 在 z 方向前进后退\n左手方向键左右 xy 平面滚动\n左手方向键上下 yz 平面转动朝向\n按住 △ 左遥感左右, 在 xw 平面转动朝向\n按住 △ 左遥感左右,",
+      "repositories": [
+        {
+          "url": "https://github.com/WebGPU-Art/caterfoil.ts",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/caterfoil.ts/",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1GVqnYLEN8",
+      "url": "https://www.bilibili.com/video/BV1GVqnYLEN8/",
+      "title": "用 VR 试验解释 4D 投影到 2D 屏幕的原理",
+      "published_at": "2024-12-08 05:30:32",
+      "duration": "19:59",
+      "play": 547,
+      "category": "geometry-math",
+      "raw_description": "设备 Meta Quest, 软件 Open Brush. 不支持外接麦克风声音略小.",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1HY411g7V8",
+      "url": "https://www.bilibili.com/video/BV1HY411g7V8/",
+      "title": "用空间向量计算三维旋转的演示",
+      "published_at": "2022-06-03 06:35:50",
+      "duration": "09:25",
+      "play": 2646,
+      "category": "geometry-math",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1t5411d7iU",
+      "url": "https://www.bilibili.com/video/BV1t5411d7iU/",
+      "title": "尝试用空间向量计算透视投影的演示",
+      "published_at": "2022-05-08 12:07:43",
+      "duration": "12:54",
+      "play": 234,
+      "category": "geometry-math",
+      "raw_description": "演示 demo https://r.tiye.me/Quatrefoil-GL/expain-perspective-projection/",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://r.tiye.me/Quatrefoil-GL/expain-perspective-projection/",
+          "kind": "demo",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Ey4y1P782",
+      "url": "https://www.bilibili.com/video/BV1Ey4y1P782/",
+      "title": "通过两次反射来理解旋转的思路的一个演示(几何代数的学习笔记)",
+      "published_at": "2023-10-22 14:24:53",
+      "duration": "28:01",
+      "play": 520,
+      "category": "geometry-math",
+      "raw_description": "参考资料\nhttps://marctenbosch.com/quaternions/#h_5\nhttps://webgpu.art/play-rotor/\nhttps://www.bilibili.com/video/BV1R54y167is/?spm_id_from=333.337.search-card.all.click&vd_source=856977e0dfd83a275bdad8d030c9115d\nhttps://zhuanlan.zhihu.com/p/115276808\nhttps://",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://marctenbosch.com/quaternions/#h_5",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://webgpu.art/play-rotor/",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1R54y167is/?spm_id_from=333.337.search-card.all.click&vd_source=856977e0dfd83a275bdad8d030c9115d",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://zhuanlan.zhihu.com/p/115276808",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1KM6hYgEDH",
+      "url": "https://www.bilibili.com/video/BV1KM6hYgEDH/",
+      "title": "Caterfoil 开发记录: 宽线段, MoonBit 封装的案例演示",
+      "published_at": "2024-12-29 08:52:47",
+      "duration": "25:36",
+      "play": 284,
+      "category": "geometry-math",
+      "raw_description": "https://github.com/WebGPU-Art/caterfoil.mbt/tree/boilerplate",
+      "repositories": [
+        {
+          "url": "https://github.com/WebGPU-Art/caterfoil.mbt/tree/boilerplate",
+          "kind": "github_branch",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1bhcueqEmE",
+      "url": "https://www.bilibili.com/video/BV1bhcueqEmE/",
+      "title": "Caterfoil: 投影产生形变的两个例子",
+      "published_at": "2025-01-12 07:28:42",
+      "duration": "14:00",
+      "play": 332,
+      "category": "geometry-math",
+      "raw_description": "https://webgpu.art/caterfoil.mbt/?tab=sphere-tess\nhttps://webgpu.art/caterfoil.mbt/?tab=cubic-array\n\n需要手柄操作.",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://webgpu.art/caterfoil.mbt/?tab=sphere-tess",
+          "kind": "reference",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://webgpu.art/caterfoil.mbt/?tab=cubic-array",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1C4CvYWEoU",
+      "url": "https://www.bilibili.com/video/BV1C4CvYWEoU/",
+      "title": "Caterfoil 绘制的分形树",
+      "published_at": "2024-12-25 18:20:16",
+      "duration": "01:52",
+      "play": 373,
+      "category": "geometry-math",
+      "raw_description": "代码实现 https://github.com/WebGPU-Art/caterfoil.mbt",
+      "repositories": [
+        {
+          "url": "https://github.com/WebGPU-Art/caterfoil.mbt",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1Gy4y1M7sf",
+      "url": "https://www.bilibili.com/video/BV1Gy4y1M7sf/",
+      "title": "Quatrefoil 操作控制讲解",
+      "published_at": "2021-06-25 07:57:05",
+      "duration": "11:26",
+      "play": 66,
+      "category": "framework-demo",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1if4y1b7cg",
+      "url": "https://www.bilibili.com/video/BV1if4y1b7cg/",
+      "title": "Quatrefoil 开发记录：螺线控制 Hopf 纤维丛，等",
+      "published_at": "2021-07-05 08:30:12",
+      "duration": "10:59",
+      "play": 298,
+      "category": "framework-demo",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1FK4y1g7oH",
+      "url": "https://www.bilibili.com/video/BV1FK4y1g7oH/",
+      "title": "Quatrefoil 开发记录：飞（改进操作）",
+      "published_at": "2021-06-22 22:16:54",
+      "duration": "06:05",
+      "play": 82,
+      "category": "framework-demo",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1CM4y1u7Sc",
+      "url": "https://www.bilibili.com/video/BV1CM4y1u7Sc/",
+      "title": "Quatrefoil 开发记录：飞",
+      "published_at": "2021-06-21 18:12:57",
+      "duration": "07:14",
+      "play": 139,
+      "category": "framework-demo",
+      "raw_description": "Demo 在 Android Chrome 当中运行, 用到触摸屏的 PointerEvents API, 用到 event.layerX 等属性 http://r.quamolit.org/quatrefoil.calcit/ .\n\n桌面端似乎有些问题, 暂时只考虑 Pad.",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Jv411L7Tw",
+      "url": "https://www.bilibili.com/video/BV1Jv411L7Tw/",
+      "title": "Quatrefoil 开发记录: 支持 rotation",
+      "published_at": "2021-05-19 19:34:35",
+      "duration": "02:05",
+      "play": 71,
+      "category": "framework-demo",
+      "raw_description": "底层基于 threejs. Demo http://repo.quamolit.org/quatrefoil.calcit/ .\n\n渲染性能较差, 视频效果较卡.",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV12A41137ks",
+      "url": "https://www.bilibili.com/video/BV12A41137ks/",
+      "title": "Quatrefoil 开发记录: 快捷键移动(优化后)",
+      "published_at": "2021-05-04 17:41:59",
+      "duration": "05:34",
+      "play": 65,
+      "category": "framework-demo",
+      "raw_description": "http://r.quamolit.org/quatrefoil.calcit/",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1u541137ii",
+      "url": "https://www.bilibili.com/video/BV1u541137ii/",
+      "title": "Quatrefoil 开发记录: 快捷键移动",
+      "published_at": "2021-05-03 18:39:47",
+      "duration": "05:32",
+      "play": 23,
+      "category": "framework-demo",
+      "raw_description": "http://r.quamolit.org/quatrefoil.calcit/",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1kN411Z7vR",
+      "url": "https://www.bilibili.com/video/BV1kN411Z7vR/",
+      "title": "Quatrefoil 项目阶段回顾（21-05）",
+      "published_at": "2021-05-28 08:57:50",
+      "duration": "19:57",
+      "play": 42,
+      "category": "framework-demo",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1tY411w7p8",
+      "url": "https://www.bilibili.com/video/BV1tY411w7p8/",
+      "title": "Phlox 框架介绍，基于 pixi.js 的画布绘图交互组件",
+      "published_at": "2022-04-30 10:08:24",
+      "duration": "16:48",
+      "play": 1986,
+      "category": "framework-demo",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1ua411m7iW",
+      "url": "https://www.bilibili.com/video/BV1ua411m7iW/",
+      "title": "CRDTs and the Quest for Distributed Consistency",
+      "published_at": "2022-01-18 06:13:40",
+      "duration": "43:40",
+      "play": 143,
+      "category": "framework-demo",
+      "raw_description": "https://www.youtube.com/watch?v=B5NULPSiOGw\n转载视频, 来源 https://www.youtube.com/watch?v=B5NULPSiOGw",
+      "repositories": [],
+      "external_links": [
+        {
+          "url": "https://www.youtube.com/watch?v=B5NULPSiOGw",
+          "kind": "reference",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1Sh411R7ef",
+      "url": "https://www.bilibili.com/video/BV1Sh411R7ef/",
+      "title": "phlox 渲染旋转线条的演示",
+      "published_at": "2020-09-06 15:30:58",
+      "duration": "04:34",
+      "play": 59,
+      "category": "framework-demo",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1754y1B7YW",
+      "url": "https://www.bilibili.com/video/BV1754y1B7YW/",
+      "title": "phlox 轨道绘图探索06-09",
+      "published_at": "2020-06-08 17:53:24",
+      "duration": "06:56",
+      "play": 53,
+      "category": "framework-demo",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1cK411k7VF",
+      "url": "https://www.bilibili.com/video/BV1cK411k7VF/",
+      "title": "Triadica 2022 作品串烧",
+      "published_at": "2023-01-17 18:33:34",
+      "duration": "03:15",
+      "play": 250,
+      "category": "framework-demo",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV15G411g7Zf",
+      "url": "https://www.bilibili.com/video/BV15G411g7Zf/",
+      "title": "Triadica 练习：螺旋花朵",
+      "published_at": "2022-09-21 12:51:54",
+      "duration": "00:59",
+      "play": 209,
+      "category": "framework-demo",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1je4y1o7Hd",
+      "url": "https://www.bilibili.com/video/BV1je4y1o7Hd/",
+      "title": "Triadica 开发记录：Tube 和 Brush 线条",
+      "published_at": "2022-09-03 13:30:50",
+      "duration": "19:24",
+      "play": 157,
+      "category": "framework-demo",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV14P411j7Dr",
+      "url": "https://www.bilibili.com/video/BV14P411j7Dr/",
+      "title": "Triadica TypeScript 开发记录",
+      "published_at": "2022-08-18 10:39:58",
+      "duration": "17:49",
+      "play": 807,
+      "category": "framework-demo",
+      "raw_description": "https://github.com/Triadica/triadica.ts\nhttps://github.com/Triadica/triadica-ts-workflow",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/triadica.ts",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        },
+        {
+          "url": "https://github.com/Triadica/triadica-ts-workflow",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV1re4y197bG",
+      "url": "https://www.bilibili.com/video/BV1re4y197bG/",
+      "title": "Triadica 实现的四元数分形小工具",
+      "published_at": "2022-07-23 14:55:11",
+      "duration": "08:35",
+      "play": 159,
+      "category": "framework-demo",
+      "raw_description": "https://github.com/Triadica/play-quaternion-fractal\nhttps://r.tiye.me/Triadica/play-quaternion-fractal/",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/play-quaternion-fractal",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://r.tiye.me/Triadica/play-quaternion-fractal/",
+          "kind": "demo",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV14N4y1T7KV",
+      "url": "https://www.bilibili.com/video/BV14N4y1T7KV/",
+      "title": "Triadica 如何绘制图形的一个演示",
+      "published_at": "2022-07-13 12:07:02",
+      "duration": "24:47",
+      "play": 566,
+      "category": "framework-demo",
+      "raw_description": "- 脚手架 https://github.com/Triadica/triadica-workflow\n- 文档 https://r.tiye.me/Triadica/guidebook/",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/triadica-workflow",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [
+        {
+          "url": "https://r.tiye.me/Triadica/guidebook/",
+          "kind": "demo",
+          "explicit_in_video": true
+        }
+      ],
+      "repository_status": "explicit"
+    },
+    {
+      "bvid": "BV19B4y1H7wi",
+      "url": "https://www.bilibili.com/video/BV19B4y1H7wi/",
+      "title": "Triadica 开发记录：组件性能优化，文档页",
+      "published_at": "2022-07-09 07:05:33",
+      "duration": "18:13",
+      "play": 136,
+      "category": "framework-demo",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1T3411w7dJ",
+      "url": "https://www.bilibili.com/video/BV1T3411w7dJ/",
+      "title": "Triadica 开发记录：自由旋转视角的能力和实现",
+      "published_at": "2022-06-24 11:03:54",
+      "duration": "23:00",
+      "play": 130,
+      "category": "framework-demo",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV1cB4y197rg",
+      "url": "https://www.bilibili.com/video/BV1cB4y197rg/",
+      "title": "Triadica Space 开发记录：关于 WebGL 学习和试验（闲扯）",
+      "published_at": "2022-06-04 10:33:00",
+      "duration": "19:41",
+      "play": 284,
+      "category": "framework-demo",
+      "raw_description": "-",
+      "repositories": [],
+      "external_links": [],
+      "repository_status": "not_found_in_description"
+    },
+    {
+      "bvid": "BV12b4y1T7AB",
+      "url": "https://www.bilibili.com/video/BV12b4y1T7AB/",
+      "title": "Protea TypeScript 用法演示和介绍",
+      "published_at": "2023-11-26 11:50:13",
+      "duration": "13:17",
+      "play": 666,
+      "category": "framework-demo",
+      "raw_description": "代码地址 https://github.com/Triadica/protea-ts-workflow\n\n(视频里说有 800 万点, 其实只有 80 万, 失误了)",
+      "repositories": [
+        {
+          "url": "https://github.com/Triadica/protea-ts-workflow",
+          "kind": "github_repo",
+          "explicit_in_video": true
+        }
+      ],
+      "external_links": [],
+      "repository_status": "explicit"
+    }
+  ]
+}

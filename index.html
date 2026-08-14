@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="题叶关于在屏幕中模拟真实空间物体、用 Shader 与 WebGPU 绘制高复杂度图案，以及 VR 与 AI Coding 的四十分钟分享。" />
+    <title>在屏幕里模拟真实空间 · 高复杂度图案</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar shell"><span>GEN / ART / CODE</span><a href="#contents">进入文章 ↓</a></header>
+      <main>
+        <section class="hero shell">
+          <div>
+            <div class="eyebrow">A 40-MINUTE TALK BY 题叶</div>
+            <h1>在屏幕里<br>模拟真实空间</h1>
+            <p class="hero-copy">这不是让 AI 替我画画，也不是摆放静态模型。它更像是在屏幕里模拟真实空间中的物体：几何、光照与规则实时演化，逐帧长出高复杂度的图案。</p>
+            <div class="hero-meta"><span>分形 · Shader · VR · AI Coding</span><span>约 40 分钟</span></div>
+            <a class="scroll" href="#contents">从这里开始</a>
+          </div>
+          <div class="orb" aria-label="程序生成的抽象图形"></div>
+        </section>
+        <section id="contents" class="chapter shell">
+          <div class="chapter-grid">
+            <div class="chapter-no">00 / BACKGROUND</div>
+            <div>
+              <h2>背景：<br>谁在用代码画数学</h2>
+              <p class="lead">在进入我的尝试之前，先交代这个领域的生态：Twitter/X 上一直活跃着一批用代码把数学变成精美图案的人，也在不断分享共用的数学技巧。认识这些人、这些手法，会更容易看懂后面每个 demo 在做什么。</p>
+              <p class="prose">这个圈子不叫“AI 画图”。作者们写的是 Shader、粒子、迭代和微分方程，再让 GPU 实时算成画面。许多人同时是研究者、工程师和艺术家——同一段代码既是作品，也是教程。下面先列出几位仍在活跃的创作者，再梳理他们常备的数学工具。</p>
+              <h3 class="bg-sub">活跃的创作者 · Twitter / X</h3>
+              <div class="acct-grid">
+                <div class="acct-card"><h3>Nona</h3><p>生成式 Shader 艺术家，Shadertoy 上的高产创作者，善于用极简 GLSL 代码做出精致的动态图案。</p><p class="bg-link"><a href="https://x.com/Nona_xai" target="_blank" rel="noreferrer">@Nona_xai ↗</a></p></div>
+                <div class="acct-card"><h3>natived_</h3><p>用代码生成视觉图案的创作者，在 X 上持续分享实时渲染与算法实验。</p><p class="bg-link"><a href="https://x.com/natived_" target="_blank" rel="noreferrer">@natived_ ↗</a></p></div>
+                <div class="acct-card"><h3>TheInfinitySI</h3><p>Shadertoy 上活跃的数学 / Shader 图案创作者，风格偏几何与光线。</p><p class="bg-link"><a href="https://x.com/TheInfinitySI" target="_blank" rel="noreferrer">@TheInfinitySI ↗</a></p></div>
+                <div class="acct-card"><h3>Freya Holmér</h3><p>图形学与数学可视化教育者，贝塞尔曲线、Shaders 与数学动画的讲解非常清晰。</p><p class="bg-link"><a href="https://x.com/FreyaHolmer" target="_blank" rel="noreferrer">@FreyaHolmer ↗</a></p></div>
+                <div class="acct-card"><h3>Yohei Nishitsuji</h3><p>日本 Shader 艺术家，Shadertoy 活跃作者，极简代码产出精细图案。</p><p class="bg-link"><a href="https://x.com/YoheiNishitsuji" target="_blank" rel="noreferrer">@YoheiNishitsuji ↗</a></p></div>
+                <div class="acct-card"><h3>S. Conradi</h3><p>用代码生成数学图案的创作者，常在 X 分享实时渲染实验。</p><p class="bg-link"><a href="https://x.com/S_Conradi" target="_blank" rel="noreferrer">@S_Conradi ↗</a></p></div>
+                <div class="acct-card"><h3>KAZOOO</h3><p>Shader / 生成式图案创作者，分享实时渲染与算法生成的视觉。</p><p class="bg-link"><a href="https://x.com/KAZOOOps" target="_blank" rel="noreferrer">@KAZOOOps ↗</a></p></div>
+                <div class="acct-card"><h3>XorDev</h3><p>GLSL / Shader 教育者，专注一分钟 shader、SDF 与实时图形技巧。</p><p class="bg-link"><a href="https://x.com/XorDev" target="_blank" rel="noreferrer">@XorDev ↗</a></p></div>
+              </div>
+              <div class="pull">这些账号的共同点：他们不只展示“结果”，更展示“让结果出现的规则”，而且往往把代码一起分享出来。</div>
+              <div class="shadertoy-card">
+                <span class="lens-label">在线平台 · 零安装 · 打开就能写</span>
+                <h3>Shadertoy：在浏览器里写 Shader，立刻看见图案</h3>
+                <p>Shadertoy 是在线的 GLSL 片段着色器平台：打开网页写一段片元着色器，浏览器会实时算出每个像素的颜色，也能直接看别人每个 Shader 的完整代码和参数。前面这些创作者大多在这里做“图案即函数”的实验，我们后面提到的不少 demo 也来自同一个思路。</p>
+                <p class="bg-link"><a href="https://www.shadertoy.com" target="_blank" rel="noreferrer">打开 Shadertoy ↗</a></p>
+              </div>
+              <h3 class="bg-sub">相关领域常用的数学技巧</h3>
+              <div class="grid-2">
+                <div class="card"><h3>SDF 与 Ray Marching</h3><p>用距离函数隐式描述表面，沿视线步进求交；分形、反射、布尔运算都靠它。</p></div>
+                <div class="card"><h3>分形与迭代</h3><p>Mandelbrot / Julia、四元数分形、Mandelbox、Apollonian：重复局部规则，得到复杂边界。</p></div>
+                <div class="card"><h3>奇异吸引子与微分方程</h3><p>Lorenz、Chen 等 ODE 用数值积分变成空间中的连续轨迹。</p></div>
+                <div class="card"><h3>噪声与 fBm</h3><p>Perlin / Simplex 噪声与域扭曲（domain warping），叠加出有机而复杂的纹理。</p></div>
+                <div class="card"><h3>复数与四元数</h3><p>复平面变换与高维迭代、旋转，是许多 3D 分形和投影的底层。</p></div>
+                <div class="card"><h3>Voronoi 与流场</h3><p>空间划分和向量场驱动：把平面切块，或让粒子顺着场流动。</p></div>
+                <div class="card"><h3>保形映射与投影</h3><p>Möbius 变换、球极投影、庞加莱圆盘：把空间变换成更“看得懂”的形状。</p></div>
+                <div class="card"><h3>颜色映射与数值方法</h3><p>把迭代次数、密度、相位映射成颜色；Euler / RK4 积分、有限差分法线让数值稳定。</p></div>
+              </div>
+              <details class="drawer"><summary>本次分享的路线</summary><div class="drawer-content">先看这个领域的社区与常用数学技巧（本节）；再用 Mandelbrot、元胞自动机、SDF/Ray Marching 和吸引子拆开底层原理；然后回到我的实践时间线；最后讨论 AI Coding 怎样改变探索速度，以及下一步可能出现的创作媒介。</div></details>
+            </div>
+          </div>
+        </section>
+        <section class="chapter shell">
+          <div class="chapter-grid">
+            <div class="chapter-no">01 / SPACE &amp; MOTION</div>
+            <div>
+              <h2>先讲空间：<br>坐标、投影与旋转</h2>
+              <p class="lead">在讲任何 Shader、分形或 VR 之前，先建立三个最基本的概念：一个点用什么坐标描述，怎样从三维投影到二维屏幕，又怎样让它旋转和移动。它们是对物体位置建模的共同语言。</p>
+              <p class="prose">生成式画面里的一切——点、粒子、曲线、分形表面——最终都是空间中的坐标。理解坐标、投影与旋转，等于拿到了看懂所有 demo 的钥匙：不管画面是什么，背后都是三个动作：定位（坐标）、变换（旋转 / 平移）、投影（到屏幕）。</p>
+              <div class="diagram">
+                <svg viewBox="0 0 800 230" role="img" aria-label="物体坐标经模型、视图、投影矩阵到屏幕的变换流水线" style="width:100%;height:auto">
+                  <defs>
+                    <marker id="pp-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#706f67"/></marker>
+                  </defs>
+                  <text x="24" y="34" font-size="13" fill="#6d53ff">变换流水线：把空间中的一个点逐级“翻译”到屏幕</text>
+                  <rect x="24" y="70" width="160" height="70" rx="4" fill="#fbfaf4" stroke="#171713" stroke-width="1.5"/>
+                  <text x="104" y="100" font-size="13" fill="#171713" text-anchor="middle">物体坐标</text>
+                  <text x="104" y="122" font-size="11" fill="#706f67" text-anchor="middle" font-family="'DM Mono',monospace">object</text>
+                  <line x1="184" y1="105" x2="216" y2="105" stroke="#706f67" stroke-width="2" marker-end="url(#pp-arrow)"/>
+                  <text x="200" y="90" font-size="11" fill="#706f67" text-anchor="middle" font-family="'DM Mono',monospace">模型 M</text>
+                  <rect x="224" y="70" width="160" height="70" rx="4" fill="#fbfaf4" stroke="#171713" stroke-width="1.5"/>
+                  <text x="304" y="100" font-size="13" fill="#171713" text-anchor="middle">世界坐标</text>
+                  <text x="304" y="122" font-size="11" fill="#706f67" text-anchor="middle" font-family="'DM Mono',monospace">world</text>
+                  <line x1="384" y1="105" x2="416" y2="105" stroke="#706f67" stroke-width="2" marker-end="url(#pp-arrow)"/>
+                  <text x="400" y="90" font-size="11" fill="#706f67" text-anchor="middle" font-family="'DM Mono',monospace">视图 V</text>
+                  <rect x="424" y="70" width="160" height="70" rx="4" fill="#fbfaf4" stroke="#171713" stroke-width="1.5"/>
+                  <text x="504" y="100" font-size="13" fill="#171713" text-anchor="middle">相机坐标</text>
+                  <text x="504" y="122" font-size="11" fill="#706f67" text-anchor="middle" font-family="'DM Mono',monospace">view</text>
+                  <line x1="584" y1="105" x2="616" y2="105" stroke="#706f67" stroke-width="2" marker-end="url(#pp-arrow)"/>
+                  <text x="600" y="90" font-size="11" fill="#706f67" text-anchor="middle" font-family="'DM Mono',monospace">投影 P</text>
+                  <rect x="624" y="70" width="150" height="70" rx="4" fill="#fbfaf4" stroke="#171713" stroke-width="1.5"/>
+                  <text x="699" y="100" font-size="13" fill="#171713" text-anchor="middle">裁剪坐标</text>
+                  <text x="699" y="122" font-size="11" fill="#706f67" text-anchor="middle" font-family="'DM Mono',monospace">clip</text>
+                  <line x1="699" y1="140" x2="699" y2="166" stroke="#706f67" stroke-width="2" marker-end="url(#pp-arrow)"/>
+                  <rect x="624" y="170" width="150" height="44" rx="4" fill="#d6ff4d" stroke="#171713"/>
+                  <text x="699" y="197" font-size="12" fill="#171713" text-anchor="middle">屏幕 2D</text>
+                  <text x="24" y="180" font-size="12" fill="#171713">旋转 = 改变坐标的规则</text>
+                  <text x="24" y="202" font-size="11" fill="#706f67">旋转矩阵 · 欧拉角 · 轴角 · 四元数</text>
+                  <text x="24" y="220" font-size="11" fill="#706f67">矩阵通用但易积累误差，欧拉角直观但会万向节死锁，四元数稳定且适合插值</text>
+                </svg>
+                <div class="caption">变换流水线：一个点从物体坐标出发，经过模型 / 视图 / 投影三次矩阵变换进入裁剪坐标，再除以深度投影到二维屏幕；旋转是其中改变坐标的规则。</div>
+              </div>
+              <div class="grid-2">
+                <div class="card"><h3>空间坐标</h3><p>物体空间、世界空间、相机空间、裁剪空间层层变换；一个位置就是一个向量（x, y, z），建模就是给每个点一个确定的坐标。</p></div>
+                <div class="card"><h3>透视投影</h3><p>把三维点投影到二维屏幕：视锥、近远平面、FOV 决定“看起来多大、多深”；近大远小来自坐标除以深度。</p></div>
+              </div>
+              <h3 class="bg-sub">旋转：两种相反的思路</h3>
+              <p class="prose">旋转可以用两种相反的思路理解，它们都能表达“绕轴 n 转 θ”，但看问题的角度完全不同。一种把旋转当作<strong>作用在坐标上的变换</strong>：一张矩阵把整组坐标线性地转过去，罗德里格公式负责从轴和角度直接构造这张矩阵。另一种把旋转当作<strong>一个对象本身</strong>：四元数（几何代数里叫旋转子）把旋转“装”进四个数里，再用它去包裹向量。</p>
+              <div class="rot-block">
+                <h4><span class="rot-tag">① 变换</span>旋转矩阵 · 罗德里格公式</h4>
+                <div class="diagram"><img src="/images/rot-1.svg" alt="旋转矩阵与罗德里格公式示意" loading="lazy"><div class="caption">旋转矩阵：输入向量 v，经矩阵 R 一次乘法得到 v'；R 由轴 n 与角度 θ 用罗德里格公式构造。它是一张“线性变换表”，对整组坐标一视同仁。</div></div>
+                <p class="prose">矩阵把旋转表达为一次乘法，与位移、缩放统一在同一套运算里，是引擎与 Shader 里的标准形态。代价是九个数冗余、重复累乘会积累浮点漂移，需要定期正交化修正——它更像“怎么算”，而不是“旋转是什么”。</p>
+              </div>
+              <div class="rot-block">
+                <h4><span class="rot-tag">② 对象</span>旋转子 / 四元数</h4>
+                <div class="diagram"><img src="/images/rot-2.svg" alt="旋转子与四元数共轭示意" loading="lazy"><div class="caption">四元数 / 旋转子：把旋转装进 q 这一个对象里，向量被“夹”在中间 v' = q·v·q*；在单位球面上做 SLERP，就能在两次旋转之间平滑地走弧线。</div></div>
+                <p class="prose">旋转子是“旋转本身”：四个数、归一化即稳定、组合即乘法，SLERP 让相机旋转顺滑、绝不抖动，也没有万向节死锁。它更像“旋转是什么”，而不是“怎么算”——后面手柄与 VR 的相机都依赖它。</p>
+              </div>
+              <div class="pull">“建模就是给每个点一个坐标；旋转是改变坐标的规则；投影是把三维坐标变成屏幕上的二维。”</div>
+              <p class="prose">后面的 Shader 逐像素计算、Compute 更新粒子、手柄移动相机、VR 生成双视图——全都建立在这套坐标与变换之上。先有这些基础，再谈高复杂度图案才不悬空。</p>
+              <details class="drawer"><summary>建议讲述：约 5 分钟</summary><div class="drawer-content">用“把一个点放到画面里”当例子：先给坐标，再旋转，再投影到屏幕。旋转部分按两种相反的思路讲：先讲矩阵 / 罗德里格（变换作用于坐标），再讲旋转子 / 四元数（旋转本身是一个对象），并点出为什么相机这类需要连续旋转与插值的场合最终选择了后者。</div></details>
+            </div>
+          </div>
+        </section>
+        <section class="chapter shell">
+          <div class="chapter-grid">
+            <div class="chapter-no">02 / API &amp; RAYMARCH</div>
+            <div>
+              <h2>技术地基：<br>图形 API 与 Ray Marching</h2>
+              <p class="lead">看 demo 之前，先弄清楚两件事：图形 API 给了我们什么能力，以及 Ray Marching 这个常用手法是怎么工作的。它们是后面所有分形、Shader 与 VR 实验的共同地基。</p>
+              <p class="prose">图形 API（WebGL / WebGPU）最基本的能力，是把“每个像素的运行”交给你：写一个片元着色器，GPU 为屏幕上的每个像素并行运行它，并把时间、参数等作为 uniform 传进去。真正能“画出规则”的图案，大多就靠这两点。</p>
+              <div class="diagram">
+                <svg viewBox="0 0 800 250" role="img" aria-label="屏幕像素与着色器的关系示意图" style="width:100%;height:auto">
+                  <defs>
+                    <marker id="px-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#706f67"/></marker>
+                    <linearGradient id="px-out" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d53ff"/><stop offset=".5" stop-color="#d6ff4d"/><stop offset="1" stop-color="#ff6b96"/></linearGradient>
+                  </defs>
+                  <text x="52" y="30" font-size="14" fill="#171713">屏幕 = 像素网格</text>
+                  <g>
+                    <rect x="52" y="48" width="34" height="34" fill="#6d53ff"/><rect x="91" y="48" width="34" height="34" fill="#d6ff4d"/><rect x="130" y="48" width="34" height="34" fill="#ff6b96"/><rect x="169" y="48" width="34" height="34" fill="#171713"/>
+                    <rect x="52" y="87" width="34" height="34" fill="#706f67"/><rect x="91" y="87" width="34" height="34" fill="#6d53ff"/><rect x="130" y="87" width="34" height="34" fill="#d6ff4d"/><rect x="169" y="87" width="34" height="34" fill="#ff6b96"/>
+                    <rect x="52" y="126" width="34" height="34" fill="#171713"/><rect x="91" y="126" width="34" height="34" fill="#ff6b96"/><rect x="130" y="126" width="34" height="34" fill="#6d53ff"/><rect x="169" y="126" width="34" height="34" fill="#d6ff4d"/>
+                  </g>
+                  <text x="52" y="180" font-size="12" fill="#706f67">每个像素有坐标 uv（x, y）</text>
+                  <line x1="207" y1="100" x2="244" y2="100" stroke="#706f67" stroke-width="2" marker-end="url(#px-arrow)"/>
+                  <g>
+                    <rect x="248" y="48" width="272" height="152" rx="6" fill="#fbfaf4" stroke="#171713" stroke-width="1.5"/>
+                    <text x="264" y="74" font-size="13" fill="#6d53ff">片元着色器 · fragment shader</text>
+                    <text x="264" y="102" font-size="13" fill="#171713" font-family="'DM Mono',monospace" xml:space="preserve">void main() {</text>
+                    <text x="264" y="124" font-size="13" fill="#171713" font-family="'DM Mono',monospace" xml:space="preserve">  vec3 c = f(uv, time, params);</text>
+                    <text x="264" y="146" font-size="13" fill="#171713" font-family="'DM Mono',monospace" xml:space="preserve">  gl_FragColor = vec4(c, 1.0);</text>
+                    <text x="264" y="168" font-size="13" fill="#171713" font-family="'DM Mono',monospace" xml:space="preserve">}</text>
+                    <text x="264" y="190" font-size="12" fill="#706f67">输入：坐标 / 时间 / 参数 → 输出：颜色</text>
+                  </g>
+                  <line x1="524" y1="124" x2="556" y2="124" stroke="#706f67" stroke-width="2" marker-end="url(#px-arrow)"/>
+                  <g>
+                    <rect x="560" y="48" width="150" height="42" rx="4" fill="url(#px-out)"/>
+                    <text x="560" y="112" font-size="13" fill="#171713">输出：像素颜色</text>
+                    <text x="560" y="134" font-size="12" fill="#706f67">GPU 并行运行每个像素</text>
+                  </g>
+                  <text x="52" y="228" font-size="12" fill="#706f67">GPU 同时为成千上万个像素运行同一个函数：每个像素读自己的坐标，算出自己的颜色。</text>
+                </svg>
+                <div class="caption">片元着色器与像素：屏幕上的每个像素都运行一次同一个函数，输入坐标（uv）、时间与参数，输出该像素的颜色；GPU 让这些计算并行发生——这是图形 API 的基础能力。</div>
+              </div>
+              <div class="grid-2">
+                <div class="card"><h3>片元着色器</h3><p>每个像素运行一次同一个函数：输入坐标 uv，输出颜色；形状、光照、阴影都从这里算出来。</p></div>
+                <div class="card"><h3>uniform 与参数</h3><p>时间、分辨率、交互输入以 uniform 传入，让图案动起来、也可被观众改变。</p></div>
+                <div class="card"><h3>WebGL / WebGPU</h3><p>浏览器图形 API：WebGPU 更进一步提供 compute shader，让 GPU 不只是“画”，还能“算”。</p></div>
+                <div class="card"><h3>并行</h3><p>GPU 同时处理成千上万个像素 / 粒子：同一个函数在不同坐标上并行运行。</p></div>
+              </div>
+              <div class="pull">“画面不是一个整体，而是每个像素各自算出来的一格颜色。”</div>
+              <h3 class="bg-sub">Ray Marching：不用建模也能画空间</h3>
+              <p class="prose">Ray Marching 是 3D 画面常用的一种手法：不提前建网格模型，而是用距离函数（SDF）回答“这个点离表面多远”，再沿视线一步步前进，直到碰到表面。这样就能直接渲染分形、反射、布尔运算等隐式几何。</p>
+              <div class="diagram"><img src="https://upload.wikimedia.org/wikipedia/commons/7/72/Visualization_of_SDF_ray_marching_algorithm.png" alt="SDF ray marching diagram" loading="lazy"><div class="caption">Ray Marching / SDF：每一步根据距离场决定安全的前进距离。图片：Wikimedia Commons。</div></div>
+              <div class="grid-2">
+                <div class="card"><h3>SDF：距离场</h3><p>一个函数告诉你“当前点离最近的表面有多远”，正负号表示在表面内还是外。</p></div>
+                <div class="card"><h3>沿射线步进</h3><p>从相机出发，每次按 SDF 给出的安全距离前进，直到接近表面或超出行程。</p></div>
+              </div>
+              <p class="prose">真正值得反复调整的往往不是公式本身，而是它周围的观看条件：相机、空间重复、表面着色、轨迹、颜色映射和迭代预算。这些条件决定同一套规则最后呈现为安静图案、膨胀世界还是几乎无法预测的运动。</p>
+              <details class="drawer"><summary>建议讲述：这一节约 8 分钟</summary><div class="drawer-content">先用“像素↔着色器”建立 API 直觉：每个像素是一个函数调用；再讲 uniform 让图案动起来；然后用 SDF / Ray Marching 解释为什么不需要预先建模也能描述空间。始终回到“API 给了什么能力，手法怎样用它”。</div></details>
+            </div>
+          </div>
+        </section>
+        <section class="chapter shell">
+          <div class="chapter-grid">
+            <div class="chapter-no">03 / MY PATH</div>
+            <div>
+              <h2>我的尝试：<br>从工具到世界</h2>
+              <p class="lead">这不是一条从“不会图形学”到“掌握图形学”的直线，而是一连串对反馈速度的追问：能不能更快看见？能不能更容易改变？能不能让系统自己长出下一步？</p>
+              <p class="prose">下面用五个阶段和十三个 demo，把这条线具体展开。这些 demo 更像实验记录而不是作品集：有的证明一个公式能变成图像，有的证明一个工具能让实验变快，有的则暴露出下一步的问题。播放前先告诉听众应该观察什么，播放后再说它如何影响下一阶段。</p>
+              <div class="timeline">
+                <div class="moment"><time>起步</time><div><h3>阶段一：先用 Three.js / PixiJS 快速作图</h3><p>Quatrefoil 与 Phlox 先建立了即时的视觉反馈：框架把场景、相机、精灵和绘制循环变成可用的创作语言。</p></div></div>
+                <div class="moment"><time>下钻</time><div><h3>阶段二：直接写 WebGL Shader</h3><p>Ray Marching 与四元数分形把“图像”还原成坐标、时间和参数上的函数计算。</p></div></div>
+                <div class="moment"><time>扩展</time><div><h3>阶段三：WebGPU 与 Compute Shader</h3><p>WGSL 与 GPU 通用计算让状态可在显存中持续演化，渲染只是结果被看见的最后一步。</p></div></div>
+                <div class="moment"><time>交互</time><div><h3>阶段四：手柄成为视角控制</h3><p>输入映射、坐标变换和相机运动让空间不再是静态展示，而是可以被身体化探索的场所。</p></div></div>
+                <div class="moment"><time>进入</time><div><h3>阶段五：VR 中的更多尝试</h3><p>双眼视图、头部追踪和实时性能预算，把生成式规则从屏幕图案推进为可置身其中的世界。</p></div></div>
+              </div>
+              <div id="stage-blocks"></div>
+              <div class="speaker-note"><strong>讲者提示：</strong>五个阶段各约 3 分钟，每段 demo 播放约 1 分钟，剩余时间讲“看什么”和“它为什么改变了下一阶段”。网络不稳定时，可把 iframe 替换成提前录好的片段。</div>
+            </div>
+          </div>
+        </section>
+        <section class="chapter shell">
+          <div class="chapter-grid">
+            <div class="chapter-no">04 / FRICTION</div>
+            <div>
+              <h2>真正费力的部分：<br>调试、数学与状态</h2>
+              <p class="lead">这些 demo 看上去像一段段“效果”，但开发过程里最耗时间的往往不是写出第一个画面，而是让它可解释、可控制、可持续地运行。把困难说出来，才自然引出 AI Coding 可以帮到哪里、又不能替代什么。</p>
+              <p class="prose">从已有仓库看，这不是单一的 Shader 难题。<a href="https://github.com/WebGPU-Art/soluble" target="_blank" rel="noreferrer">WebGPU-Art/soluble</a> 同时组织 WGSL、TypeScript、参数、bind group 与手柄控制；<a href="https://github.com/ShapeShading/vr-dive/tree/greddysnake" target="_blank" rel="noreferrer">vr-dive 的 greddysnake 分支</a> 则把 Ray Marching 放进 VR 的视角和交互约束。困难会在图形、数值、输入和运行环境之间来回传导。</p>
+              <div class="friction-grid">
+                <article class="friction-card">
+                  <div class="friction-no">01 / DEBUG</div>
+                  <h3>黑屏、伪影与“它为什么没动”</h3>
+                  <p>Shader 的错误常常没有堆栈：一个坐标系翻转、uniform 没更新、buffer 的布局不一致，结果可能是黑屏、闪烁或形状完全不对。WebGPU 的 bind group、shader module 和 render / compute pipeline 增加了资源匹配的检查面。</p>
+                  <div class="friction-links"><a href="https://github.com/WebGPU-Art/soluble" target="_blank" rel="noreferrer">soluble：WGSL / TS / bind group ↗</a><a href="https://www.google.com/search?q=WebGPU+validation+error+shader+debugging" target="_blank" rel="noreferrer">WebGPU validation errors ↗</a></div>
+                  <p class="friction-takeaway"><strong>费力点：</strong>把“画面不对”翻译成一个可定位的资源、坐标或管线问题；需要可视化中间值，而不只是盯着最终画面。</p>
+                </article>
+                <article class="friction-card">
+                  <div class="friction-no">02 / MATH</div>
+                  <h3>公式能跑，不等于能看</h3>
+                  <p>四元数、Mandelbox、SDF 和空间折叠都涉及迭代、距离估计与浮点精度。迭代次数过低会丢细节，过高会超出实时预算；距离估计不稳会穿透表面；颜色映射、法线估计和相机又会放大微小误差。</p>
+                  <div class="friction-links"><a href="https://www.bilibili.com/video/BV1Ug4y1P7Dy/" target="_blank" rel="noreferrer">四元数分形 demo ↗</a><a href="https://www.bilibili.com/video/BV1v3NS62EPN/" target="_blank" rel="noreferrer">三维空间精度问题 ↗</a><a href="https://www.google.com/search?q=ray+marching+distance+estimator+precision" target="_blank" rel="noreferrer">Distance estimator & precision ↗</a></div>
+                  <p class="friction-takeaway"><strong>费力点：</strong>要同时调公式、步数、epsilon、镜头和采样。数学正确只是起点；视觉稳定和性能可接受才是作品成立的条件。</p>
+                </article>
+                <article class="friction-card">
+                  <div class="friction-no">03 / STATE</div>
+                  <h3>GPU 的状态怎样被安全地传下去</h3>
+                  <p>生成式作品一旦不只画一帧，就会有状态：粒子、元胞、参数、时间或交互输入。soluble 的 Compute Shader 以 storage buffer 保存可读写的 base points，再让后续管线使用同一份数据；这要求对数据布局、读写顺序和帧间更新有明确模型。</p>
+                  <div class="friction-links"><a href="https://github.com/WebGPU-Art/soluble#bind-groups" target="_blank" rel="noreferrer">soluble：Compute / storage buffer ↗</a><a href="https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units" target="_blank" rel="noreferrer">GPGPU Wiki ↗</a><a href="https://www.google.com/search?q=WebGPU+storage+buffer+alignment" target="_blank" rel="noreferrer">Storage-buffer alignment ↗</a></div>
+                  <p class="friction-takeaway"><strong>费力点：</strong>从“写一个函数”变成“管理一个持续演化的系统”：CPU / GPU 的数据边界、buffer 对齐、生命周期和调度都要被说清楚。</p>
+                </article>
+                <article class="friction-card">
+                  <div class="friction-no">04 / EMBODIMENT</div>
+                  <h3>手柄、相机与 VR 的舒适边界</h3>
+                  <p>手柄轴值并不能直接拿来移动相机：需要 dead zone、速度曲线、delta time 和坐标变换。进入 VR 后，双眼视图和头部追踪还会放大延迟与运动设计的问题；一段在桌面上成立的 Ray Marching，在头显里必须重新计算采样与帧率预算。</p>
+                  <div class="friction-links"><a href="https://github.com/WebGPU-Art/soluble" target="_blank" rel="noreferrer">soluble：gamepad 参数 ↗</a><a href="https://github.com/ShapeShading/vr-dive/tree/greddysnake" target="_blank" rel="noreferrer">vr-dive：VR Ray Marching ↗</a><a href="https://www.google.com/search?q=VR+locomotion+comfort+motion+to+photon" target="_blank" rel="noreferrer">VR comfort / latency ↗</a></div>
+                  <p class="friction-takeaway"><strong>费力点：</strong>优化的目标不是单纯更高帧率，而是让人能自然探索空间；画面、输入和身体感受必须一起调试。</p>
+                </article>
+              </div>
+              <div class="pull">“在生成式项目中，调试不是创作之后的清理工作；它本身就是探索规则、验证直觉、决定参数边界的过程。”</div>
+              <div class="grid-2">
+                <div class="card"><h3>AI 最能降低的摩擦</h3><p>解释报错与 API、生成最小复现、翻译 GLSL / WGSL、列出变量检查表、为公式写可视化测试，或协助对比两种实现。</p></div>
+                <div class="card"><h3>仍需要作者判断的部分</h3><p>这个误差是否有视觉价值？这个镜头是否让空间成立？这个控制是否舒适？哪些参数值得暴露给观众？这些都无法由“代码能运行”自动推出。</p></div>
+              </div>
+              <details class="drawer"><summary>建议讲述：这一节约 5 分钟</summary><div class="drawer-content">每张难点卡讲 45—60 秒。不要把它讲成“踩坑列表”，而是用“现象 → 排查方式 → 创作上的判断”串起来。例如：先看到闪烁，再定位距离估计或精度，再决定是否把这种不稳定变成视觉语言。最后用两张卡明确 AI Coding 的边界，再进入下一节。</div></details>
+            </div>
+          </div>
+        </section>
+        <section class="chapter shell">
+          <div class="chapter-grid">
+            <div class="chapter-no">05 / AI CODING</div>
+            <div>
+              <h2>AI Coding：<br>把想法变成实验</h2>
+              <p class="lead">AI Coding 最适合生成式艺术的地方，不是替我决定作品长什么样，而是把“我想试一个假设”到“我看见它运行”的距离缩短。</p>
+              <p class="prose">生成式艺术里有很多“半懂不懂但很想试”的时刻：知道想要一种结构，却不知道从哪个距离函数开始；知道一个吸引子的名字，却不熟悉方程。AI 能把模糊意图翻译成一组可以运行、可以失败、可以继续追问的实验。</p>
+              <div class="grid-2">
+                <div class="card"><h3>解释</h3><p>把不熟悉的公式、WGSL/GLSL API 或仓库拆成可修改的问题。</p></div>
+                <div class="card"><h3>翻译</h3><p>在 GLSL、WGSL、JavaScript、Rust 和 VR 框架间搬运想法。</p></div>
+                <div class="card"><h3>变体</h3><p>探索颜色、镜头、空间折叠、噪声与参数范围。</p></div>
+                <div class="card"><h3>诊断</h3><p>解释伪影、精度不足、性能瓶颈和交互 bug。</p></div>
+              </div>
+              <div class="pull">AI 很擅长把“试试看”变成代码；但“什么值得继续看”仍然需要人的判断。</div>
+              <p class="prose">模型越容易生成代码，人越需要判断：这个变化真正改变了结构，还是只换了颜色？结果是值得探索的空间，还是常见案例的表面拼接？AI 让代码更便宜，也让选择更重要。</p>
+              <details class="drawer"><summary>一个适合现场演示的 AI Coding 回路</summary><div class="drawer-content"><ol><li>先描述视觉目标，不急着指定实现。</li><li>要求 AI 写出最小可运行版本。</li><li>只改一个变量：距离函数、迭代次数、颜色或相机。</li><li>把失败作为反馈。</li><li>总结哪些参数真正改变了结构。</li></ol></div></details>
+              <details class="drawer"><summary>建议讲述：AI Coding 约 6 分钟</summary><div class="drawer-content">最好展示三次失败：第一次能运行但形状不对，第二次结构对了但性能差，第三次才开始有视觉方向。这样可以说明 AI 的价值是扩大实验次数，而不是一次性给出正确答案。代码审查、许可证、数值稳定性和性能边界仍然需要人负责。</div></details>
+            </div>
+          </div>
+        </section>
+        <section class="chapter shell">
+          <div class="chapter-grid">
+            <div class="chapter-no">06 / FUTURE</div>
+            <div>
+              <h2>未来的想象：<br>作品是一个入口</h2>
+              <p class="lead">未来的生成式艺术可能不再以“最终图片”结束。它会更像一个可以进入的规则空间：你可以改变参数、加入动作，甚至让另一个 agent 继续修改它。</p>
+              <p class="prose">更有意思的方向不是让模型自动生成更复杂的画面，而是让作品暴露自己的生成机制：观众知道哪些参数可改，知道动作怎样进入系统，也能看到一次变化由什么规则造成。这会让作品同时像作品、工具和实验室。</p>
+              <div class="grid-2">
+                <div class="card"><h3>从 prompt 到 parameter space</h3><p>让语义映射成可探索的参数空间。</p></div>
+                <div class="card"><h3>从观看到共同演化</h3><p>让行为成为系统状态，作品每次生成不同版本。</p></div>
+                <div class="card"><h3>从作品到个人引擎</h3><p>Shader 片段、规则库、renderer 和 agent 形成持续积累。</p></div>
+                <div class="card"><h3>从“更像”到“更可理解”</h3><p>让系统暴露规则、来源、参数和限制。</p></div>
+              </div>
+              <div class="pull">未来最值得设计的，不是更多结果，而是更好的探索空间。</div>
+              <p class="prose">这也带来可理解性、可持续性和作者性的问题：观众能否理解自己的参与？实时计算和模型调用的成本如何进入作品？规则、素材、代码和模型共同参与时，贡献如何被描述？</p>
+              <div class="tags"><span class="tag">规则</span><span class="tag">反馈</span><span class="tag">参数</span><span class="tag">空间</span><span class="tag">协作</span><span class="tag">判断</span></div>
+              <details class="drawer"><summary>最后带走的三个问题</summary><div class="drawer-content"><ol><li>我是在制作一个结果，还是在设计一个会产生结果的系统？</li><li>我能否让观众看懂一次变化由哪个规则造成？</li><li>AI 帮我扩大了什么搜索空间，又替我隐藏了什么判断？</li></ol></div></details>
+              <details class="drawer"><summary>建议讲述：未来约 4 分钟</summary><div class="drawer-content">不要预测某个具体产品。回到创作现场：作品怎样让观众进入参数空间？agent 怎样参与修改而不遮蔽规则？系统怎样留下可追溯的过程？用这些问题收束。</div></details>
+            </div>
+          </div>
+        </section>
+        <section class="chapter shell">
+          <div class="chapter-grid">
+            <div class="chapter-no">07 / BEYOND</div>
+            <div>
+              <h2>不止代码：<br>其他的生成艺术工具</h2>
+              <p class="lead">今天这一路都是从“写 Shader、写规则”出发的，但这远不是生成式艺术的全貌。还有一大批不写传统代码的工具，靠节点、参数与 AI 也能生成精美作品。它们在我今天分享的范围之外，却值得被知道。</p>
+              <p class="prose">这些工具的共性依然是“定义规则，让结果自动出现”，只是输入不再是文本代码：拖连线、调参数、拼节点，或只用一句提示词交给模型。下面挑几个有代表性的，方便之后自己探索。</p>
+              <div class="grid-2">
+                <div class="card"><h3>TouchDesigner</h3><p>节点式实时视觉编程，现场演出与交互装置常用；连线、参数、缓存全在节点图里。</p></div>
+                <div class="card"><h3>Houdini</h3><p>节点式程序化特效，粒子、破碎、地形都能用节点网络“生成”，被影视行业大量使用。</p></div>
+                <div class="card"><h3>Blender 几何节点</h3><p>不写 Python 也能做程序化建模：用节点把网格、分布、噪声组合成复杂几何。</p></div>
+                <div class="card"><h3>Grasshopper</h3><p>Rhino 里的参数化设计插件，建筑师常用它把逻辑变成可调节的形体。</p></div>
+                <div class="card"><h3>ComfyUI / Stable Diffusion</h3><p>把 AI 图像生成做成节点工作流，提示词、模型、采样器用连线组合，介于编程与工具之间。</p></div>
+                <div class="card"><h3>Max MSP / vvvv</h3><p>节点式实时媒体：声音、图像、交互都可以用“接线”的方式搭起来。</p></div>
+              </div>
+              <div class="pull">“是否写代码，不是生成式艺术的分界线；分界线是：你有没有在定义一套会让结果自己出现的规则。”</div>
+              <details class="drawer"><summary>为什么要提这些工具</summary><div class="drawer-content">我自己的路径几乎全程是代码（Shader / WebGPU / VR），这些工具我并没有深入用过，但它们证明了“生成”可以属于不同人群：设计师、建筑师、音乐人、艺术家都能找到各自的入口。把它们放在结尾，是为了避免把生成式艺术讲成“只会写代码的人”的事。</div></details>
+            </div>
+          </div>
+        </section>
+        <section class="closing shell">
+          <div>
+            <div class="eyebrow">END / BEGIN AGAIN</div>
+            <h2>空间没有尽头，<br>创意也是</h2>
+            <p class="hero-copy" style="margin:auto">讲了这么多规则，<br>真正想留下的，<br>只有最后这一件事。</p>
+            <p class="prose" style="max-width:760px;margin:34px auto 0">AI Coding 改变的不只是写代码的速度，而是让很多曾因为太难、太陌生而被搁置的创意，第一次有机会被真正做出来。过去我们往往只能沿着自己熟悉的规则走；现在每个人都能更快地试探那些不熟悉的规则。</p>
+            <p class="prose" style="max-width:760px;margin:18px auto 0">所以最后只想问一句：<strong>如果敢把那个模糊的想法交给规则和 AI，它会把你带进一个什么样的空间？</strong>规则只是入口，空间没有尽头，创意因此也没有尽头——而门后面永远还有下一扇门。</p>
+          </div>
+        </section>
+      </main>
+      <footer class="shell"><span>题叶 · Generative Art 分享</span><span><a href="https://space.bilibili.com/14227306/upload/video">视频原始资料</a> · <a href="https://github.com/ShapeShading/vr-dive/tree/greddysnake">代码节点</a></span></footer>
+    </div>
+    <script type="module" src="/src/render.js"></script>
+  </body>
+</html>

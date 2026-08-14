@@ -1,0 +1,4114 @@
+{
+  "dataset": "tiye-bilibili-chronology-screening",
+  "creator": {
+    "name": "题叶",
+    "mid": "14227306",
+    "profile": "https://space.bilibili.com/14227306"
+  },
+  "collected_at": "2026-08-13",
+  "purpose": "对 2026-08-14 抓取的 454 条完整投稿做全量筛选：keep=图形学/生成式艺术主线（分类见 graphics-video-raw.json），keep_adjacent=方法论/工具/交互媒介邻近材料，exclude=原神/Calcit/Respo/通用工程。",
+  "counts": {
+    "keep:fractal": 35,
+    "keep:shader-webgpu": 25,
+    "keep:vr-spatial": 14,
+    "exclude:general": 133,
+    "keep:generative-ui": 5,
+    "exclude:calcit": 55,
+    "exclude:respo": 18,
+    "keep_adjacent": 14,
+    "keep:cellular-rule": 9,
+    "keep:procedural-pattern": 40,
+    "keep:attractor": 16,
+    "keep:geometry-math": 13,
+    "exclude:genshin": 55,
+    "keep:framework-demo": 22
+  },
+  "videos": [
+    {
+      "date": "2026-07-19",
+      "bvid": "BV1eAKB6jEF4",
+      "title": "Mandelbox 切片探索",
+      "url": "https://www.bilibili.com/video/BV1eAKB6jEF4/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2026-07-13",
+      "bvid": "BV1v3NS62EPN",
+      "title": "一些三维空间中的精度不足",
+      "url": "https://www.bilibili.com/video/BV1v3NS62EPN/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2026-07-05",
+      "bvid": "BV12kTm6eEXJ",
+      "title": "太空电梯(但是 AI 随便画的)",
+      "url": "https://www.bilibili.com/video/BV12kTm6eEXJ/",
+      "status": "keep",
+      "category": "vr-spatial",
+      "reason": ""
+    },
+    {
+      "date": "2026-06-07",
+      "bvid": "BV1xqE46qEh6",
+      "title": "Markdown HTML Docco 一些碎碎念",
+      "url": "https://www.bilibili.com/video/BV1xqE46qEh6/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2026-05-30",
+      "bvid": "BV1DFVV6oEQP",
+      "title": "A2UI 思路的 edn-renderer 小工具",
+      "url": "https://www.bilibili.com/video/BV1DFVV6oEQP/",
+      "status": "keep",
+      "category": "generative-ui",
+      "reason": ""
+    },
+    {
+      "date": "2026-05-24",
+      "bvid": "BV1htGH62EiV",
+      "title": "VR RayMarching 更多图案",
+      "url": "https://www.bilibili.com/video/BV1htGH62EiV/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2026-05-23",
+      "bvid": "BV118GB6JEam",
+      "title": "Koka 代数效应实现 React Hooks 的一个尝试",
+      "url": "https://www.bilibili.com/video/BV118GB6JEam/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2026-05-13",
+      "bvid": "BV13h5m6tEGW",
+      "title": "3D Apollonian Twist",
+      "url": "https://www.bilibili.com/video/BV13h5m6tEGW/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2026-05-04",
+      "bvid": "BV1KdReBLEpj",
+      "title": "Ray Marching 大法好!",
+      "url": "https://www.bilibili.com/video/BV1KdReBLEpj/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2026-05-01",
+      "bvid": "BV1TMRuB3EtQ",
+      "title": "Calcit 近期更新, 文字外延等",
+      "url": "https://www.bilibili.com/video/BV1TMRuB3EtQ/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2026-04-26",
+      "bvid": "BV1hCovBFEjR",
+      "title": "多面体镜面反射图案二",
+      "url": "https://www.bilibili.com/video/BV1hCovBFEjR/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2026-04-19",
+      "bvid": "BV1MrdfBRECk",
+      "title": "多面体镜面反射图案",
+      "url": "https://www.bilibili.com/video/BV1MrdfBRECk/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2026-04-11",
+      "bvid": "BV1khQMBRE3u",
+      "title": "VR 看正多胞体球极投影",
+      "url": "https://www.bilibili.com/video/BV1khQMBRE3u/",
+      "status": "keep",
+      "category": "vr-spatial",
+      "reason": ""
+    },
+    {
+      "date": "2026-04-02",
+      "bvid": "BV1BA9wBqEmY",
+      "title": "3D 贪食蛇(改进二)",
+      "url": "https://www.bilibili.com/video/BV1BA9wBqEmY/",
+      "status": "keep",
+      "category": "vr-spatial",
+      "reason": ""
+    },
+    {
+      "date": "2026-03-31",
+      "bvid": "BV1D1XkBTEa9",
+      "title": "3D 贪食蛇(改进)",
+      "url": "https://www.bilibili.com/video/BV1D1XkBTEa9/",
+      "status": "keep",
+      "category": "vr-spatial",
+      "reason": ""
+    },
+    {
+      "date": "2026-03-28",
+      "bvid": "BV1SaXVBpEz4",
+      "title": "3D贪食蛇",
+      "url": "https://www.bilibili.com/video/BV1SaXVBpEz4/",
+      "status": "keep",
+      "category": "vr-spatial",
+      "reason": ""
+    },
+    {
+      "date": "2026-03-19",
+      "bvid": "BV1M6AVz5EtE",
+      "title": "猜想: 界面仔也算上下文工程师",
+      "url": "https://www.bilibili.com/video/BV1M6AVz5EtE/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2026-03-14",
+      "bvid": "BV1SRw4z7ENg",
+      "title": "Calcit 更新记录: schema 类型标注, defstruct defenum 等",
+      "url": "https://www.bilibili.com/video/BV1SRw4z7ENg/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2026-02-10",
+      "bvid": "BV1JWF9ziEpc",
+      "title": "Calcit 更新记录: Traits",
+      "url": "https://www.bilibili.com/video/BV1JWF9ziEpc/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2026-01-28",
+      "bvid": "BV1B6zXBVEA5",
+      "title": "电影 Her 值得借鉴的 AI 人机交互(吐槽和讲解)",
+      "url": "https://www.bilibili.com/video/BV1B6zXBVEA5/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2026-01-25",
+      "bvid": "BV18DzDBZExw",
+      "title": "Calcit 更新记录: 类型标注相关的思考",
+      "url": "https://www.bilibili.com/video/BV18DzDBZExw/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2026-01-15",
+      "bvid": "BV1JAkFBzECf",
+      "title": "Respo 更新记录: 组件级监听器的说明",
+      "url": "https://www.bilibili.com/video/BV1JAkFBzECf/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2025-12-28",
+      "bvid": "BV1Rbv6BtE48",
+      "title": "Calcit 语言依赖命令行接入 AI 代码生成的探索",
+      "url": "https://www.bilibili.com/video/BV1Rbv6BtE48/",
+      "status": "keep_adjacent",
+      "category": "adjacent",
+      "reason": "Calcit 语言依赖命令行接入 AI 代码生成的探索"
+    },
+    {
+      "date": "2025-12-14",
+      "bvid": "BV1d6miBmERV",
+      "title": "VR测试, 144 柄飞剑",
+      "url": "https://www.bilibili.com/video/BV1d6miBmERV/",
+      "status": "keep",
+      "category": "vr-spatial",
+      "reason": ""
+    },
+    {
+      "date": "2025-12-11",
+      "bvid": "BV1jem3B1EaR",
+      "title": "三仙归洞 / 字典序分数索引",
+      "url": "https://www.bilibili.com/video/BV1jem3B1EaR/",
+      "status": "keep",
+      "category": "cellular-rule",
+      "reason": ""
+    },
+    {
+      "date": "2025-12-06",
+      "bvid": "BV1ae2HBaEn3",
+      "title": "shader bg 项目阶段收尾",
+      "url": "https://www.bilibili.com/video/BV1ae2HBaEn3/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2025-12-06",
+      "bvid": "BV1wY2RBGEyC",
+      "title": "VR 俄罗斯方块试玩",
+      "url": "https://www.bilibili.com/video/BV1wY2RBGEyC/",
+      "status": "keep",
+      "category": "vr-spatial",
+      "reason": ""
+    },
+    {
+      "date": "2025-11-29",
+      "bvid": "BV1WiSFBaEzh",
+      "title": "测试手柄, 晕车勿入",
+      "url": "https://www.bilibili.com/video/BV1WiSFBaEzh/",
+      "status": "keep",
+      "category": "vr-spatial",
+      "reason": ""
+    },
+    {
+      "date": "2025-11-26",
+      "bvid": "BV1MpUvBNE8k",
+      "title": "VR PongWar 试验",
+      "url": "https://www.bilibili.com/video/BV1MpUvBNE8k/",
+      "status": "keep",
+      "category": "vr-spatial",
+      "reason": ""
+    },
+    {
+      "date": "2025-11-23",
+      "bvid": "BV1F2UNBTEMm",
+      "title": "VR 测试手柄, 晕车勿入",
+      "url": "https://www.bilibili.com/video/BV1F2UNBTEMm/",
+      "status": "keep",
+      "category": "vr-spatial",
+      "reason": ""
+    },
+    {
+      "date": "2025-11-13",
+      "bvid": "BV19iCtBCEaq",
+      "title": "shader-bg 开发记录 11-13",
+      "url": "https://www.bilibili.com/video/BV19iCtBCEaq/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2025-10-29",
+      "bvid": "BV12hyWBsEEJ",
+      "title": "用 Shader 做桌面背景动画的尝试",
+      "url": "https://www.bilibili.com/video/BV12hyWBsEEJ/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2025-10-24",
+      "bvid": "BV1aWspzaEuw",
+      "title": "B站\"丐版\" visionOS 客户端",
+      "url": "https://www.bilibili.com/video/BV1aWspzaEuw/",
+      "status": "keep",
+      "category": "vr-spatial",
+      "reason": ""
+    },
+    {
+      "date": "2025-10-23",
+      "bvid": "BV1uusGzAEX2",
+      "title": "台风眼花纹的球",
+      "url": "https://www.bilibili.com/video/BV1uusGzAEX2/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2025-10-04",
+      "bvid": "BV1tuxtz3Eqc",
+      "title": "探索 MoonBit 写 React 应用",
+      "url": "https://www.bilibili.com/video/BV1tuxtz3Eqc/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2025-09-27",
+      "bvid": "BV14EnHzGE8e",
+      "title": "Calcit 开发记录: 关于文档注释的完善度",
+      "url": "https://www.bilibili.com/video/BV14EnHzGE8e/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2025-09-20",
+      "bvid": "BV1sepQzhEU2",
+      "title": "花环",
+      "url": "https://www.bilibili.com/video/BV1sepQzhEU2/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-09-17",
+      "bvid": "BV1iap8zpEUq",
+      "title": "魔力弹珠",
+      "url": "https://www.bilibili.com/video/BV1iap8zpEUq/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-09-14",
+      "bvid": "BV11ppwzRE7X",
+      "title": "cr-map 工具试产 2",
+      "url": "https://www.bilibili.com/video/BV11ppwzRE7X/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2025-09-05",
+      "bvid": "BV1G9a8z6Erv",
+      "title": "cr-mcp 工具试产",
+      "url": "https://www.bilibili.com/video/BV1G9a8z6Erv/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2025-08-23",
+      "bvid": "BV11We6zZEMJ",
+      "title": "糟糕! AI 写起代码比我强多了!",
+      "url": "https://www.bilibili.com/video/BV11We6zZEMJ/",
+      "status": "keep",
+      "category": "generative-ui",
+      "reason": ""
+    },
+    {
+      "date": "2025-08-17",
+      "bvid": "BV1UwY2z5Euf",
+      "title": "Webpaaaaaaaack",
+      "url": "https://www.bilibili.com/video/BV1UwY2z5Euf/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2025-07-12",
+      "bvid": "BV1S5u7zuEnD",
+      "title": "我负责胡说八道, AI 负责瞎编乱画",
+      "url": "https://www.bilibili.com/video/BV1S5u7zuEnD/",
+      "status": "keep",
+      "category": "generative-ui",
+      "reason": ""
+    },
+    {
+      "date": "2025-07-07",
+      "bvid": "BV1hz32zaEDx",
+      "title": "球壳在引力中震荡试验",
+      "url": "https://www.bilibili.com/video/BV1hz32zaEDx/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-07-05",
+      "bvid": "BV1Gx3Qz2Ezg",
+      "title": "Bifurcation 细节展示",
+      "url": "https://www.bilibili.com/video/BV1Gx3Qz2Ezg/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2025-07-05",
+      "bvid": "BV1bX3DzuEvd",
+      "title": "球壳内粒子碰撞试验",
+      "url": "https://www.bilibili.com/video/BV1bX3DzuEvd/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-06-15",
+      "bvid": "BV1jgMbzmEdb",
+      "title": "Calcit 语法树编辑器接入 AI 生成代码试验",
+      "url": "https://www.bilibili.com/video/BV1jgMbzmEdb/",
+      "status": "keep_adjacent",
+      "category": "adjacent",
+      "reason": "Calcit 语法树编辑器接入 AI 生成代码试验"
+    },
+    {
+      "date": "2025-05-31",
+      "bvid": "BV1Vs7wzdEaX",
+      "title": "Calcit 结构化编辑器回顾",
+      "url": "https://www.bilibili.com/video/BV1Vs7wzdEaX/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2025-05-24",
+      "bvid": "BV1o5jtzeEmB",
+      "title": "嵌套球面默比乌斯变换",
+      "url": "https://www.bilibili.com/video/BV1o5jtzeEmB/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-05-24",
+      "bvid": "BV1y6jtz2ESB",
+      "title": "三国像素战争(匀速版)",
+      "url": "https://www.bilibili.com/video/BV1y6jtz2ESB/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2025-05-24",
+      "bvid": "BV1ykjtzLEny",
+      "title": "三国像素战争(A)",
+      "url": "https://www.bilibili.com/video/BV1ykjtzLEny/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2025-05-24",
+      "bvid": "BV1kSj8zEEox",
+      "title": "三国像素战争B",
+      "url": "https://www.bilibili.com/video/BV1kSj8zEEox/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2025-05-12",
+      "bvid": "BV1h179zAEV6",
+      "title": "王心凌画质(VR视角2D)",
+      "url": "https://www.bilibili.com/video/BV1h179zAEV6/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-05-11",
+      "bvid": "BV1Fy5FzWENG",
+      "title": "Game On(React Native Skia 更新)",
+      "url": "https://www.bilibili.com/video/BV1Fy5FzWENG/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2025-05-09",
+      "bvid": "BV1XHVDz7EAh",
+      "title": "VR 手搓烟花",
+      "url": "https://www.bilibili.com/video/BV1XHVDz7EAh/",
+      "status": "keep",
+      "category": "vr-spatial",
+      "reason": ""
+    },
+    {
+      "date": "2025-05-02",
+      "bvid": "BV1MFV3zFEF6",
+      "title": "纸糊的夜景",
+      "url": "https://www.bilibili.com/video/BV1MFV3zFEF6/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-05-01",
+      "bvid": "BV1eAGizgEQn",
+      "title": "前端工具和 LLM 的俩头脑风暴",
+      "url": "https://www.bilibili.com/video/BV1eAGizgEQn/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2025-04-26",
+      "bvid": "BV1t5LRzxEE3",
+      "title": "本故事纯属虚构: 范乙己",
+      "url": "https://www.bilibili.com/video/BV1t5LRzxEE3/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2025-04-20",
+      "bvid": "BV1JfLAzeEQz",
+      "title": "本故事纯属虚构: Rust 大战 Java",
+      "url": "https://www.bilibili.com/video/BV1JfLAzeEQz/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2025-04-19",
+      "bvid": "BV1DU5xz1ErJ",
+      "title": "神笔码良",
+      "url": "https://www.bilibili.com/video/BV1DU5xz1ErJ/",
+      "status": "keep",
+      "category": "generative-ui",
+      "reason": ""
+    },
+    {
+      "date": "2025-04-17",
+      "bvid": "BV1Pp5qzPEvK",
+      "title": "本故事纯属虚构: 前端不存在了",
+      "url": "https://www.bilibili.com/video/BV1Pp5qzPEvK/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2025-04-16",
+      "bvid": "BV1GVogYPE3x",
+      "title": "关于 Warp 小贵程序员不想买这件事",
+      "url": "https://www.bilibili.com/video/BV1GVogYPE3x/",
+      "status": "keep",
+      "category": "generative-ui",
+      "reason": ""
+    },
+    {
+      "date": "2025-04-06",
+      "bvid": "BV1hRRrYUE6K",
+      "title": "调用 Gemini 执行命令行胡言乱语测试: 李清照创业",
+      "url": "https://www.bilibili.com/video/BV1hRRrYUE6K/",
+      "status": "keep_adjacent",
+      "category": "adjacent",
+      "reason": "Gemini 执行命令行测试：AI agent 工具"
+    },
+    {
+      "date": "2025-04-03",
+      "bvid": "BV1DRZUYkEt3",
+      "title": "我的 BUG 哪有这么可爱",
+      "url": "https://www.bilibili.com/video/BV1DRZUYkEt3/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2025-03-29",
+      "bvid": "BV1P1ZwYPEcm",
+      "title": "赛博赏花",
+      "url": "https://www.bilibili.com/video/BV1P1ZwYPEcm/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-03-23",
+      "bvid": "BV1m4XhYgEDc",
+      "title": "大屋顶看樱花",
+      "url": "https://www.bilibili.com/video/BV1m4XhYgEDc/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-03-12",
+      "bvid": "BV1rnQ5YjE76",
+      "title": "冷焰火",
+      "url": "https://www.bilibili.com/video/BV1rnQ5YjE76/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-03-12",
+      "bvid": "BV1FzQpYTE8k",
+      "title": "智能且成熟的 Terminal 程序 Warp 的演示",
+      "url": "https://www.bilibili.com/video/BV1FzQpYTE8k/",
+      "status": "keep_adjacent",
+      "category": "adjacent",
+      "reason": "Warp 演示：AI 终端工具"
+    },
+    {
+      "date": "2025-03-11",
+      "bvid": "BV1C7RvYSEzC",
+      "title": "粒子小旋涡特例",
+      "url": "https://www.bilibili.com/video/BV1C7RvYSEzC/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-03-06",
+      "bvid": "BV1mJRTYyEHD",
+      "title": "假花+默比乌斯变换",
+      "url": "https://www.bilibili.com/video/BV1mJRTYyEHD/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-03-04",
+      "bvid": "BV1fi9HYKEh1",
+      "title": "默比乌斯变换是保角的",
+      "url": "https://www.bilibili.com/video/BV1fi9HYKEh1/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-02-28",
+      "bvid": "BV1inXUYMEW6",
+      "title": "Hopf 纤维丛图案其二",
+      "url": "https://www.bilibili.com/video/BV1inXUYMEW6/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2025-02-28",
+      "bvid": "BV1onXUYMESX",
+      "title": "立方体坠落图案",
+      "url": "https://www.bilibili.com/video/BV1onXUYMESX/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-02-27",
+      "bvid": "BV1wf9PYtE5h",
+      "title": "Mobius 变换网格",
+      "url": "https://www.bilibili.com/video/BV1wf9PYtE5h/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-02-26",
+      "bvid": "BV15FP7erEok",
+      "title": "Hopf 纤维丛图案",
+      "url": "https://www.bilibili.com/video/BV15FP7erEok/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2025-02-20",
+      "bvid": "BV1rhAsezEY4",
+      "title": "放烟花",
+      "url": "https://www.bilibili.com/video/BV1rhAsezEY4/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-02-15",
+      "bvid": "BV1oxANe3ESK",
+      "title": "Hyperbolic Helicoid 动效(还是有点晃)",
+      "url": "https://www.bilibili.com/video/BV1oxANe3ESK/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2025-02-12",
+      "bvid": "BV1dXKLe5EkG",
+      "title": "赛博打铁花(视野较晃)",
+      "url": "https://www.bilibili.com/video/BV1dXKLe5EkG/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-02-12",
+      "bvid": "BV1hAKjeBEcX",
+      "title": "赛博打铁花, 带状 (视野较晃)",
+      "url": "https://www.bilibili.com/video/BV1hAKjeBEcX/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2025-02-09",
+      "bvid": "BV1CaNDeQETC",
+      "title": "Fourwing 吸引子近距离案例（视野晃动）",
+      "url": "https://www.bilibili.com/video/BV1CaNDeQETC/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2025-01-17",
+      "bvid": "BV1YmcdeGE1C",
+      "title": "补一个 MoonBit 语言前端库 Respo 介绍",
+      "url": "https://www.bilibili.com/video/BV1YmcdeGE1C/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2025-01-12",
+      "bvid": "BV1bhcueqEmE",
+      "title": "Caterfoil: 投影产生形变的两个例子",
+      "url": "https://www.bilibili.com/video/BV1bhcueqEmE/",
+      "status": "keep",
+      "category": "geometry-math",
+      "reason": ""
+    },
+    {
+      "date": "2025-01-01",
+      "bvid": "BV1ZnrcYkE4U",
+      "title": "4D 超立方体固定位置视角移动试验",
+      "url": "https://www.bilibili.com/video/BV1ZnrcYkE4U/",
+      "status": "keep",
+      "category": "geometry-math",
+      "reason": ""
+    },
+    {
+      "date": "2024-12-29",
+      "bvid": "BV1KM6hYgEDH",
+      "title": "Caterfoil 开发记录: 宽线段, MoonBit 封装的案例演示",
+      "url": "https://www.bilibili.com/video/BV1KM6hYgEDH/",
+      "status": "keep",
+      "category": "geometry-math",
+      "reason": ""
+    },
+    {
+      "date": "2024-12-25",
+      "bvid": "BV1C4CvYWEoU",
+      "title": "Caterfoil 绘制的分形树",
+      "url": "https://www.bilibili.com/video/BV1C4CvYWEoU/",
+      "status": "keep",
+      "category": "geometry-math",
+      "reason": ""
+    },
+    {
+      "date": "2024-12-08",
+      "bvid": "BV1GVqnYLEN8",
+      "title": "用 VR 试验解释 4D 投影到 2D 屏幕的原理",
+      "url": "https://www.bilibili.com/video/BV1GVqnYLEN8/",
+      "status": "keep",
+      "category": "geometry-math",
+      "reason": ""
+    },
+    {
+      "date": "2024-12-06",
+      "bvid": "BV1dei6YBEkQ",
+      "title": "Caterfoil: 四维空间 hypercube 投影到二维屏幕试验",
+      "url": "https://www.bilibili.com/video/BV1dei6YBEkQ/",
+      "status": "keep",
+      "category": "geometry-math",
+      "reason": ""
+    },
+    {
+      "date": "2024-11-17",
+      "bvid": "BV1XqUjYaEUm",
+      "title": "塑料雪花素材",
+      "url": "https://www.bilibili.com/video/BV1XqUjYaEUm/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2024-11-10",
+      "bvid": "BV1qrmzYNEts",
+      "title": "菱形十二面体镜面素材",
+      "url": "https://www.bilibili.com/video/BV1qrmzYNEts/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2024-11-09",
+      "bvid": "BV1EZDiYqEze",
+      "title": "元胞菌子机(第五弹)（含闪烁画面）",
+      "url": "https://www.bilibili.com/video/BV1EZDiYqEze/",
+      "status": "keep",
+      "category": "cellular-rule",
+      "reason": ""
+    },
+    {
+      "date": "2024-10-31",
+      "bvid": "BV118SHYiEUZ",
+      "title": "差点没被杨戬打死",
+      "url": "https://www.bilibili.com/video/BV118SHYiEUZ/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2024-10-27",
+      "bvid": "BV1sd1uYxEXe",
+      "title": "\"元胞菌子机\"代码实现的说明",
+      "url": "https://www.bilibili.com/video/BV1sd1uYxEXe/",
+      "status": "keep",
+      "category": "cellular-rule",
+      "reason": ""
+    },
+    {
+      "date": "2024-10-26",
+      "bvid": "BV1AG1tYBE8n",
+      "title": "元胞菌子机(第二弹)（含闪烁画面）",
+      "url": "https://www.bilibili.com/video/BV1AG1tYBE8n/",
+      "status": "keep",
+      "category": "cellular-rule",
+      "reason": ""
+    },
+    {
+      "date": "2024-10-26",
+      "bvid": "BV1jr14YfEdV",
+      "title": "元胞菌子机(第三弹)（含闪烁画面）",
+      "url": "https://www.bilibili.com/video/BV1jr14YfEdV/",
+      "status": "keep",
+      "category": "cellular-rule",
+      "reason": ""
+    },
+    {
+      "date": "2024-10-26",
+      "bvid": "BV1Jq14YaEiw",
+      "title": "元胞菌子机(第四弹)（含闪烁画面）",
+      "url": "https://www.bilibili.com/video/BV1Jq14YaEiw/",
+      "status": "keep",
+      "category": "cellular-rule",
+      "reason": ""
+    },
+    {
+      "date": "2024-10-21",
+      "bvid": "BV1cgy7YKEED",
+      "title": "元胞菌子机（含闪烁画面）",
+      "url": "https://www.bilibili.com/video/BV1cgy7YKEED/",
+      "status": "keep",
+      "category": "cellular-rule",
+      "reason": ""
+    },
+    {
+      "date": "2024-09-22",
+      "bvid": "BV13YtUeXEmw",
+      "title": "WebGPU Compute Shader 新手教程(机翻校对)",
+      "url": "https://www.bilibili.com/video/BV13YtUeXEmw/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2024-09-15",
+      "bvid": "BV1mi4Se1E8s",
+      "title": "Render Lorenz attractor in VR",
+      "url": "https://www.bilibili.com/video/BV1mi4Se1E8s/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2024-09-03",
+      "bvid": "BV1FTHxeDEjS",
+      "title": "两分钟解释 React Native WebGPU",
+      "url": "https://www.bilibili.com/video/BV1FTHxeDEjS/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2024-08-18",
+      "bvid": "BV1YHWKexEQZ",
+      "title": "Calcit 开发记录: 展示依赖树",
+      "url": "https://www.bilibili.com/video/BV1YHWKexEQZ/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2024-08-11",
+      "bvid": "BV1apYXeyEV9",
+      "title": "牛顿分形 cosh(z) + cos(z) - 1 素材",
+      "url": "https://www.bilibili.com/video/BV1apYXeyEV9/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2024-08-02",
+      "bvid": "BV1ZciGe7EZw",
+      "title": "牛顿分形 z^5*sin(z)-1 素材",
+      "url": "https://www.bilibili.com/video/BV1ZciGe7EZw/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2024-07-31",
+      "bvid": "BV1fZvxeQETT",
+      "title": "牛顿分形 cosh(z)-1 染色",
+      "url": "https://www.bilibili.com/video/BV1fZvxeQETT/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2024-07-27",
+      "bvid": "BV1vZ421N7GK",
+      "title": "糟糕, 世界变成 Low Poly 了",
+      "url": "https://www.bilibili.com/video/BV1vZ421N7GK/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2024-07-06",
+      "bvid": "BV174421D7o4",
+      "title": "Use.GPU - Declarative_Reactive 3D Graphics by Steven Wittens(机翻校对)",
+      "url": "https://www.bilibili.com/video/BV174421D7o4/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2024-07-05",
+      "bvid": "BV1EE421P77q",
+      "title": "尝试解释可变数据, 副作用, Monad 等概念",
+      "url": "https://www.bilibili.com/video/BV1EE421P77q/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2024-06-25",
+      "bvid": "BV1Yi421e7RQ",
+      "title": "球面反射素材(8+1)",
+      "url": "https://www.bilibili.com/video/BV1Yi421e7RQ/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2024-06-16",
+      "bvid": "BV1oS411w7Ep",
+      "title": "Respo 项目回顾: 为什么用 Rust 重新实现 Virtual DOM",
+      "url": "https://www.bilibili.com/video/BV1oS411w7Ep/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2024-06-15",
+      "bvid": "BV1SZ421M7Vk",
+      "title": "Respo 开发记录: app 模板简化, RespoEffect 写法重构",
+      "url": "https://www.bilibili.com/video/BV1SZ421M7Vk/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2024-06-09",
+      "bvid": "BV1Pr421F7YF",
+      "title": "Respo 开发记录: 性能优化和 DynEq Trait 等",
+      "url": "https://www.bilibili.com/video/BV1Pr421F7YF/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2024-06-01",
+      "bvid": "BV1eM4m1z7BL",
+      "title": "万花筒菱形反射试验",
+      "url": "https://www.bilibili.com/video/BV1eM4m1z7BL/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2024-05-31",
+      "bvid": "BV1fS411N71d",
+      "title": "万花筒小角度试验",
+      "url": "https://www.bilibili.com/video/BV1fS411N71d/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2024-05-27",
+      "bvid": "BV1Zb421v7JL",
+      "title": "镜面图案(但是个 Bug)",
+      "url": "https://www.bilibili.com/video/BV1Zb421v7JL/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2024-05-27",
+      "bvid": "BV1SZ421W7DQ",
+      "title": "[原神]录了一局难度很低的风行迷踪",
+      "url": "https://www.bilibili.com/video/BV1SZ421W7DQ/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2024-05-26",
+      "bvid": "BV12x4y1n7s6",
+      "title": "(another variant)Shader Art Coding Introduction",
+      "url": "https://www.bilibili.com/video/BV12x4y1n7s6/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2024-05-19",
+      "bvid": "BV18w4m1D73q",
+      "title": "Calcit 开发记录: 插件的 AnyRef 结构",
+      "url": "https://www.bilibili.com/video/BV18w4m1D73q/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2024-05-19",
+      "bvid": "BV1VD421V75p",
+      "title": "[原神]螺旋阶梯素材",
+      "url": "https://www.bilibili.com/video/BV1VD421V75p/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2024-05-18",
+      "bvid": "BV1gf42127nP",
+      "title": "新型并行计算语言 Bend 介绍(Fireship 搬运)",
+      "url": "https://www.bilibili.com/video/BV1gf42127nP/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2024-05-10",
+      "bvid": "BV1Sf42127UH",
+      "title": "Dequan Li Attractor(固定视角 demo)",
+      "url": "https://www.bilibili.com/video/BV1Sf42127UH/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2024-05-10",
+      "bvid": "BV1PS411c7UW",
+      "title": "Halvorsen Attractor 素材(固定视角)",
+      "url": "https://www.bilibili.com/video/BV1PS411c7UW/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2024-05-10",
+      "bvid": "BV13D421A7p9",
+      "title": "Burke Shaw Attractor 素材",
+      "url": "https://www.bilibili.com/video/BV13D421A7p9/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2024-05-05",
+      "bvid": "BV17M4m1d7Er",
+      "title": "六边形万花筒涟漪",
+      "url": "https://www.bilibili.com/video/BV17M4m1d7Er/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2024-05-04",
+      "bvid": "BV1aD421P7yT",
+      "title": "五边形万花筒流动",
+      "url": "https://www.bilibili.com/video/BV1aD421P7yT/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2024-04-26",
+      "bvid": "BV1gm411m7Em",
+      "title": "一些 Orbits 图案",
+      "url": "https://www.bilibili.com/video/BV1gm411m7Em/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2024-04-17",
+      "bvid": "BV1em411U71y",
+      "title": "七边形万花筒图案",
+      "url": "https://www.bilibili.com/video/BV1em411U71y/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2024-04-13",
+      "bvid": "BV1Dm421L7M4",
+      "title": "五边形万花筒",
+      "url": "https://www.bilibili.com/video/BV1Dm421L7M4/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2024-03-10",
+      "bvid": "BV1ki421d7Mf",
+      "title": "仿 Den Tsucs 奇异吸引子图案",
+      "url": "https://www.bilibili.com/video/BV1ki421d7Mf/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2024-03-09",
+      "bvid": "BV1TW421c7bE",
+      "title": "Protea 孔明灯飞行效果",
+      "url": "https://www.bilibili.com/video/BV1TW421c7bE/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2024-03-08",
+      "bvid": "BV1dy421e7tm",
+      "title": "假如稻妻代表队参加世界渲染大赛（误",
+      "url": "https://www.bilibili.com/video/BV1dy421e7tm/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2024-03-04",
+      "bvid": "BV1oJ4m1a7w6",
+      "title": "nginx debug log 临时演示",
+      "url": "https://www.bilibili.com/video/BV1oJ4m1a7w6/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2024-03-03",
+      "bvid": "BV1Kz421Q7FT",
+      "title": "手柄操作 3D 视野功能演示(基于 Protea 页面)",
+      "url": "https://www.bilibili.com/video/BV1Kz421Q7FT/",
+      "status": "keep",
+      "category": "vr-spatial",
+      "reason": ""
+    },
+    {
+      "date": "2024-02-09",
+      "bvid": "BV1p6421u7S7",
+      "title": "Calcit 开发记录: Cumulo 项目介绍以及一些方案对比",
+      "url": "https://www.bilibili.com/video/BV1p6421u7S7/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2024-02-08",
+      "bvid": "BV1AF4m1g7sH",
+      "title": "Calcit 开发记录: Rust 代码性能优化",
+      "url": "https://www.bilibili.com/video/BV1AF4m1g7sH/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2024-02-05",
+      "bvid": "BV18y421h7kD",
+      "title": "[原神] 乘坐竹筏前往遗珑埠",
+      "url": "https://www.bilibili.com/video/BV18y421h7kD/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2024-01-28",
+      "bvid": "BV1he411J7aN",
+      "title": "Chen 奇异吸引子图案",
+      "url": "https://www.bilibili.com/video/BV1he411J7aN/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2023-12-20",
+      "bvid": "BV1vi4y1a7kR",
+      "title": "Julia 分形缩放",
+      "url": "https://www.bilibili.com/video/BV1vi4y1a7kR/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-12-17",
+      "bvid": "BV1rQ4y1g7pT",
+      "title": "关于 compute.toys 用法的记录和介绍",
+      "url": "https://www.bilibili.com/video/BV1rQ4y1g7pT/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2023-12-17",
+      "bvid": "BV1hu4y1M7j9",
+      "title": "Mandelbrot 分形缩放",
+      "url": "https://www.bilibili.com/video/BV1hu4y1M7j9/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-11-26",
+      "bvid": "BV12b4y1T7AB",
+      "title": "Protea TypeScript 用法演示和介绍",
+      "url": "https://www.bilibili.com/video/BV12b4y1T7AB/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2023-11-20",
+      "bvid": "BV1XN411T7pi",
+      "title": "粒子测试微调(FEDAY 后前)",
+      "url": "https://www.bilibili.com/video/BV1XN411T7pi/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2023-11-19",
+      "bvid": "BV1Hj411J7NX",
+      "title": "粒子文字图案试验微调(FEDAY)",
+      "url": "https://www.bilibili.com/video/BV1Hj411J7NX/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2023-11-18",
+      "bvid": "BV18u4y1L7bo",
+      "title": "粒子效果试验",
+      "url": "https://www.bilibili.com/video/BV18u4y1L7bo/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2023-11-14",
+      "bvid": "BV1gC4y1j7k9",
+      "title": "粒子碰撞四叶草图案",
+      "url": "https://www.bilibili.com/video/BV1gC4y1j7k9/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2023-11-14",
+      "bvid": "BV1Ew411W7Ct",
+      "title": "粒子球壳内喷泉碰撞试验",
+      "url": "https://www.bilibili.com/video/BV1Ew411W7Ct/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2023-10-29",
+      "bvid": "BV1TC4y1H7Co",
+      "title": "基于 Protea WebGPU 绘制吸引子代码补充说明",
+      "url": "https://www.bilibili.com/video/BV1TC4y1H7Co/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2023-10-29",
+      "bvid": "BV1Ze41197Ar",
+      "title": "十万以内素数转换路径3D图形",
+      "url": "https://www.bilibili.com/video/BV1Ze41197Ar/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2023-10-22",
+      "bvid": "BV1Qj411v7dQ",
+      "title": "Aizawa 奇异吸引子图案",
+      "url": "https://www.bilibili.com/video/BV1Qj411v7dQ/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2023-10-22",
+      "bvid": "BV1Ey4y1P782",
+      "title": "通过两次反射来理解旋转的思路的一个演示(几何代数的学习笔记)",
+      "url": "https://www.bilibili.com/video/BV1Ey4y1P782/",
+      "status": "keep",
+      "category": "geometry-math",
+      "reason": ""
+    },
+    {
+      "date": "2023-08-20",
+      "bvid": "BV1zX4y1W7Cf",
+      "title": "［原神］美女与海豹",
+      "url": "https://www.bilibili.com/video/BV1zX4y1W7Cf/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2023-08-20",
+      "bvid": "BV1Xu4y197TQ",
+      "title": "［原神］海露港-枫丹亭巡轨船广角视野，带阿贝尔讲解",
+      "url": "https://www.bilibili.com/video/BV1Xu4y197TQ/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2023-08-13",
+      "bvid": "BV1Su4y1X7kg",
+      "title": "Calcit 开发记录: list-match 语法",
+      "url": "https://www.bilibili.com/video/BV1Su4y1X7kg/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2023-07-18",
+      "bvid": "BV1Xh4y117sm",
+      "title": "四元数分形，星舰图案，4K重制",
+      "url": "https://www.bilibili.com/video/BV1Xh4y117sm/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-07-06",
+      "bvid": "BV15k4y1K7EM",
+      "title": "二次炸裂烟花图案试验",
+      "url": "https://www.bilibili.com/video/BV15k4y1K7EM/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-29",
+      "bvid": "BV1CV4y1h7AQ",
+      "title": "烟花图案试验4K重制",
+      "url": "https://www.bilibili.com/video/BV1CV4y1h7AQ/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-26",
+      "bvid": "BV1QX4y1i7mo",
+      "title": "Samply：一个基于 Firefox Profiler UI 的 CPU 调优工具",
+      "url": "https://www.bilibili.com/video/BV1QX4y1i7mo/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2023-06-24",
+      "bvid": "BV1Pz4y1p7Vs",
+      "title": "操作花絮，仿Hopf纤维丛",
+      "url": "https://www.bilibili.com/video/BV1Pz4y1p7Vs/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-24",
+      "bvid": "BV1sV4y1y7gd",
+      "title": "仿Hopf纤维丛，4K重制",
+      "url": "https://www.bilibili.com/video/BV1sV4y1y7gd/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-23",
+      "bvid": "BV1dP411v75k",
+      "title": "四元数分形，神树图案，4K重制",
+      "url": "https://www.bilibili.com/video/BV1dP411v75k/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-23",
+      "bvid": "BV1Ug4y1P7Dy",
+      "title": "四元数分形，空中楼阁图案，4K重制",
+      "url": "https://www.bilibili.com/video/BV1Ug4y1P7Dy/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-22",
+      "bvid": "BV1YX4y1i7wP",
+      "title": "分形摩天轮 3D 图案",
+      "url": "https://www.bilibili.com/video/BV1YX4y1i7wP/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-19",
+      "bvid": "BV1Tu411a79L",
+      "title": "3D 谢尔宾斯基三角形缩放",
+      "url": "https://www.bilibili.com/video/BV1Tu411a79L/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-17",
+      "bvid": "BV1Ch411N7Vw",
+      "title": "立方阵列 3D 图案",
+      "url": "https://www.bilibili.com/video/BV1Ch411N7Vw/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-14",
+      "bvid": "BV1ck4y1H7NH",
+      "title": "Lorenz 奇异吸引子图案",
+      "url": "https://www.bilibili.com/video/BV1ck4y1H7NH/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-11",
+      "bvid": "BV1Pc411g7Yv",
+      "title": "3D 树状分形图案一(小花伞)缩放版",
+      "url": "https://www.bilibili.com/video/BV1Pc411g7Yv/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-11",
+      "bvid": "BV1tV4y1m7cD",
+      "title": "3D 树状分形图案二(小花伞), 分支4, 仰角0.875, 缩小0.5, 迭代11",
+      "url": "https://www.bilibili.com/video/BV1tV4y1m7cD/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-11",
+      "bvid": "BV12u411Y72x",
+      "title": "3D 树状分形图案三, 分支4, 迭代11, 仰角0.25, 缩放0.52",
+      "url": "https://www.bilibili.com/video/BV12u411Y72x/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-11",
+      "bvid": "BV16M4y1Y7kT",
+      "title": "3D 树状分形图案四, 分支8, 仰角0.25, 缩放0.42, 迭代7",
+      "url": "https://www.bilibili.com/video/BV16M4y1Y7kT/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-10",
+      "bvid": "BV1ZP411B7oC",
+      "title": "3D 树状分形图案一(小花伞)",
+      "url": "https://www.bilibili.com/video/BV1ZP411B7oC/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-04",
+      "bvid": "BV1yV4y1U7jH",
+      "title": "Four Wing 奇异吸引子线条",
+      "url": "https://www.bilibili.com/video/BV1yV4y1U7jH/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-04",
+      "bvid": "BV19k4y1H7Wd",
+      "title": "Four Wing Attractor 演示",
+      "url": "https://www.bilibili.com/video/BV19k4y1H7Wd/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-04",
+      "bvid": "BV1ah4y197k1",
+      "title": "Lorenz Attractor 演示",
+      "url": "https://www.bilibili.com/video/BV1ah4y197k1/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2023-06-03",
+      "bvid": "BV11L411v7Vk",
+      "title": "Calcit 0.7 变更记录, Tag, Tuple 和多态",
+      "url": "https://www.bilibili.com/video/BV11L411v7Vk/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2023-05-21",
+      "bvid": "BV1Uo4y1G79X",
+      "title": "Four Wing 奇异吸引子图案",
+      "url": "https://www.bilibili.com/video/BV1Uo4y1G79X/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2023-05-19",
+      "bvid": "BV1Um4y187sR",
+      "title": "Triadica 远程操作大屏试运行",
+      "url": "https://www.bilibili.com/video/BV1Um4y187sR/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2023-05-13",
+      "bvid": "BV18s4y1Q7Bm",
+      "title": "WebGPU 新闻汇编 2023-05",
+      "url": "https://www.bilibili.com/video/BV18s4y1Q7Bm/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2023-04-15",
+      "bvid": "BV1Go4y1j7G2",
+      "title": "[原神] 纳西妲连击重击技能动画慢镜头循环",
+      "url": "https://www.bilibili.com/video/BV1Go4y1j7G2/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2023-04-02",
+      "bvid": "BV1jX4y1k7PU",
+      "title": "Triadica 开发记录： WGSL Shadertoy 更新，Lagopus 介绍",
+      "url": "https://www.bilibili.com/video/BV1jX4y1k7PU/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2023-04-01",
+      "bvid": "BV15o4y1H7Xu",
+      "title": "［原神］悬崖边的舞蹈",
+      "url": "https://www.bilibili.com/video/BV15o4y1H7Xu/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2023-04-01",
+      "bvid": "BV1og4y1u77Q",
+      "title": "［原神］沙漠日出（局部）",
+      "url": "https://www.bilibili.com/video/BV1og4y1u77Q/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2023-03-19",
+      "bvid": "BV14s4y1p7Ts",
+      "title": "WGSL Shadertoy 小工具展示",
+      "url": "https://www.bilibili.com/video/BV14s4y1p7Ts/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2023-03-12",
+      "bvid": "BV1t24y1g7fv",
+      "title": "由 Zed 编辑器 GPU 渲染介绍展开",
+      "url": "https://www.bilibili.com/video/BV1t24y1g7fv/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2023-03-04",
+      "bvid": "BV1LY411k7Gp",
+      "title": "关于\"Signals 是不是 Web 框架未来\"的梳理和感想(自言自语)",
+      "url": "https://www.bilibili.com/video/BV1LY411k7Gp/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2023-02-19",
+      "bvid": "BV11A41127UW",
+      "title": "Calcit 更新: caps 命令下载依赖",
+      "url": "https://www.bilibili.com/video/BV11A41127UW/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2023-02-12",
+      "bvid": "BV1QD4y1P7ZV",
+      "title": "Proxyman 做 HTTP 代理和抓包的简单介绍和演示",
+      "url": "https://www.bilibili.com/video/BV1QD4y1P7ZV/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2023-01-17",
+      "bvid": "BV1cK411k7VF",
+      "title": "Triadica 2022 作品串烧",
+      "url": "https://www.bilibili.com/video/BV1cK411k7VF/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2022-12-18",
+      "bvid": "BV14R4y1k7BV",
+      "title": "一些关于 Vue 关于 Dioxus 的吐槽",
+      "url": "https://www.bilibili.com/video/BV14R4y1k7BV/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-11-24",
+      "bvid": "BV1qG4y1V7po",
+      "title": "Functor&Purity 009 - GHC 的 WASM 后端合并",
+      "url": "https://www.bilibili.com/video/BV1qG4y1V7po/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-10-24",
+      "bvid": "BV118411e7xG",
+      "title": "1024",
+      "url": "https://www.bilibili.com/video/BV118411e7xG/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-09-28",
+      "bvid": "BV1d24y1R7Yc",
+      "title": "[新闻碎碎念] 读两篇 React 相关文章, 关于历史背景和现实问题",
+      "url": "https://www.bilibili.com/video/BV1d24y1R7Yc/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-09-22",
+      "bvid": "BV1fY4y1N7gu",
+      "title": "Touch Control 三维视角控制组件的演示介绍",
+      "url": "https://www.bilibili.com/video/BV1fY4y1N7gu/",
+      "status": "keep",
+      "category": "vr-spatial",
+      "reason": ""
+    },
+    {
+      "date": "2022-09-21",
+      "bvid": "BV15G411g7Zf",
+      "title": "Triadica 练习：螺旋花朵",
+      "url": "https://www.bilibili.com/video/BV15G411g7Zf/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2022-09-10",
+      "bvid": "BV1at4y1L7MU",
+      "title": "中秋节画个饼~",
+      "url": "https://www.bilibili.com/video/BV1at4y1L7MU/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-09-08",
+      "bvid": "BV17t4y177w9",
+      "title": "Preact Signals 资讯整理",
+      "url": "https://www.bilibili.com/video/BV17t4y177w9/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-09-03",
+      "bvid": "BV1je4y1o7Hd",
+      "title": "Triadica 开发记录：Tube 和 Brush 线条",
+      "url": "https://www.bilibili.com/video/BV1je4y1o7Hd/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2022-08-23",
+      "bvid": "BV1q14y1t7GG",
+      "title": "庞加莱圆盘图案，Poincaré Disc（ShaderToy 转）",
+      "url": "https://www.bilibili.com/video/BV1q14y1t7GG/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2022-08-23",
+      "bvid": "BV1ha41197v6",
+      "title": "Boyd-Maxwell 2D circle packing，Poincaré Disc 堆积 3D 投影（ShaderToy 转）",
+      "url": "https://www.bilibili.com/video/BV1ha41197v6/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2022-08-22",
+      "bvid": "BV1hW4y187u8",
+      "title": "原神，3个精美活动页面，存档备用",
+      "url": "https://www.bilibili.com/video/BV1hW4y187u8/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2022-08-22",
+      "bvid": "BV1G14y1x7c3",
+      "title": "阶段整理：图形界面开发方案和困惑（浏览器场景）",
+      "url": "https://www.bilibili.com/video/BV1G14y1x7c3/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-08-18",
+      "bvid": "BV14P411j7Dr",
+      "title": "Triadica TypeScript 开发记录",
+      "url": "https://www.bilibili.com/video/BV14P411j7Dr/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2022-08-04",
+      "bvid": "BV1vG4y1v7y2",
+      "title": "乞巧节 WebGL 花艺",
+      "url": "https://www.bilibili.com/video/BV1vG4y1v7y2/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2022-07-30",
+      "bvid": "BV1yS4y1t79C",
+      "title": "转述前 Mozilla 员工对 Carbon，Rust 语言的一些感想",
+      "url": "https://www.bilibili.com/video/BV1yS4y1t79C/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-07-30",
+      "bvid": "BV1Zd4y1m7CG",
+      "title": "快看！我60级了！",
+      "url": "https://www.bilibili.com/video/BV1Zd4y1m7CG/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-07-29",
+      "bvid": "BV1AV4y1j7Yq",
+      "title": "转述一些 WebAssembly 对各编程语言未来影响的看法",
+      "url": "https://www.bilibili.com/video/BV1AV4y1j7Yq/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-07-24",
+      "bvid": "BV1zG411H7mD",
+      "title": "CalxVM 开发记录：二进制文件，外部调用，变量命名",
+      "url": "https://www.bilibili.com/video/BV1zG411H7mD/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2022-07-23",
+      "bvid": "BV1re4y197bG",
+      "title": "Triadica 实现的四元数分形小工具",
+      "url": "https://www.bilibili.com/video/BV1re4y197bG/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2022-07-13",
+      "bvid": "BV14N4y1T7KV",
+      "title": "Triadica 如何绘制图形的一个演示",
+      "url": "https://www.bilibili.com/video/BV14N4y1T7KV/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2022-07-09",
+      "bvid": "BV19B4y1H7wi",
+      "title": "Triadica 开发记录：组件性能优化，文档页",
+      "url": "https://www.bilibili.com/video/BV19B4y1H7wi/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2022-07-03",
+      "bvid": "BV1bT411u7eW",
+      "title": "Triadica 开发记录：bloom 效果，拖拽",
+      "url": "https://www.bilibili.com/video/BV1bT411u7eW/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-06-30",
+      "bvid": "BV1Rr4y1g7V8",
+      "title": "shader 孔明灯（模仿 teamlab）",
+      "url": "https://www.bilibili.com/video/BV1Rr4y1g7V8/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2022-06-24",
+      "bvid": "BV1eZ4y1i78c",
+      "title": "shader 万花筒实现原理介绍",
+      "url": "https://www.bilibili.com/video/BV1eZ4y1i78c/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2022-06-24",
+      "bvid": "BV1T3411w7dJ",
+      "title": "Triadica 开发记录：自由旋转视角的能力和实现",
+      "url": "https://www.bilibili.com/video/BV1T3411w7dJ/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2022-06-22",
+      "bvid": "BV1e94y1y7th",
+      "title": "Respo Rust 开发记录: dialogs 实现",
+      "url": "https://www.bilibili.com/video/BV1e94y1y7th/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2022-06-21",
+      "bvid": "BV1KW4y1r7Lm",
+      "title": "早柚催眠术",
+      "url": "https://www.bilibili.com/video/BV1KW4y1r7Lm/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2022-06-20",
+      "bvid": "BV1ov4y1g7LY",
+      "title": "关于 Poincaré Disc 画图案的一些碎碎念",
+      "url": "https://www.bilibili.com/video/BV1ov4y1g7LY/",
+      "status": "keep",
+      "category": "procedural-pattern",
+      "reason": ""
+    },
+    {
+      "date": "2022-06-15",
+      "bvid": "BV1WU4y1X7AS",
+      "title": "Rust WASM 打包工具 Trunk 的一个演示",
+      "url": "https://www.bilibili.com/video/BV1WU4y1X7AS/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-06-13",
+      "bvid": "BV1XY4y1G7yK",
+      "title": "Shader 实现万花筒（重复多，建议拖进度条浏览",
+      "url": "https://www.bilibili.com/video/BV1XY4y1G7yK/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2022-06-08",
+      "bvid": "BV12v4y137aQ",
+      "title": "Respo Rust 开发记录：App 结构定义，API 简化",
+      "url": "https://www.bilibili.com/video/BV12v4y137aQ/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2022-06-04",
+      "bvid": "BV1cB4y197rg",
+      "title": "Triadica Space 开发记录：关于 WebGL 学习和试验（闲扯）",
+      "url": "https://www.bilibili.com/video/BV1cB4y197rg/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2022-06-03",
+      "bvid": "BV1HY411g7V8",
+      "title": "用空间向量计算三维旋转的演示",
+      "url": "https://www.bilibili.com/video/BV1HY411g7V8/",
+      "status": "keep",
+      "category": "geometry-math",
+      "reason": ""
+    },
+    {
+      "date": "2022-05-29",
+      "bvid": "BV13W4y1C7sh",
+      "title": "Respo Rust 更新：CSS in Rust, 性能优化策略（概览）",
+      "url": "https://www.bilibili.com/video/BV13W4y1C7sh/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2022-05-29",
+      "bvid": "BV1h54y1o7wi",
+      "title": "Respo Rust 更新：CSS in Rust, 性能优化方案（功能和细节说明）",
+      "url": "https://www.bilibili.com/video/BV1h54y1o7wi/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2022-05-24",
+      "bvid": "BV1tv4y1A7Km",
+      "title": "Hovenia Editor 开发记录：旭日图展示程序结构",
+      "url": "https://www.bilibili.com/video/BV1tv4y1A7Km/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-05-22",
+      "bvid": "BV1Dt4y1W7MP",
+      "title": "Respo Rust 版开发记录：基础原型",
+      "url": "https://www.bilibili.com/video/BV1Dt4y1W7MP/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2022-05-11",
+      "bvid": "BV1WU4y1S7KK",
+      "title": "Calcit 开发记录：bundle_calcit 支增加对热替换的支持",
+      "url": "https://www.bilibili.com/video/BV1WU4y1S7KK/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2022-05-09",
+      "bvid": "BV1Gu411k71B",
+      "title": "万叶：似曾相识的感觉...",
+      "url": "https://www.bilibili.com/video/BV1Gu411k71B/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2022-05-08",
+      "bvid": "BV1t5411d7iU",
+      "title": "尝试用空间向量计算透视投影的演示",
+      "url": "https://www.bilibili.com/video/BV1t5411d7iU/",
+      "status": "keep",
+      "category": "geometry-math",
+      "reason": ""
+    },
+    {
+      "date": "2022-05-07",
+      "bvid": "BV1iZ4y1h7xM",
+      "title": "演示一份很新手的 WebGL Shader 代码",
+      "url": "https://www.bilibili.com/video/BV1iZ4y1h7xM/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2022-05-06",
+      "bvid": "BV15B4y127Sa",
+      "title": "Ken Perlin: The Coming Age of Computer Graphics (Sanders Series Lecture)",
+      "url": "https://www.bilibili.com/video/BV15B4y127Sa/",
+      "status": "keep_adjacent",
+      "category": "adjacent",
+      "reason": "Ken Perlin: The Coming Age of Computer Graphics（图形学方法）"
+    },
+    {
+      "date": "2022-05-01",
+      "bvid": "BV1eS4y187K6",
+      "title": "Cirru 项目的回顾和展望",
+      "url": "https://www.bilibili.com/video/BV1eS4y187K6/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2022-04-30",
+      "bvid": "BV1tY411w7p8",
+      "title": "Phlox 框架介绍，基于 pixi.js 的画布绘图交互组件",
+      "url": "https://www.bilibili.com/video/BV1tY411w7p8/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2022-04-28",
+      "bvid": "BV1XS4y1a7PL",
+      "title": "hovenia-editor 开发记录：拐弯样式，stack menu，picker mode，依赖图",
+      "url": "https://www.bilibili.com/video/BV1XS4y1a7PL/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-04-27",
+      "bvid": "BV12Y4y1Y7mR",
+      "title": "HN comments：Running Lisp in Production (2020)",
+      "url": "https://www.bilibili.com/video/BV12Y4y1Y7mR/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-04-24",
+      "bvid": "BV1GR4y1K7QJ",
+      "title": "[原神孤剑争逐] 对战太郎丸，定格＆慢放",
+      "url": "https://www.bilibili.com/video/BV1GR4y1K7QJ/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2022-04-22",
+      "bvid": "BV1V34y1e7mH",
+      "title": "天猪：Node.js 18 新特性解读及 next-10 规划（语音合成）",
+      "url": "https://www.bilibili.com/video/BV1V34y1e7mH/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-04-20",
+      "bvid": "BV1J94y1o7VA",
+      "title": "Hacker News comments reading: WebAssembly 2.0 First Working Draft",
+      "url": "https://www.bilibili.com/video/BV1J94y1o7VA/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-04-20",
+      "bvid": "BV1Ri4y1U7mu",
+      "title": "原神剧情动画：天领奉行调查囤积居奇",
+      "url": "https://www.bilibili.com/video/BV1Ri4y1U7mu/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2022-04-18",
+      "bvid": "BV1FF41137xD",
+      "title": "Hovenia Editor 开发记录：基础 UI 和使用体验更新",
+      "url": "https://www.bilibili.com/video/BV1FF41137xD/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-04-15",
+      "bvid": "BV1i3411n7Nm",
+      "title": "hovenia-editor 开发记录：基本程序编辑",
+      "url": "https://www.bilibili.com/video/BV1i3411n7Nm/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-04-14",
+      "bvid": "BV1NL4y1L7k2",
+      "title": "人生路总是曲曲曲曲曲曲折折(pixel way)",
+      "url": "https://www.bilibili.com/video/BV1NL4y1L7k2/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-04-13",
+      "bvid": "BV1H34y1v7Ya",
+      "title": "魈•战斗语音",
+      "url": "https://www.bilibili.com/video/BV1H34y1v7Ya/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2022-04-11",
+      "bvid": "BV1a44y1V7kA",
+      "title": "关于 Ruby3.2.0dev WebAssembly 支持的一些资料",
+      "url": "https://www.bilibili.com/video/BV1a44y1V7kA/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-04-09",
+      "bvid": "BV1Rr4y1p7de",
+      "title": "Cirru 语法树画布布局概念设计，棋枰 demo 3，上方分支",
+      "url": "https://www.bilibili.com/video/BV1Rr4y1p7de/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2022-04-08",
+      "bvid": "BV1z3411J76p",
+      "title": "Cirru 语法树画布布局方案(棋枰) 演示和说明",
+      "url": "https://www.bilibili.com/video/BV1z3411J76p/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2022-04-07",
+      "bvid": "BV1tq4y1a7bB",
+      "title": "Cirru 语法树布局算法概念（棋枰 2，加色彩",
+      "url": "https://www.bilibili.com/video/BV1tq4y1a7bB/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2022-04-06",
+      "bvid": "BV16a411i7aq",
+      "title": "Cirru 语法树布局算法概念设计（棋枰",
+      "url": "https://www.bilibili.com/video/BV16a411i7aq/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2022-03-31",
+      "bvid": "BV19i4y1Q74m",
+      "title": "wasm-pack 编译 Rust 到 wasm 运行时报错 debug 演示",
+      "url": "https://www.bilibili.com/video/BV19i4y1Q74m/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-03-31",
+      "bvid": "BV1FY4y1W7cm",
+      "title": "九章中文编程语言介绍",
+      "url": "https://www.bilibili.com/video/BV1FY4y1W7cm/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-03-30",
+      "bvid": "BV1Dq4y1Y7bk",
+      "title": "急冻树打法演示讲解(新手向",
+      "url": "https://www.bilibili.com/video/BV1Dq4y1Y7bk/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-03-27",
+      "bvid": "BV1Q34y147yf",
+      "title": "finger tree 结构 push_right 演示：0～105",
+      "url": "https://www.bilibili.com/video/BV1Q34y147yf/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-03-27",
+      "bvid": "BV1BT4y1e7gV",
+      "title": "finger tree 结构 push_right 演示：0～201",
+      "url": "https://www.bilibili.com/video/BV1BT4y1e7gV/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-03-26",
+      "bvid": "BV1F34y147V7",
+      "title": "Calcit Vector 结构增长演示：0～159",
+      "url": "https://www.bilibili.com/video/BV1F34y147V7/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2022-03-21",
+      "bvid": "BV1P3411p7YZ",
+      "title": "Calcit-js 搭配 Respo 实现一个 Todolist 的示例",
+      "url": "https://www.bilibili.com/video/BV1P3411p7YZ/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2022-03-19",
+      "bvid": "BV1uR4y1c78o",
+      "title": "Three.js Tutorial on Shaders (beginners)",
+      "url": "https://www.bilibili.com/video/BV1uR4y1c78o/",
+      "status": "keep",
+      "category": "shader-webgpu",
+      "reason": ""
+    },
+    {
+      "date": "2022-03-18",
+      "bvid": "BV14S4y1u7vg",
+      "title": "四元数树状分形，小花伞，晶格，等等...",
+      "url": "https://www.bilibili.com/video/BV14S4y1u7vg/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2022-03-17",
+      "bvid": "BV1o3411W7o6",
+      "title": "四元数乘法和旋转，点阵及轨迹演示",
+      "url": "https://www.bilibili.com/video/BV1o3411W7o6/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-03-16",
+      "bvid": "BV1XL4y1T7tm",
+      "title": "四元数线段分形，例6合集，雪后",
+      "url": "https://www.bilibili.com/video/BV1XL4y1T7tm/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2022-03-16",
+      "bvid": "BV1CL411P78f",
+      "title": "四元数线段分形，例7合集，冰晶",
+      "url": "https://www.bilibili.com/video/BV1CL411P78f/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2022-03-16",
+      "bvid": "BV1U3411W7sc",
+      "title": "竖版弹幕试验，喵喵喵~",
+      "url": "https://www.bilibili.com/video/BV1U3411W7sc/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-03-15",
+      "bvid": "BV1uU4y1Z7AF",
+      "title": "四元数线段分形，例4，空中楼阁",
+      "url": "https://www.bilibili.com/video/BV1uU4y1Z7AF/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2022-03-15",
+      "bvid": "BV1gY411n74Q",
+      "title": "四元数线段分形，例5，刺绣菱角",
+      "url": "https://www.bilibili.com/video/BV1gY411n74Q/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2022-03-14",
+      "bvid": "BV1KS4y1D79t",
+      "title": "四元数计算线段分形，三维空间显示，例子1",
+      "url": "https://www.bilibili.com/video/BV1KS4y1D79t/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2022-03-14",
+      "bvid": "BV1FU4y1d7u4",
+      "title": "四元数线段分形，三维空间，例2，战舰",
+      "url": "https://www.bilibili.com/video/BV1FU4y1d7u4/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2022-03-14",
+      "bvid": "BV1dS4y1u7hU",
+      "title": "四元数线段分形，例3，神树",
+      "url": "https://www.bilibili.com/video/BV1dS4y1u7hU/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2022-03-13",
+      "bvid": "BV14U4y1o7Au",
+      "title": "四元数乘法和三维绕轴旋转过程的一个截面演示",
+      "url": "https://www.bilibili.com/video/BV14U4y1o7Au/",
+      "status": "keep",
+      "category": "geometry-math",
+      "reason": ""
+    },
+    {
+      "date": "2022-03-05",
+      "bvid": "BV18a411b7e9",
+      "title": "补充几个字典序分数索引优化的例子",
+      "url": "https://www.bilibili.com/video/BV18a411b7e9/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-03-03",
+      "bvid": "BV1HT4y1S7WT",
+      "title": "wasmer 和 wapm 入门介绍",
+      "url": "https://www.bilibili.com/video/BV1HT4y1S7WT/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-02-02",
+      "bvid": "BV1m44y1p7NS",
+      "title": "飞上群玉阁",
+      "url": "https://www.bilibili.com/video/BV1m44y1p7NS/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2022-02-01",
+      "bvid": "BV173411E78K",
+      "title": "原神灯谜记录，威鹿，繁花，仙鹤",
+      "url": "https://www.bilibili.com/video/BV173411E78K/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2022-01-26",
+      "bvid": "BV1QR4y1K7fE",
+      "title": "Vite 怎么念？",
+      "url": "https://www.bilibili.com/video/BV1QR4y1K7fE/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2022-01-18",
+      "bvid": "BV1ua411m7iW",
+      "title": "CRDTs and the Quest for Distributed Consistency",
+      "url": "https://www.bilibili.com/video/BV1ua411m7iW/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2022-01-09",
+      "bvid": "BV1BZ4y1S7yi",
+      "title": "Phlox 开发记录：spin slider",
+      "url": "https://www.bilibili.com/video/BV1BZ4y1S7yi/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-12-22",
+      "bvid": "BV1C3411x74p",
+      "title": "反馈：必剪进度条怎么用啊？",
+      "url": "https://www.bilibili.com/video/BV1C3411x74p/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-12-21",
+      "bvid": "BV1or4y1U7u2",
+      "title": "Calcit Vector 结构增长演示: 0~59",
+      "url": "https://www.bilibili.com/video/BV1or4y1U7u2/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-12-18",
+      "bvid": "BV1s34y167nm",
+      "title": "Graphviz的粗略介绍, 用的 watchman 和 Vite 自动刷新展示",
+      "url": "https://www.bilibili.com/video/BV1s34y167nm/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-12-11",
+      "bvid": "BV1z44y1a7a6",
+      "title": "ternary-tree 模仿 finger-tree 结果做性能优化的记录",
+      "url": "https://www.bilibili.com/video/BV1z44y1a7a6/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-12-05",
+      "bvid": "BV1444y1a71W",
+      "title": "bisection-key 介绍(类似 fractional indexing)",
+      "url": "https://www.bilibili.com/video/BV1444y1a71W/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-11-27",
+      "bvid": "BV1WS4y1R7Sp",
+      "title": "FingerTree 数据结构及其在 Rust 使用体验的介绍(不严谨)",
+      "url": "https://www.bilibili.com/video/BV1WS4y1R7Sp/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-11-17",
+      "bvid": "BV1D3411874a",
+      "title": "Calcit-rs 和 Cumulo 相关的一些更新 21-11",
+      "url": "https://www.bilibili.com/video/BV1D3411874a/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-11-09",
+      "bvid": "BV1ur4y1y7Mu",
+      "title": "bytehound 做 memory profiling 的一个记录",
+      "url": "https://www.bilibili.com/video/BV1ur4y1y7Mu/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-11-06",
+      "bvid": "BV1Yg411K73P",
+      "title": "Calcit-js 开发的阶段介绍 2021-11",
+      "url": "https://www.bilibili.com/video/BV1Yg411K73P/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-11-03",
+      "bvid": "BV1UP4y1L7zx",
+      "title": "6 Raft Stack",
+      "url": "https://www.bilibili.com/video/BV1UP4y1L7zx/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-10-30",
+      "bvid": "BV1UT4y1d7ig",
+      "title": "flamegraph 和 perf 做 Rust profiling 的记录",
+      "url": "https://www.bilibili.com/video/BV1UT4y1d7ig/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-10-27",
+      "bvid": "BV1jL4y1z7J4",
+      "title": "Calcit 开发记录：绑定 WebSocket 服务",
+      "url": "https://www.bilibili.com/video/BV1jL4y1z7J4/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-10-16",
+      "bvid": "BV11q4y1d7Qg",
+      "title": "Calcit 开发记录: 双平衡三进制库重构，验证 Buffer 用法",
+      "url": "https://www.bilibili.com/video/BV11q4y1d7Qg/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-10-12",
+      "bvid": "BV1d34y1275k",
+      "title": "Calcit 解释器 WebAssembly 版本的介绍",
+      "url": "https://www.bilibili.com/video/BV1d34y1275k/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-10-09",
+      "bvid": "BV1WQ4y1B7H4",
+      "title": "Calcit 开发记录：std 拆分，record/keyword 存储结构优化",
+      "url": "https://www.bilibili.com/video/BV1WQ4y1B7H4/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-09-25",
+      "bvid": "BV1qq4y1o7uK",
+      "title": "仿 Hyperbolic Helicoid 的美丽图形",
+      "url": "https://www.bilibili.com/video/BV1qq4y1o7uK/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2021-09-20",
+      "bvid": "BV1Dv411w7gF",
+      "title": "Calx 开发记录：仿写栈虚拟机（玩具）",
+      "url": "https://www.bilibili.com/video/BV1Dv411w7gF/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-09-20",
+      "bvid": "BV1JL4y187HU",
+      "title": "Calcit 调用 wasmtime 数值计算的例子",
+      "url": "https://www.bilibili.com/video/BV1JL4y187HU/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-09-15",
+      "bvid": "BV1vf4y1n7fF",
+      "title": "WebAssembly 文本格式（WAT）的简单例子解释",
+      "url": "https://www.bilibili.com/video/BV1vf4y1n7fF/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-09-13",
+      "bvid": "BV14L411t79m",
+      "title": "Quamolit 开发记录 - 2048, blossom-scores 重构的回顾",
+      "url": "https://www.bilibili.com/video/BV14L411t79m/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-09-12",
+      "bvid": "BV1EM4y1g7os",
+      "title": "Hestory 024 - Serverless 比喻",
+      "url": "https://www.bilibili.com/video/BV1EM4y1g7os/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-09-12",
+      "bvid": "BV1fh411H7vA",
+      "title": "Functor&Purity 007 - immutable, 语言，展开",
+      "url": "https://www.bilibili.com/video/BV1fh411H7vA/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-09-12",
+      "bvid": "BV1pv411w7b5",
+      "title": "Functor&Purity 008 - Generics, Haskell, 展开",
+      "url": "https://www.bilibili.com/video/BV1pv411w7b5/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-09-12",
+      "bvid": "BV1YU4y1P7iU",
+      "title": "二维码 × 俄罗斯方块（改进版）",
+      "url": "https://www.bilibili.com/video/BV1YU4y1P7iU/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-09-10",
+      "bvid": "BV1L3411q7fm",
+      "title": "二维码 × 俄罗斯方块（演示版）",
+      "url": "https://www.bilibili.com/video/BV1L3411q7fm/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-09-05",
+      "bvid": "BV17b4y1U7NK",
+      "title": "[原神] 似曾相识的一幕",
+      "url": "https://www.bilibili.com/video/BV17b4y1U7NK/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-09-04",
+      "bvid": "BV14L4y1h742",
+      "title": "[原神] 影，请看我这一刀\"流风秋野\"",
+      "url": "https://www.bilibili.com/video/BV14L4y1h742/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-09-03",
+      "bvid": "BV12w411f7Zv",
+      "title": "2048 游戏重复\"上右下左\"会怎样?",
+      "url": "https://www.bilibili.com/video/BV12w411f7Zv/",
+      "status": "keep",
+      "category": "cellular-rule",
+      "reason": ""
+    },
+    {
+      "date": "2021-09-01",
+      "bvid": "BV1E64y1Y7c6",
+      "title": "Calcit 开发记录: 预处理参数检查，动态库扩扩展...初步",
+      "url": "https://www.bilibili.com/video/BV1E64y1Y7c6/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-08-29",
+      "bvid": "BV16L4y1Y7ry",
+      "title": "Hestory 023 - 关于 HTTP2 负载性能",
+      "url": "https://www.bilibili.com/video/BV16L4y1Y7ry/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-27",
+      "bvid": "BV1F64y1Y7dS",
+      "title": "[原神] 丘丘人，一惊一乍的",
+      "url": "https://www.bilibili.com/video/BV1F64y1Y7dS/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-26",
+      "bvid": "BV1Vg411L7pM",
+      "title": "[原神] 魈 真正的飞行能力",
+      "url": "https://www.bilibili.com/video/BV1Vg411L7pM/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-26",
+      "bvid": "BV1Kh411q7ti",
+      "title": "[原神] 凝光: 天动万象!",
+      "url": "https://www.bilibili.com/video/BV1Kh411q7ti/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-24",
+      "bvid": "BV1tf4y1G7eC",
+      "title": "[原神] 群玉阁顶 俯瞰提瓦特大陆",
+      "url": "https://www.bilibili.com/video/BV1tf4y1G7eC/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-24",
+      "bvid": "BV1bL411b77G",
+      "title": "[原神] 早柚 在群玉阁顶 打哈欠",
+      "url": "https://www.bilibili.com/video/BV1bL411b77G/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-22",
+      "bvid": "BV1UU4y1E7km",
+      "title": "[原神] 早柚 长驱直入",
+      "url": "https://www.bilibili.com/video/BV1UU4y1E7km/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-21",
+      "bvid": "BV1Kh411q76Q",
+      "title": "Calcit 开发记录：试验增加代数化的方法调用",
+      "url": "https://www.bilibili.com/video/BV1Kh411q76Q/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-08-19",
+      "bvid": "BV1Jh411i7SS",
+      "title": "[原神] 行云有影",
+      "url": "https://www.bilibili.com/video/BV1Jh411i7SS/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-17",
+      "bvid": "BV1e44y1y74i",
+      "title": "[原神] 早柚 仙女棒",
+      "url": "https://www.bilibili.com/video/BV1e44y1y74i/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-17",
+      "bvid": "BV1Lv411N7P9",
+      "title": "[原神] 早柚 - 钻灯取火",
+      "url": "https://www.bilibili.com/video/BV1Lv411N7P9/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-16",
+      "bvid": "BV1q64y1e72t",
+      "title": "生日快乐 from 尘歌壶",
+      "url": "https://www.bilibili.com/video/BV1q64y1e72t/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-15",
+      "bvid": "BV1j64y1q7WN",
+      "title": "Hestory 020 - 关于 top-level await",
+      "url": "https://www.bilibili.com/video/BV1j64y1q7WN/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-15",
+      "bvid": "BV14o4y1U72B",
+      "title": "Functor&Purity 006 - Haskell 场景和数据性能展开",
+      "url": "https://www.bilibili.com/video/BV14o4y1U72B/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-14",
+      "bvid": "BV1W44y1y7qe",
+      "title": "[原神] 七月七日尘歌壶（静景",
+      "url": "https://www.bilibili.com/video/BV1W44y1y7qe/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-12",
+      "bvid": "BV1xA411w7rh",
+      "title": "为什么你看不懂 Haskell 和 Monad（吐槽版本",
+      "url": "https://www.bilibili.com/video/BV1xA411w7rh/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-12",
+      "bvid": "BV1oA411w7fB",
+      "title": "［Demo］假如弹幕可以被回复？",
+      "url": "https://www.bilibili.com/video/BV1oA411w7fB/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-10",
+      "bvid": "BV1sL411E7hg",
+      "title": "Expression Problem 多种语言(Clojure, Haskell, Rust)的解法，及 Calcit 的尝试解法",
+      "url": "https://www.bilibili.com/video/BV1sL411E7hg/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-08-10",
+      "bvid": "BV1Qq4y1n7oQ",
+      "title": "[原神] 甜甜花酿鸡 制作过程 (误",
+      "url": "https://www.bilibili.com/video/BV1Qq4y1n7oQ/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-10",
+      "bvid": "BV1K44y1y7Ko",
+      "title": "[原神] 真假骗骗花",
+      "url": "https://www.bilibili.com/video/BV1K44y1y7Ko/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-09",
+      "bvid": "BV1Zg411L7db",
+      "title": "Hestory 015 - js 编译加速",
+      "url": "https://www.bilibili.com/video/BV1Zg411L7db/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-08",
+      "bvid": "BV1My4y1L7BP",
+      "title": "Functor&Purity 003 - 教材/学习展开",
+      "url": "https://www.bilibili.com/video/BV1My4y1L7BP/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-08",
+      "bvid": "BV1264y1i7k8",
+      "title": "Functor&Purity 004 - 吐槽 Web 前端",
+      "url": "https://www.bilibili.com/video/BV1264y1i7k8/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-08",
+      "bvid": "BV1Qb4y1z7Ku",
+      "title": "Functor&Purity 005 - 聊 Category Theory",
+      "url": "https://www.bilibili.com/video/BV1Qb4y1z7Ku/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-07",
+      "bvid": "BV1sX4y1F7NR",
+      "title": "Hestory 013 - 关于 Svelte 提案",
+      "url": "https://www.bilibili.com/video/BV1sX4y1F7NR/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-06",
+      "bvid": "BV1Wq4y1Q7J5",
+      "title": "Functor&Purity 001 - Haskell Tiobe 展开聊天",
+      "url": "https://www.bilibili.com/video/BV1Wq4y1Q7J5/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-06",
+      "bvid": "BV1Do4y1S78J",
+      "title": "Functor&Purity 002 - Haskell hiring 展开聊天",
+      "url": "https://www.bilibili.com/video/BV1Do4y1S78J/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-05",
+      "bvid": "BV1JP4y1x7UT",
+      "title": "Memory Safety Of C Combined With Blazing Speed Of JavaScript - Sarah Lim",
+      "url": "https://www.bilibili.com/video/BV1JP4y1x7UT/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-05",
+      "bvid": "BV1PL411H74g",
+      "title": "Hestory 012 - React Hooks 内部实现讨论",
+      "url": "https://www.bilibili.com/video/BV1PL411H74g/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-05",
+      "bvid": "BV1Z54y177ke",
+      "title": "Hestory 009 - Vue 和 ts 相关讨论",
+      "url": "https://www.bilibili.com/video/BV1Z54y177ke/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-05",
+      "bvid": "BV1Dq4y1n7jU",
+      "title": "Hestory 010 - React 和 class 语法",
+      "url": "https://www.bilibili.com/video/BV1Dq4y1n7jU/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-05",
+      "bvid": "BV1jy4y1L7Kx",
+      "title": "[原神] 稻妻绯木村 御引磐座/雷承之鉴 柱子解迷顺序",
+      "url": "https://www.bilibili.com/video/BV1jy4y1L7Kx/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-05",
+      "bvid": "BV1A64y1s7xH",
+      "title": "[原神] 神樱大祓结局过场动画（不完整）",
+      "url": "https://www.bilibili.com/video/BV1A64y1s7xH/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-08-04",
+      "bvid": "BV1Sg41177sN",
+      "title": "潦草的“浏览器标签页微服务化”设想的演示",
+      "url": "https://www.bilibili.com/video/BV1Sg41177sN/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-03",
+      "bvid": "BV1rq4y1p7Mf",
+      "title": "拼音虚拟键盘的想法演示",
+      "url": "https://www.bilibili.com/video/BV1rq4y1p7Mf/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-03",
+      "bvid": "BV1jM4y1N7YJ",
+      "title": "Hestory - 001关于 layered apis",
+      "url": "https://www.bilibili.com/video/BV1jM4y1N7YJ/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-03",
+      "bvid": "BV1YQ4y1f77y",
+      "title": "Hestory - 002 Vue stars 超过 React",
+      "url": "https://www.bilibili.com/video/BV1YQ4y1f77y/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-02",
+      "bvid": "BV1P3411r7mB",
+      "title": "如何自己造公式还原三阶魔方？借助反演！",
+      "url": "https://www.bilibili.com/video/BV1P3411r7mB/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-08-02",
+      "bvid": "BV1ao4y1S79T",
+      "title": "Hestory - 000关于 compile-to-js 语言",
+      "url": "https://www.bilibili.com/video/BV1ao4y1S79T/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-29",
+      "bvid": "BV1KU4y1H7kr",
+      "title": "学习 PureScript 语言 bind, apply, monad 等概念的思考和猜想",
+      "url": "https://www.bilibili.com/video/BV1KU4y1H7kr/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-29",
+      "bvid": "BV1jQ4y1f7LW",
+      "title": "[原神] 屋顶上那个寞样的人影",
+      "url": "https://www.bilibili.com/video/BV1jQ4y1f7LW/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-29",
+      "bvid": "BV1Vq4y1p7AF",
+      "title": "[原神] 刻晴战斗语音",
+      "url": "https://www.bilibili.com/video/BV1Vq4y1p7AF/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-29",
+      "bvid": "BV1No4y1S7ei",
+      "title": "[原神] 迪奥娜战斗语音",
+      "url": "https://www.bilibili.com/video/BV1No4y1S7ei/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-29",
+      "bvid": "BV1yX4y1c7NF",
+      "title": "[原神] 七七战斗语音",
+      "url": "https://www.bilibili.com/video/BV1yX4y1c7NF/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-28",
+      "bvid": "BV1Ew411R7zk",
+      "title": "PureScript data equality 写法初步介绍",
+      "url": "https://www.bilibili.com/video/BV1Ew411R7zk/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-28",
+      "bvid": "BV14X4y1c7GT",
+      "title": "尝试解释 PureScript Effect 类型（失败版本）",
+      "url": "https://www.bilibili.com/video/BV14X4y1c7GT/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-27",
+      "bvid": "BV1JP4y1t7Yn",
+      "title": "关于浏览器多栏布局的想法",
+      "url": "https://www.bilibili.com/video/BV1JP4y1t7Yn/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-26",
+      "bvid": "BV1DV411p7pS",
+      "title": "[原神] 刻晴：九天神雷，以剑......",
+      "url": "https://www.bilibili.com/video/BV1DV411p7pS/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-25",
+      "bvid": "BV1iq4y1H7eh",
+      "title": "搜集「豆瓣阿尔法城考古资料」及「虚拟城市」的联想",
+      "url": "https://www.bilibili.com/video/BV1iq4y1H7eh/",
+      "status": "keep_adjacent",
+      "category": "adjacent",
+      "reason": "豆瓣阿尔法城考古与虚拟城市：网络空间想象"
+    },
+    {
+      "date": "2021-07-25",
+      "bvid": "BV1vy4y1j7oV",
+      "title": "[原神] 七七：这水有毒，不要",
+      "url": "https://www.bilibili.com/video/BV1vy4y1j7oV/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-24",
+      "bvid": "BV1qL411H7U8",
+      "title": "卡片结构试验，基于个人主页",
+      "url": "https://www.bilibili.com/video/BV1qL411H7U8/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-24",
+      "bvid": "BV1Do4y1D7wJ",
+      "title": "[原神] 浮游生物派蒙：谁是「会飞的神秘宠物」啊！！",
+      "url": "https://www.bilibili.com/video/BV1Do4y1D7wJ/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-23",
+      "bvid": "BV1N44y1m7q4",
+      "title": "[原神] 来自派蒙的凝视(笑而不语)",
+      "url": "https://www.bilibili.com/video/BV1N44y1m7q4/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-23",
+      "bvid": "BV1p64y1t7AN",
+      "title": "［原神] 宫霄与花烟的放逆",
+      "url": "https://www.bilibili.com/video/BV1p64y1t7AN/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-22",
+      "bvid": "BV18q4y1H7M7",
+      "title": "从“腾讯救援文档”和 Google Wave 的技术形态和使用场景想到...",
+      "url": "https://www.bilibili.com/video/BV18q4y1H7M7/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-22",
+      "bvid": "BV16v411n7oK",
+      "title": "函数式编程交流会2021 刘长生 “2-Category”（四十分钟片段）",
+      "url": "https://www.bilibili.com/video/BV16v411n7oK/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-22",
+      "bvid": "BV1Q54y1E72M",
+      "title": "派蒙：天上飞的，地下跑的，水里游的，土里埋的... 面面俱到",
+      "url": "https://www.bilibili.com/video/BV1Q54y1E72M/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-21",
+      "bvid": "BV1nf4y157bU",
+      "title": "PureScript 入坑介绍",
+      "url": "https://www.bilibili.com/video/BV1nf4y157bU/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-21",
+      "bvid": "BV1eU4y1n7bJ",
+      "title": "PureScript js 代码和 do notation 相关一些吐槽",
+      "url": "https://www.bilibili.com/video/BV1eU4y1n7bJ/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-21",
+      "bvid": "BV19b4y1k7RG",
+      "title": "[原神]关于莫娜也偷渡稻妻这件事",
+      "url": "https://www.bilibili.com/video/BV19b4y1k7RG/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-21",
+      "bvid": "BV1Yw41197mF",
+      "title": "[原神] 万叶追日",
+      "url": "https://www.bilibili.com/video/BV1Yw41197mF/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-20",
+      "bvid": "BV1vU4y1n7xG",
+      "title": "[原神] 定点跑 1分21秒",
+      "url": "https://www.bilibili.com/video/BV1vU4y1n7xG/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-19",
+      "bvid": "BV1sf4y157yp",
+      "title": "David Turner - Some History of Functional Programming Languages(Lambda Days 2017",
+      "url": "https://www.bilibili.com/video/BV1sf4y157yp/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-19",
+      "bvid": "BV1GX4y1c7bq",
+      "title": "David Turner - Some History of Functional Programming Languages - Code Mesh 2017",
+      "url": "https://www.bilibili.com/video/BV1GX4y1c7bq/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-19",
+      "bvid": "BV1Do4y1D7SL",
+      "title": "Keynote: Why Functional Programming Matters - John Hughes, Mary Sheera",
+      "url": "https://www.bilibili.com/video/BV1Do4y1D7SL/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-18",
+      "bvid": "BV1Qf4y1L7zR",
+      "title": "某个强行理解狭义相对论时空观的尝试...",
+      "url": "https://www.bilibili.com/video/BV1Qf4y1L7zR/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-17",
+      "bvid": "BV11M4y1K7Ak",
+      "title": "\"Turning the database inside out with Apache Samza\" by Martin Kleppmann",
+      "url": "https://www.bilibili.com/video/BV11M4y1K7Ak/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-17",
+      "bvid": "BV1CV411H7oi",
+      "title": "Refactoring a lambda calculus interpreter into a stack machine in Haskell",
+      "url": "https://www.bilibili.com/video/BV1CV411H7oi/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-17",
+      "bvid": "BV1q54y1n7cf",
+      "title": "[原神] “望舒客栈”带逛",
+      "url": "https://www.bilibili.com/video/BV1q54y1n7cf/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-16",
+      "bvid": "BV1Uw411d79p",
+      "title": "Quatrefoil 演示 Lorenz attractor (洛伦茨吸引子)",
+      "url": "https://www.bilibili.com/video/BV1Uw411d79p/",
+      "status": "keep",
+      "category": "attractor",
+      "reason": ""
+    },
+    {
+      "date": "2021-07-16",
+      "bvid": "BV18M4y1K7QC",
+      "title": "【原神】“攀山有力真君”03分23秒上琥牢山",
+      "url": "https://www.bilibili.com/video/BV18M4y1K7QC/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-15",
+      "bvid": "BV1uq4y1W7E4",
+      "title": "calcit-js 开发记录: HUD 报错方案",
+      "url": "https://www.bilibili.com/video/BV1uq4y1W7E4/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-07-14",
+      "bvid": "BV1rV411H7uP",
+      "title": "calcit-js 生成 JavaScript 内部实现细节",
+      "url": "https://www.bilibili.com/video/BV1rV411H7uP/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-07-13",
+      "bvid": "BV1MP4y147Nc",
+      "title": "[原神] 鱼雷，发射！",
+      "url": "https://www.bilibili.com/video/BV1MP4y147Nc/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-12",
+      "bvid": "BV1EL411H7kb",
+      "title": "Github Copilot and React",
+      "url": "https://www.bilibili.com/video/BV1EL411H7kb/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-11",
+      "bvid": "BV11f4y1L7tK",
+      "title": "A History of Clojure by Rich Hickey with QA",
+      "url": "https://www.bilibili.com/video/BV11f4y1L7tK/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-10",
+      "bvid": "BV1av411J7mj",
+      "title": "函数式编程大会2021片段: 什么是\"范畴\" (千里冰封)",
+      "url": "https://www.bilibili.com/video/BV1av411J7mj/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-10",
+      "bvid": "BV1Bf4y1L7PE",
+      "title": "函数式编程大会2021片段: Monad as a Lax 2-Functor (parker_liu)",
+      "url": "https://www.bilibili.com/video/BV1Bf4y1L7PE/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-06",
+      "bvid": "BV1kX4y1w73r",
+      "title": "怎样用 js 造一门编程语言（新手向）",
+      "url": "https://www.bilibili.com/video/BV1kX4y1w73r/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-05",
+      "bvid": "BV1s64y1b7Hn",
+      "title": "[原神] 万叶，你跳一个",
+      "url": "https://www.bilibili.com/video/BV1s64y1b7Hn/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-07-05",
+      "bvid": "BV1if4y1b7cg",
+      "title": "Quatrefoil 开发记录：螺线控制 Hopf 纤维丛，等",
+      "url": "https://www.bilibili.com/video/BV1if4y1b7cg/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2021-07-05",
+      "bvid": "BV15w411Z7ua",
+      "title": "Getting Started with Google Wave",
+      "url": "https://www.bilibili.com/video/BV15w411Z7ua/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-05",
+      "bvid": "BV1RU4y1g7tf",
+      "title": "Waving in Groups",
+      "url": "https://www.bilibili.com/video/BV1RU4y1g7tf/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-03",
+      "bvid": "BV1oV411p7kc",
+      "title": "Stuart Sierra - \"Homoiconicity\" It Is What It Is",
+      "url": "https://www.bilibili.com/video/BV1oV411p7kc/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-02",
+      "bvid": "BV18L411p7x1",
+      "title": "仿 Hopf 纤维丛生成 3D 图形",
+      "url": "https://www.bilibili.com/video/BV18L411p7x1/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2021-07-01",
+      "bvid": "BV1jU4y1V7ND",
+      "title": "OpenAI x Github Copilot Announcement the end of programming",
+      "url": "https://www.bilibili.com/video/BV1jU4y1V7ND/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-07-01",
+      "bvid": "BV1yL411p7pL",
+      "title": "The Truth about Github Copilot  AI Programming First Look",
+      "url": "https://www.bilibili.com/video/BV1yL411p7pL/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-06-30",
+      "bvid": "BV1E64y1Q7sx",
+      "title": "［原神］丘丘人：又来一个欺负我不会游泳的 ╰（‵□′）╯",
+      "url": "https://www.bilibili.com/video/BV1E64y1Q7sx/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-06-30",
+      "bvid": "BV1f64y1t7dE",
+      "title": "围观前端新框架 solidjs",
+      "url": "https://www.bilibili.com/video/BV1f64y1t7dE/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-06-29",
+      "bvid": "BV1aX4y1P7uF",
+      "title": "Lisp but with indentations(英文备份)",
+      "url": "https://www.bilibili.com/video/BV1aX4y1P7uF/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-06-29",
+      "bvid": "BV1Uw411o7A7",
+      "title": "Bret Victor - Drawing Dynamic Visualizations",
+      "url": "https://www.bilibili.com/video/BV1Uw411o7A7/",
+      "status": "keep_adjacent",
+      "category": "adjacent",
+      "reason": "Bret Victor - Drawing Dynamic Visualizations"
+    },
+    {
+      "date": "2021-06-29",
+      "bvid": "BV1dX4y1c78N",
+      "title": "Bret Victor - The Future of Programming",
+      "url": "https://www.bilibili.com/video/BV1dX4y1c78N/",
+      "status": "keep_adjacent",
+      "category": "adjacent",
+      "reason": "Bret Victor - The Future of Programming"
+    },
+    {
+      "date": "2021-06-29",
+      "bvid": "BV1cU4y137zj",
+      "title": "Bret Victor - Inventing on Principle",
+      "url": "https://www.bilibili.com/video/BV1cU4y137zj/",
+      "status": "keep_adjacent",
+      "category": "adjacent",
+      "reason": "Bret Victor - Inventing on Principle"
+    },
+    {
+      "date": "2021-06-29",
+      "bvid": "BV1WX4y1P7Yo",
+      "title": "Bret Victor - Media for Thinking the Unthinkable",
+      "url": "https://www.bilibili.com/video/BV1WX4y1P7Yo/",
+      "status": "keep_adjacent",
+      "category": "adjacent",
+      "reason": "Bret Victor - Media for Thinking the Unthinkable"
+    },
+    {
+      "date": "2021-06-29",
+      "bvid": "BV1Dv411H7hz",
+      "title": "Bret Victor - Seeing Spaces",
+      "url": "https://www.bilibili.com/video/BV1Dv411H7hz/",
+      "status": "keep_adjacent",
+      "category": "adjacent",
+      "reason": "Bret Victor - Seeing Spaces：可视化思考"
+    },
+    {
+      "date": "2021-06-29",
+      "bvid": "BV1fM4y1T73v",
+      "title": "Bret Victor - Stop Drawing Dead Fish",
+      "url": "https://www.bilibili.com/video/BV1fM4y1T73v/",
+      "status": "keep_adjacent",
+      "category": "adjacent",
+      "reason": "Bret Victor - Stop Drawing Dead Fish：可编程媒介方法论"
+    },
+    {
+      "date": "2021-06-27",
+      "bvid": "BV15v411H7JB",
+      "title": "Lisp 怎么就不能用缩进写了？（温和版）",
+      "url": "https://www.bilibili.com/video/BV15v411H7JB/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-06-27",
+      "bvid": "BV1G54y1H7Hh",
+      "title": "缩进语法写 Lisp",
+      "url": "https://www.bilibili.com/video/BV1G54y1H7Hh/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-06-25",
+      "bvid": "BV1ib4y1C7GK",
+      "title": "a visualization of Quaternion Multiplication in Three.js",
+      "url": "https://www.bilibili.com/video/BV1ib4y1C7GK/",
+      "status": "keep",
+      "category": "geometry-math",
+      "reason": ""
+    },
+    {
+      "date": "2021-06-25",
+      "bvid": "BV1Gy4y1M7sf",
+      "title": "Quatrefoil 操作控制讲解",
+      "url": "https://www.bilibili.com/video/BV1Gy4y1M7sf/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2021-06-23",
+      "bvid": "BV1if4y1t7Yq",
+      "title": "四元数乘法可视化（Pad 操作）",
+      "url": "https://www.bilibili.com/video/BV1if4y1t7Yq/",
+      "status": "keep",
+      "category": "geometry-math",
+      "reason": ""
+    },
+    {
+      "date": "2021-06-22",
+      "bvid": "BV1FK4y1g7oH",
+      "title": "Quatrefoil 开发记录：飞（改进操作）",
+      "url": "https://www.bilibili.com/video/BV1FK4y1g7oH/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2021-06-21",
+      "bvid": "BV1CM4y1u7Sc",
+      "title": "Quatrefoil 开发记录：飞",
+      "url": "https://www.bilibili.com/video/BV1CM4y1u7Sc/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2021-06-20",
+      "bvid": "BV1gv411W7eu",
+      "title": "Calcit Editor 使用介绍",
+      "url": "https://www.bilibili.com/video/BV1gv411W7eu/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-06-18",
+      "bvid": "BV1bK4y1u7Qn",
+      "title": "Respo Reel：事件回溯",
+      "url": "https://www.bilibili.com/video/BV1bK4y1u7Qn/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2021-06-17",
+      "bvid": "BV1sV411s7ce",
+      "title": "Respo 演示：项目结构",
+      "url": "https://www.bilibili.com/video/BV1sV411s7ce/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2021-06-17",
+      "bvid": "BV1aq4y1L7DW",
+      "title": "Respo 演示：状态树管理",
+      "url": "https://www.bilibili.com/video/BV1aq4y1L7DW/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2021-06-17",
+      "bvid": "BV1Zy4y1u7wN",
+      "title": "Respo 演示： Hooks 复用方案",
+      "url": "https://www.bilibili.com/video/BV1Zy4y1u7wN/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2021-06-17",
+      "bvid": "BV1wq4y1L7e5",
+      "title": "Respo 演示：优化重复计算",
+      "url": "https://www.bilibili.com/video/BV1wq4y1L7e5/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2021-06-17",
+      "bvid": "BV175411T754",
+      "title": "Respo 前端框架（回顾）",
+      "url": "https://www.bilibili.com/video/BV175411T754/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2021-06-17",
+      "bvid": "BV1Bg411g7TW",
+      "title": "Wayfinder 试玩，一个 generative poet art 相关的网页游戏",
+      "url": "https://www.bilibili.com/video/BV1Bg411g7TW/",
+      "status": "keep_adjacent",
+      "category": "adjacent",
+      "reason": "Wayfinder：generative poet art 网页游戏"
+    },
+    {
+      "date": "2021-06-14",
+      "bvid": "BV1ko4y1y75e",
+      "title": "窗棂（Concept）demo 展示",
+      "url": "https://www.bilibili.com/video/BV1ko4y1y75e/",
+      "status": "keep_adjacent",
+      "category": "adjacent",
+      "reason": "窗棂（Concept）demo 展示"
+    },
+    {
+      "date": "2021-06-12",
+      "bvid": "BV1pV41147CT",
+      "title": "Respo 系列的浏览器内图形框架梳理",
+      "url": "https://www.bilibili.com/video/BV1pV41147CT/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2021-06-11",
+      "bvid": "BV1Jo4y1y7ov",
+      "title": "Calcit methods 开发记录0611：模拟面向对象",
+      "url": "https://www.bilibili.com/video/BV1Jo4y1y7ov/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-06-08",
+      "bvid": "BV1L44y1B7Bd",
+      "title": "Quamolit 开发记录，函数式重构初步，0608",
+      "url": "https://www.bilibili.com/video/BV1L44y1B7Bd/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-06-07",
+      "bvid": "BV1NB4y1M7P2",
+      "title": "［原神］骗骗花×  对空宝具✓",
+      "url": "https://www.bilibili.com/video/BV1NB4y1M7P2/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-06-06",
+      "bvid": "BV1u5411M744",
+      "title": "如果，语音消息可以看见？",
+      "url": "https://www.bilibili.com/video/BV1u5411M744/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-06-02",
+      "bvid": "BV1g64y1R7RW",
+      "title": "Calcit IR 相关内容梳理",
+      "url": "https://www.bilibili.com/video/BV1g64y1R7RW/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-06-01",
+      "bvid": "BV1d44y1z71g",
+      "title": "如何运行 calcit-js  项目的一个演示",
+      "url": "https://www.bilibili.com/video/BV1d44y1z71g/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-05-30",
+      "bvid": "BV1Ky4y137g4",
+      "title": "Cirru 语法介绍",
+      "url": "https://www.bilibili.com/video/BV1Ky4y137g4/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-05-30",
+      "bvid": "BV1zo4y117Vk",
+      "title": "开发记录 paste sharing 页面",
+      "url": "https://www.bilibili.com/video/BV1zo4y117Vk/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-05-29",
+      "bvid": "BV12K4y1G7KW",
+      "title": "空中进壶",
+      "url": "https://www.bilibili.com/video/BV12K4y1G7KW/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-05-28",
+      "bvid": "BV1kN411Z7vR",
+      "title": "Quatrefoil 项目阶段回顾（21-05）",
+      "url": "https://www.bilibili.com/video/BV1kN411Z7vR/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2021-05-26",
+      "bvid": "BV1Ky4y137cv",
+      "title": "Calcit 当中关于 polymorphism(多态)用法的解释",
+      "url": "https://www.bilibili.com/video/BV1Ky4y137cv/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-05-26",
+      "bvid": "BV19V411j7Nt",
+      "title": "MVC 视角下的前端路由, 以及 ts 类型增强",
+      "url": "https://www.bilibili.com/video/BV19V411j7Nt/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-05-26",
+      "bvid": "BV1yQ4y1R7jh",
+      "title": "原神风行迷踪留影",
+      "url": "https://www.bilibili.com/video/BV1yQ4y1R7jh/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-05-26",
+      "bvid": "BV1KB4y1u7Rw",
+      "title": "HCL 颜色值的一个演示，亮度稳定哦",
+      "url": "https://www.bilibili.com/video/BV1KB4y1u7Rw/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-05-23",
+      "bvid": "BV1f44y167Ym",
+      "title": "一个 Lisp 用户怎么写 Vue 程序",
+      "url": "https://www.bilibili.com/video/BV1f44y167Ym/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-05-21",
+      "bvid": "BV1ry4y1W7VW",
+      "title": "Calcit 开发记录: bundle-calcit \b命令",
+      "url": "https://www.bilibili.com/video/BV1ry4y1W7VW/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-05-19",
+      "bvid": "BV1Jv411L7Tw",
+      "title": "Quatrefoil 开发记录: 支持 rotation",
+      "url": "https://www.bilibili.com/video/BV1Jv411L7Tw/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2021-05-17",
+      "bvid": "BV1nh411v7ba",
+      "title": "calcit-paint 开发记录:事件处理, lyon 图形渲染",
+      "url": "https://www.bilibili.com/video/BV1nh411v7ba/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-05-14",
+      "bvid": "BV1YQ4y1o7ga",
+      "title": "three.js 演示四元数乘法旋转原理（旧视频，建议看改进 Pad 演示版本）",
+      "url": "https://www.bilibili.com/video/BV1YQ4y1o7ga/",
+      "status": "keep",
+      "category": "geometry-math",
+      "reason": ""
+    },
+    {
+      "date": "2021-05-10",
+      "bvid": "BV1w64y1m7E7",
+      "title": "Calcit Paint 开发记录:图形界面初始化",
+      "url": "https://www.bilibili.com/video/BV1w64y1m7E7/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-05-04",
+      "bvid": "BV12A41137ks",
+      "title": "Quatrefoil 开发记录: 快捷键移动(优化后)",
+      "url": "https://www.bilibili.com/video/BV12A41137ks/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2021-05-03",
+      "bvid": "BV1u541137ii",
+      "title": "Quatrefoil 开发记录: 快捷键移动",
+      "url": "https://www.bilibili.com/video/BV1u541137ii/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2021-05-02",
+      "bvid": "BV1NV411n7qj",
+      "title": "Calcit Error Viewer 功能演示",
+      "url": "https://www.bilibili.com/video/BV1NV411n7qj/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-04-29",
+      "bvid": "BV1FV411n73u",
+      "title": "calcit_runner 开发阶段记录: Rust 重构完成",
+      "url": "https://www.bilibili.com/video/BV1FV411n73u/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-04-14",
+      "bvid": "BV1fX4y1g7mG",
+      "title": "pure-run 解释器开发记录",
+      "url": "https://www.bilibili.com/video/BV1fX4y1g7mG/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2021-03-27",
+      "bvid": "BV1xN411X7zh",
+      "title": "生命游戏变种的玩法的一个工具(life-patterns)",
+      "url": "https://www.bilibili.com/video/BV1xN411X7zh/",
+      "status": "keep",
+      "category": "cellular-rule",
+      "reason": ""
+    },
+    {
+      "date": "2021-03-17",
+      "bvid": "BV1of4y1s7ER",
+      "title": "calcit-js cumulo workflow 前后端代码热替换过程解释",
+      "url": "https://www.bilibili.com/video/BV1of4y1s7ER/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-03-03",
+      "bvid": "BV1iy4y177Er",
+      "title": "calcit-js 阶段回顾(2021-02)",
+      "url": "https://www.bilibili.com/video/BV1iy4y177Er/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-02-09",
+      "bvid": "BV1b54y1W7rR",
+      "title": "(原神) 谁家锅巴落我这了？",
+      "url": "https://www.bilibili.com/video/BV1b54y1W7rR/",
+      "status": "exclude",
+      "category": "genshin",
+      "reason": "原神内容"
+    },
+    {
+      "date": "2021-01-22",
+      "bvid": "BV1Ht4y167Fg",
+      "title": "calcit-js 开发记录(21-01-22) 关于 ternary-tree.ts 重构",
+      "url": "https://www.bilibili.com/video/BV1Ht4y167Fg/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-01-11",
+      "bvid": "BV1cK4y1W7dZ",
+      "title": "calcit-runner 阶段记录介绍(2021-01)",
+      "url": "https://www.bilibili.com/video/BV1cK4y1W7dZ/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2021-01-11",
+      "bvid": "BV1H5411n7su",
+      "title": "calcit-js 阶段介绍(2021-01)",
+      "url": "https://www.bilibili.com/video/BV1H5411n7su/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2020-12-18",
+      "bvid": "BV1pX4y1u7j6",
+      "title": "双平衡三进制的图形演示补充",
+      "url": "https://www.bilibili.com/video/BV1pX4y1u7j6/",
+      "status": "keep",
+      "category": "fractal",
+      "reason": ""
+    },
+    {
+      "date": "2020-09-06",
+      "bvid": "BV1Sh411R7ef",
+      "title": "phlox 渲染旋转线条的演示",
+      "url": "https://www.bilibili.com/video/BV1Sh411R7ef/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2020-08-08",
+      "bvid": "BV13a4y1J7Xv",
+      "title": "Calcit Editor 集成 REPL 执行 ClojureScript 的演示",
+      "url": "https://www.bilibili.com/video/BV13a4y1J7Xv/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2020-06-26",
+      "bvid": "BV1Q54y1i7Ho",
+      "title": "Patlepat 项目 demo 展示",
+      "url": "https://www.bilibili.com/video/BV1Q54y1i7Ho/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    },
+    {
+      "date": "2020-06-08",
+      "bvid": "BV1754y1B7YW",
+      "title": "phlox 轨道绘图探索06-09",
+      "url": "https://www.bilibili.com/video/BV1754y1B7YW/",
+      "status": "keep",
+      "category": "framework-demo",
+      "reason": ""
+    },
+    {
+      "date": "2020-05-28",
+      "bvid": "BV1zV411C76P",
+      "title": "Calcit Editor 编辑器介绍, Clojure Lisp 结构化操作工具",
+      "url": "https://www.bilibili.com/video/BV1zV411C76P/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2020-05-24",
+      "bvid": "BV1Kk4y1r7Tp",
+      "title": "Respo/React 当中关于 Pure Render 优势的一些回顾记录",
+      "url": "https://www.bilibili.com/video/BV1Kk4y1r7Tp/",
+      "status": "exclude",
+      "category": "respo",
+      "reason": "Respo 前端框架内容"
+    },
+    {
+      "date": "2020-05-23",
+      "bvid": "BV1ck4y1r7pj",
+      "title": "Calcit Editor 新增的 Picker Mode 功能演示",
+      "url": "https://www.bilibili.com/video/BV1ck4y1r7pj/",
+      "status": "exclude",
+      "category": "calcit",
+      "reason": "Calcit/Calx 语言或编辑器开发记录"
+    },
+    {
+      "date": "2020-05-10",
+      "bvid": "BV1s541147Ca",
+      "title": "Lilac Parser 是怎样解析 JSON 字符串的",
+      "url": "https://www.bilibili.com/video/BV1s541147Ca/",
+      "status": "exclude",
+      "category": "general",
+      "reason": "与图形学/生成式艺术主线关系较弱的通用工程或资料"
+    }
+  ]
+}

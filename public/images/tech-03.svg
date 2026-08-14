@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="WebGPU Compute：Compute Pass 更新 Storage Buffer，Render Pass 读取并画到屏幕">
+  <defs>
+    <marker id="cp-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#706f67"/></marker>
+    <marker id="cp-arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#6d53ff"/></marker>
+  </defs>
+  <text x="40" y="30" font-size="13" font-weight="600" fill="#6d53ff" font-family="PingFang SC,Hiragino Sans GB,sans-serif">WebGPU：GPU 不只“画”，还能“算”</text>
+  <rect x="40" y="56" width="200" height="200" rx="6" fill="#fbfaf4" stroke="#171713" stroke-width="1.5"/>
+  <text x="60" y="82" font-size="13" fill="#171713" font-family="monospace">Compute Pass</text>
+  <text x="60" y="102" font-size="11" fill="#706f67" font-family="PingFang SC,Hiragino Sans GB,sans-serif">WGSL · 并行线程</text>
+  <rect x="60" y="116" width="52" height="36" fill="#d6ff4d" stroke="#171713"/>
+  <rect x="118" y="116" width="52" height="36" fill="#d6ff4d" stroke="#171713"/>
+  <rect x="60" y="158" width="52" height="36" fill="#d6ff4d" stroke="#171713"/>
+  <rect x="118" y="158" width="52" height="36" fill="#d6ff4d" stroke="#171713"/>
+  <text x="60" y="216" font-size="11" fill="#706f67" font-family="PingFang SC,Hiragino Sans GB,sans-serif">更新粒子 / 元胞 / 参数</text>
+  <line x1="240" y1="156" x2="306" y2="156" stroke="#706f67" stroke-width="2" marker-end="url(#cp-arrow)"/>
+  <text x="273" y="142" font-size="10" fill="#706f67" text-anchor="middle" font-family="monospace">写入</text>
+  <rect x="320" y="56" width="180" height="200" rx="6" fill="#fbfaf4" stroke="#171713" stroke-width="1.5"/>
+  <text x="340" y="82" font-size="13" fill="#171713" font-family="monospace">Storage Buffer</text>
+  <text x="340" y="102" font-size="11" fill="#706f67" font-family="PingFang SC,Hiragino Sans GB,sans-serif">状态跨帧留驻 GPU</text>
+  <path d="M 410 64 A 52 52 0 1 1 409 64" fill="none" stroke="#6d53ff" stroke-width="2" marker-end="url(#cp-arrow2)"/>
+  <text x="452" y="58" font-size="10" fill="#6d53ff" font-family="PingFang SC,Hiragino Sans GB,sans-serif">每帧继续演化</text>
+  <text x="340" y="180" font-size="11" fill="#171713" font-family="monospace">[x,y,vel,color,…]</text>
+  <text x="340" y="210" font-size="11" fill="#706f67" font-family="PingFang SC,Hiragino Sans GB,sans-serif">成千上万个状态</text>
+  <line x1="500" y1="156" x2="566" y2="156" stroke="#706f67" stroke-width="2" marker-end="url(#cp-arrow)"/>
+  <text x="533" y="142" font-size="10" fill="#706f67" text-anchor="middle" font-family="monospace">读取</text>
+  <rect x="580" y="56" width="180" height="200" rx="6" fill="#fbfaf4" stroke="#171713" stroke-width="1.5"/>
+  <text x="600" y="82" font-size="13" fill="#171713" font-family="monospace">Render Pass</text>
+  <text x="600" y="102" font-size="11" fill="#706f67" font-family="PingFang SC,Hiragino Sans GB,sans-serif">把状态变成图像</text>
+  <rect x="618" y="120" width="74" height="50" fill="#171713"/>
+  <rect x="624" y="126" width="14" height="14" fill="#d6ff4d"/><rect x="642" y="126" width="14" height="14" fill="#6d53ff"/><rect x="660" y="126" width="14" height="14" fill="#ff6b96"/>
+  <rect x="624" y="144" width="14" height="14" fill="#6d53ff"/><rect x="642" y="144" width="14" height="14" fill="#ff6b96"/><rect x="660" y="144" width="14" height="14" fill="#d6ff4d"/>
+  <text x="600" y="216" font-size="11" fill="#706f67" font-family="PingFang SC,Hiragino Sans GB,sans-serif">画到屏幕</text>
+</svg>

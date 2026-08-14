@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" role="img" aria-label="旋转子与四元数：旋转本身是一个对象，向量被夹在中间 v' = q·v·q*">
+  <defs>
+    <marker id="r2-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#6d53ff"/></marker>
+  </defs>
+  <text x="40" y="30" font-size="13" font-weight="600" fill="#6d53ff" font-family="PingFang SC,Hiragino Sans GB,sans-serif">旋转子 / 四元数 · 旋转本身是一个对象</text>
+  <rect x="40" y="52" width="320" height="58" rx="6" fill="#fbfaf4" stroke="#171713" stroke-width="1.5"/>
+  <text x="60" y="78" font-size="14" fill="#171713" font-family="monospace">q = cos(θ/2) + sin(θ/2)·n</text>
+  <text x="60" y="98" font-size="11" fill="#706f67" font-family="PingFang SC,Hiragino Sans GB,sans-serif">四元数 / 旋转子：一个对象，四个数，携带旋转</text>
+  <rect x="70" y="150" width="84" height="46" rx="4" fill="#d6ff4d" stroke="#171713"/>
+  <text x="112" y="178" font-size="14" fill="#171713" text-anchor="middle" font-family="monospace">q</text>
+  <text x="166" y="179" font-size="14" fill="#171713" text-anchor="middle" font-family="monospace">·</text>
+  <line x1="185" y1="196" x2="235" y2="140" stroke="#6d53ff" stroke-width="3" marker-end="url(#r2-arrow)"/>
+  <text x="238" y="150" font-size="13" fill="#6d53ff" font-family="monospace">v</text>
+  <text x="256" y="179" font-size="14" fill="#171713" text-anchor="middle" font-family="monospace">·</text>
+  <rect x="276" y="150" width="84" height="46" rx="4" fill="#d6ff4d" stroke="#171713"/>
+  <text x="318" y="178" font-size="14" fill="#171713" text-anchor="middle" font-family="monospace">q*</text>
+  <text x="200" y="236" font-size="15" fill="#171713" text-anchor="middle" font-family="monospace">v' = q · v · q*</text>
+  <text x="200" y="258" font-size="11" fill="#706f67" text-anchor="middle" font-family="PingFang SC,Hiragino Sans GB,sans-serif">向量被“夹”在旋转对象中间（共轭），由对象包裹</text>
+  <circle cx="600" cy="155" r="85" fill="none" stroke="#171713" stroke-width="1.5"/>
+  <circle cx="685" cy="155" r="4.5" fill="#171713"/>
+  <text x="690" y="146" font-size="11" fill="#171713" font-family="monospace">q(0)</text>
+  <circle cx="600" cy="70" r="4.5" fill="#171713"/>
+  <text x="605" y="62" font-size="11" fill="#171713" font-family="monospace">q(1)</text>
+  <circle cx="660" cy="95" r="4.5" fill="#6d53ff"/>
+  <text x="665" y="88" font-size="11" fill="#6d53ff" font-family="monospace">q(t)</text>
+  <path d="M 685 155 A 85 85 0 0 1 600 70" fill="none" stroke="#6d53ff" stroke-width="2"/>
+  <text x="600" y="280" font-size="12" fill="#171713" text-anchor="middle" font-family="PingFang SC,Hiragino Sans GB,sans-serif">SLERP 平滑插值</text>
+  <text x="600" y="300" font-size="11" fill="#706f67" text-anchor="middle" font-family="PingFang SC,Hiragino Sans GB,sans-serif">在单位球面上走弧线，避免抖动与万向节死锁</text>
+</svg>
