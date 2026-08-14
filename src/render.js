@@ -70,7 +70,8 @@ drawMandelbrot();
   if (!pages.length) return;
   const topOf = (el) => el.getBoundingClientRect().top + window.scrollY;
   const currentIndex = () => {
-    const y = window.scrollY + window.innerHeight * 0.3;
+    // 只在视口顶部附近（48px 内）判定“当前页”，避免短内容页把下一页标题误判进来
+    const y = window.scrollY + 48;
     let index = -1;
     pages.forEach((page, i) => {
       if (topOf(page) <= y) index = i;

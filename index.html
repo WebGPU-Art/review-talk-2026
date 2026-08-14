@@ -22,7 +22,44 @@
         </section>
         <section id="contents" class="chapter shell">
           <div class="chapter-grid">
-            <div class="chapter-no">00 / BACKGROUND</div>
+            <div class="chapter-no">00 / SPEAKER</div>
+            <div>
+              <h2>开场：<br>关于讲者</h2>
+              <div class="speaker-card">
+                <a class="speaker-head" href="https://tiye.me/" target="_blank" rel="noreferrer">
+                  <img class="speaker-avatar" src="/images/tiye.jpg" alt="题叶头像" loading="lazy">
+                  <span class="speaker-meta">
+                    <span class="speaker-name">题叶 · Tiye</span>
+                    <span class="speaker-link">tiye.me ↗</span>
+                  </span>
+                </a>
+                <p class="prose">业余兴趣，就是好奇心和探索欲。用 Shader / WebGPU / VR 在屏幕里画数学图案，也写过脚本语言——总想知道每个规则会长成什么样。</p>
+              </div>
+              <h3 class="bg-sub">兴趣项目</h3>
+              <div class="site-ads">
+                <a class="site-card" href="https://webgpu.art/" target="_blank" rel="noreferrer">
+                  <span class="site-domain">webgpu.art</span>
+                  <span class="site-name">WebGPU Art</span>
+                  <span class="site-desc">早年的浏览器实时图案画廊：分形、四元数、牛顿迭代。这个站挺久没维护了。</span>
+                </a>
+                <a class="site-card" href="https://shapeshading.art/" target="_blank" rel="noreferrer">
+                  <span class="site-domain">shapeshading.art</span>
+                  <span class="site-name">形影 ShapeShading</span>
+                  <span class="site-desc">Apple Vision Pro 开源空间实验：吸引子、莫比乌斯变换、光线行进与小游戏。</span>
+                </a>
+                <a class="site-card" href="https://calcit-lang.org/" target="_blank" rel="noreferrer">
+                  <span class="site-domain">calcit-lang.org</span>
+                  <span class="site-name">Calcit</span>
+                  <span class="site-desc">写给人和 AI 的 Lisp：把源码当作可编辑的结构化程序树。</span>
+                </a>
+              </div>
+              <details class="drawer"><summary>开场建议：30 秒</summary><div class="drawer-content">一句话带过「有工作、这是兴趣」，三个项目各一句带过，就进正文。</div></details>
+            </div>
+          </div>
+        </section>
+        <section class="chapter shell">
+          <div class="chapter-grid">
+            <div class="chapter-no">01 / BACKGROUND</div>
             <div>
               <h2>背景：<br>谁在用代码画数学</h2>
               <p class="lead">在进入我的尝试之前，先交代这个领域的生态：Twitter/X 上一直活跃着一批用代码把数学变成精美图案的人，也在不断分享共用的数学技巧。认识这些人、这些手法，会更容易看懂后面每个 demo 在做什么。</p>
@@ -62,7 +99,7 @@
         </section>
         <section class="chapter shell">
           <div class="chapter-grid">
-            <div class="chapter-no">01 / SPACE &amp; MOTION</div>
+            <div class="chapter-no">02 / SPACE &amp; MOTION</div>
             <div>
               <h2>先讲空间：<br>坐标、投影与旋转</h2>
               <p class="lead">在讲任何 Shader、分形或 VR 之前，先建立三个最基本的概念：一个点用什么坐标描述，怎样从三维投影到二维屏幕，又怎样让它旋转和移动。它们是对物体位置建模的共同语言。</p>
@@ -124,7 +161,7 @@
         </section>
         <section class="chapter shell">
           <div class="chapter-grid">
-            <div class="chapter-no">02 / API &amp; RAYMARCH</div>
+            <div class="chapter-no">03 / API &amp; RAYMARCH</div>
             <div>
               <h2>技术地基：<br>图形 API 与 Ray Marching</h2>
               <p class="lead">看 demo 之前，先弄清楚两件事：图形 API 给了我们什么能力，以及 Ray Marching 这个常用手法是怎么工作的。它们是后面所有分形、Shader 与 VR 实验的共同地基。</p>
@@ -183,7 +220,7 @@
         </section>
         <section class="chapter shell">
           <div class="chapter-grid">
-            <div class="chapter-no">03 / MY PATH</div>
+            <div class="chapter-no">04 / MY PATH</div>
             <div>
               <h2>我的尝试：<br>从工具到世界</h2>
               <p class="lead">这不是一条从“不会图形学”到“掌握图形学”的直线，而是一连串对反馈速度的追问：能不能更快看见？能不能更容易改变？能不能让系统自己长出下一步？</p>
@@ -202,7 +239,7 @@
         </section>
         <section class="chapter shell">
           <div class="chapter-grid">
-            <div class="chapter-no">04 / FRICTION</div>
+            <div class="chapter-no">05 / FRICTION</div>
             <div>
               <h2>真正费力的部分：<br>调试、数学与状态</h2>
               <p class="lead">这些 demo 看上去像一段段“效果”，但开发过程里最耗时间的往往不是写出第一个画面，而是让它可解释、可控制、可持续地运行。把困难说出来，才自然引出 AI Coding 可以帮到哪里、又不能替代什么。</p>
@@ -248,7 +285,7 @@
         </section>
         <section class="chapter shell">
           <div class="chapter-grid">
-            <div class="chapter-no">05 / AI CODING</div>
+            <div class="chapter-no">06 / AI CODING</div>
             <div>
               <h2>AI Coding：<br>把想法变成实验</h2>
               <p class="lead">AI Coding 最适合生成式艺术的地方，不是替我决定作品长什么样，而是把“我想试一个假设”到“我看见它运行”的距离缩短。</p>
@@ -268,7 +305,7 @@
         </section>
         <section class="chapter shell">
           <div class="chapter-grid">
-            <div class="chapter-no">06 / FUTURE</div>
+            <div class="chapter-no">07 / FUTURE</div>
             <div>
               <h2>未来的想象：<br>作品是一个入口</h2>
               <p class="lead">未来的生成式艺术可能不再以“最终图片”结束。它会更像一个可以进入的规则空间：你可以改变参数、加入动作，甚至让另一个 agent 继续修改它。</p>
@@ -289,7 +326,7 @@
         </section>
         <section class="chapter shell">
           <div class="chapter-grid">
-            <div class="chapter-no">07 / BEYOND</div>
+            <div class="chapter-no">08 / BEYOND</div>
             <div>
               <h2>不止代码：<br>其他的生成艺术工具</h2>
               <p class="lead">今天这一路都是从“写 Shader、写规则”出发的，但这远不是生成式艺术的全貌。还有一大批不写传统代码的工具，靠节点、参数与 AI 也能生成精美作品。它们在我今天分享的范围之外，却值得被知道。</p>
