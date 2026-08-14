@@ -63,3 +63,25 @@ function drawMandelbrot() {
 }
 
 drawMandelbrot();
+
+// Space / Shift+Space：按“标题”一个个跳到每个小节页，标题对齐到顶部
+(function setupPageKeys() {
+  const pages = Array.from(document.querySelectorAll('h2, h3.bg-sub, .rot-block h4, .demo-title'));
+  if (!pages.length) return;
+  const topOf = (el) => el.getBoundingClientRect().top + window.scrollY;
+  const currentIndex = () => {
+    const y = window.scrollY + window.innerHeight * 0.3;
+    let index = -1;
+    pages.forEach((page, i) => {
+      if (topOf(page) <= y) index = i;
+    });
+    return index;
+  };
+  window.addEventListener('keydown', (event) => {
+    if (event.code !== 'Space') return;
+    event.preventDefault();
+    const index = currentIndex();
+    const target = pages[event.shiftKey ? index - 1 : index + 1];
+    if (target) window.scrollTo({ top: topOf(target), behavior: 'smooth' });
+  });
+})();
