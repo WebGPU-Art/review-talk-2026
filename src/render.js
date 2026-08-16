@@ -8,7 +8,8 @@ function videoFrame(demo, number) {
   const code = demo.codeUrl ? ` · <a href="${demo.codeUrl}">代码变更</a>` : '';
   const live = demo.demoUrl ? ` · <a href="${demo.demoUrl}">在线 demo</a>` : '';
   const playerUrl = `https://player.bilibili.com/player.html?bvid=${demo.bvid}&page=1&high_quality=1&danmaku=0&autoplay=0&mute=1`;
-  return `<div class="video-shell"><div class="video-controls"><span>点击播放器中的播放键开始</span><a href="${videoUrl(demo.bvid)}" target="_blank" rel="noreferrer">在 B 站打开 ↗</a></div><div class="video"><iframe src="${playerUrl}" title="${demo.title}" allowfullscreen loading="lazy"></iframe></div></div><p class="video-note">Demo ${String(number).padStart(2, '0')} · ${demo.short} · ${demo.year}${code}${live}</p>`;
+  const promptHtml = demo.prompt ? `<p class="demo-prompt"><span>实现提示</span>${demo.prompt}<em> · 只说明用什么技术，不是成品提示词</em></p>` : '';
+  return `<div class="video-shell"><div class="video-controls"><span>点击播放器中的播放键开始</span><a href="${videoUrl(demo.bvid)}" target="_blank" rel="noreferrer">在 B 站打开 ↗</a></div><div class="video"><iframe src="${playerUrl}" title="${demo.title}" allowfullscreen loading="lazy"></iframe></div></div><p class="video-note">Demo ${String(number).padStart(2, '0')} · ${demo.short} · ${demo.year}${code}${live}</p>${promptHtml}`;
 }
 
 function stageBlock(stage, startIndex) {

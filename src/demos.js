@@ -12,8 +12,8 @@ export const stages = [
     techImage: '/images/tech-01.svg',
     techCaption: '场景图与绘制状态：创作者描述对象树（Scene → Camera / Light / Mesh），框架把它编译成 GPU 的 draw call 与 uniform。',
     demos: [
-      { bvid: 'BV1Uw411d79p', title: 'Quatrefoil 演示 Lorenz attractor', short: 'Quatrefoil：用框架画洛伦茨吸引子', year: 2021 },
-      { bvid: 'BV1qq4y1o7uK', title: '仿 Hyperbolic Helicoid 的美丽图形', short: '仿 Hyperbolic Helicoid / 图案', year: 2021 },
+      { bvid: 'BV1Uw411d79p', title: 'Quatrefoil 演示 Lorenz attractor', short: 'Quatrefoil：用框架画洛伦茨吸引子', year: 2021, prompt: '用 Three.js 建点阵几何，每帧按 Lorenz 方程积分更新粒子位置，画成吸引子轨迹。' },
+      { bvid: 'BV1qq4y1o7uK', title: '仿 Hyperbolic Helicoid 的美丽图形', short: '仿 Hyperbolic Helicoid / 图案', year: 2021, prompt: '用 Three.js 生成参数曲面网格，沿曲率方向堆叠旋转，做出双曲螺旋面结构。' },
     ],
     keywords: [
       { label: 'Three.js', href: 'https://www.google.com/search?q=Three.js' },
@@ -38,8 +38,8 @@ export const stages = [
     techImage: '/images/tech-02.svg',
     techCaption: 'Ray Marching / SDF：沿视线以“到最近表面的距离”为步长前进，越靠近步长越小，直到命中表面。',
     demos: [
-      { bvid: 'BV1XY4y1G7yK', title: 'Shader 实现万花筒', short: 'Shader 万花筒 / 对称图案', year: 2022 },
-      { bvid: 'BV1Ug4y1P7Dy', title: '四元数分形，空中楼阁图案，4K 重制', short: '四元数分形 / 空间迭代', year: 2023 },
+      { bvid: 'BV1XY4y1G7yK', title: 'Shader 实现万花筒', short: 'Shader 万花筒 / 对称图案', year: 2022, prompt: '用 GLSL 片元着色器，把 uv 按角度与极径折叠、旋转、镜像，得到万花筒对称图案。' },
+      { bvid: 'BV1ZciGe7EZw', title: '牛顿分形 z^5*sin(z)-1 素材', short: '牛顿分形 / 迭代求根', year: 2024, demoUrl: 'https://webgpu.art/soluble/?tab=newton', prompt: '用片元着色器对 p(z)=z^5·sin(z)-1 做牛顿迭代求根，按收敛到的根给像素染色。' },
     ],
     keywords: [
       { label: 'Shader', href: 'https://en.wikipedia.org/wiki/Shader' },
@@ -64,9 +64,9 @@ export const stages = [
     techImage: '/images/tech-03.svg',
     techCaption: 'WebGPU Compute：Compute Pass 并行更新 Storage Buffer 中的状态，状态跨帧留驻 GPU；Render Pass 读取它并画到屏幕。',
     demos: [
-      { bvid: 'BV1ck4y1H7NH', title: 'Lorenz 奇异吸引子图案', short: 'Lorenz 吸引子 / 粒子轨迹', year: 2023 },
-      { bvid: 'BV1Ew411W7Ct', title: '粒子球壳内喷泉碰撞试验', short: '粒子碰撞 / 球壳喷泉', year: 2023, demoUrl: 'https://webgpu.art/soluble/' },
-      { bvid: 'BV1cgy7YKEED', title: '元胞菌子机（含闪烁画面）', short: '元胞自动机 / 菌丝生长', year: 2024, demoUrl: 'https://webgpu.art/fungi' },
+      { bvid: 'BV1ck4y1H7NH', title: 'Lorenz 奇异吸引子图案', short: 'Lorenz 吸引子 / 粒子轨迹', year: 2023, prompt: '用 WebGPU Compute 让每个线程更新一个粒子的 Lorenz 方程状态，storage buffer 存位置，Render Pass 画点。' },
+      { bvid: 'BV1Ew411W7Ct', title: '粒子球壳内喷泉碰撞试验', short: '粒子碰撞 / 球壳喷泉', year: 2023, demoUrl: 'https://webgpu.art/soluble/', prompt: '用 WebGPU Compute 做粒子速度更新与球壳碰撞约束，每帧更新并绘制粒子。' },
+      { bvid: 'BV1cgy7YKEED', title: '元胞菌子机（含闪烁画面）', short: '元胞自动机 / 菌丝生长', year: 2024, demoUrl: 'https://webgpu.art/fungi', prompt: '用 Compute Shader 跑元胞/扩散规则更新菌丝状态，把结果作为粒子或纹理渲染。' },
     ],
     keywords: [
       { label: 'WebGPU', href: 'https://www.google.com/search?q=WebGPU' },
@@ -91,9 +91,9 @@ export const stages = [
     techImage: '/images/tech-04.svg',
     techCaption: '输入管线：摇杆轴值 → 死区 / 速度曲线 → Δt 积分 → 四元数相机 → view matrix，每帧把输入变成连续的视角。',
     demos: [
-      { bvid: 'BV1Kz421Q7FT', title: '手柄操作 3D 视野功能演示', short: '手柄输入 / 3D 视野', year: 2024, demoUrl: 'https://webgpu.art/protea/?tabs=lamps&gamepad=true&mode=dev&threshold=0.2&interval=8' },
-      { bvid: 'BV1TW421c7bE', title: 'Protea 孔明灯飞行效果', short: '孔明灯 / 手柄控制飞行', year: 2024, demoUrl: 'https://webgpu.art/protea/?hide-tabs=true&tab=lamps&gamepad=true&mode=dev&threshold=0.2&interval=8' },
-      { bvid: 'BV1Ze41197Ar', title: '十万以内素数转换路径 3D 图形', short: '素数路径 / 3D 可视化', year: 2023 },
+      { bvid: 'BV1Kz421Q7FT', title: '手柄操作 3D 视野功能演示', short: '手柄输入 / 3D 视野', year: 2024, demoUrl: 'https://webgpu.art/protea/?tabs=lamps&gamepad=true&mode=dev&threshold=0.2&interval=8', prompt: '用 Gamepad API 读摇杆轴值，经死区与曲线映射成角速度，四元数更新相机并设 view matrix。' },
+      { bvid: 'BV1TW421c7bE', title: 'Protea 孔明灯飞行效果', short: '孔明灯 / 手柄控制飞行', year: 2024, demoUrl: 'https://webgpu.art/protea/?hide-tabs=true&tab=lamps&gamepad=true&mode=dev&threshold=0.2&interval=8', prompt: '用四元数相机 + 手柄输入控制飞行视角，粒子模拟孔明灯随视角连续漂浮。' },
+      { bvid: 'BV1Ze41197Ar', title: '十万以内素数转换路径 3D 图形', short: '素数路径 / 3D 可视化', year: 2023, prompt: '把素数按转换规则映射成 3D 坐标，用点/线连成路径，相机可旋转观察。' },
     ],
     keywords: [
       { label: 'Gamepad API', href: 'https://www.google.com/search?q=Gamepad+API+MDN' },
@@ -111,19 +111,19 @@ export const stages = [
     title: '在 VR 里继续实验：让生成式空间成为可进入的世界',
     intro: 'VR 让生成式艺术不再只是一张面向屏幕的图。头显追踪、双眼视图与实时性能共同把“观察规则”变成“置身规则”。Ray Marching 的图案和高维几何的投影，在这里都要重新面对尺度、延迟、舒适度与身体直觉。',
     plain: '同一个分形在屏幕上是图案，在头显里可能像一座空间。身体的轻微移动会让你重新理解它的深度、大小和危险感。',
-    technical: 'XR 运行时每帧提供 headset pose，并为左右眼分别渲染视图。立体视觉依赖双眼投影与低延迟；Ray Marching 又受步数和分辨率约束。性能、motion-to-photon 延迟和相机运动策略会直接影响舒适度。',
+    technical: 'visionOS 运行时每帧提供 head pose，并为左右眼分别渲染视图。立体视觉依赖双眼投影与低延迟；Ray Marching 又受步数和分辨率约束。性能、motion-to-photon 延迟和相机运动策略会直接影响舒适度。',
     techTitle: '立体视觉与实时预算：让规则可进入',
-    tech: 'XR 运行时每帧给出 headset pose，并为左右眼分别渲染两张视图；立体视觉来自双眼投影的差异，头部追踪把身体移动映射进场景。Ray Marching 在 VR 里要重新计算步数、分辨率与延迟预算——motion-to-photon 延迟和相机运动策略直接决定舒适度。',
+    tech: 'visionOS 运行时每帧给出 head pose，并为左右眼分别渲染两张视图；立体视觉来自双眼投影的差异，头部追踪把身体移动映射进场景。Ray Marching 在 VR 里要重新计算步数、分辨率与延迟预算——motion-to-photon 延迟和相机运动策略直接决定舒适度。',
     advance: '相比“手柄控制视角”，这一类方案新增的是「身体在场」：头部追踪、双眼视差与真实移动，让观众置身规则之中；同一个分形从屏幕图案变成可以走近、绕行、体会尺度的空间。',
     techImage: '/images/tech-05.svg',
     techCaption: 'VR 立体视觉：左右眼各有一套 view / projection，头部追踪（head pose）驱动双视图，形成可进入的深度。',
     demos: [
-      { bvid: 'BV1htGH62EiV', title: 'VR RayMarching 更多图案', short: 'VR Ray Marching / 视差', year: 2026, codeUrl: 'https://github.com/ShapeShading/vr-dive/tree/greddysnake' },
-      { bvid: 'BV1KdReBLEpj', title: 'Ray Marching 大法好！', short: 'Ray Marching / SDF 原理', year: 2026, codeUrl: 'https://github.com/Triadica/vr-dive/tree/greddysnake' },
-      { bvid: 'BV1khQMBRE3u', title: 'VR 看正多胞体球极投影', short: 'VR / 高维几何投影', year: 2026 },
+      { bvid: 'BV1htGH62EiV', title: 'VR RayMarching 更多图案', short: 'VR Ray Marching / 视差', year: 2026, codeUrl: 'https://github.com/ShapeShading/vr-dive/tree/greddysnake', prompt: '用 visionOS 应用渲染：在 Swift / Metal 里对左右眼各跑一次 SDF Ray Marching，视角随头部追踪。' },
+      { bvid: 'BV1KdReBLEpj', title: 'Ray Marching 大法好！', short: 'Ray Marching / SDF 原理', year: 2026, codeUrl: 'https://github.com/Triadica/vr-dive/tree/greddysnake', prompt: '用 SDF 沿视线做 sphere tracing 加简单光照，在 visionOS 渲染管线里实时绘制。' },
+      { bvid: 'BV1khQMBRE3u', title: 'VR 看正多胞体球极投影', short: 'VR / 高维几何投影', year: 2026, prompt: '把高维多胞体顶点做球极投影映射到 3D，在 visionOS 里用点/线渲染，视角随头部追踪。' },
     ],
     keywords: [
-      { label: 'WebXR', href: 'https://www.google.com/search?q=WebXR+Device+API' },
+      { label: 'visionOS', href: 'https://developer.apple.com/visionos/' },
       { label: 'Stereoscopy', href: 'https://en.wikipedia.org/wiki/Stereoscopy' },
       { label: 'Head tracking', href: 'https://www.google.com/search?q=VR+head+tracking' },
       { label: 'Motion-to-photon', href: 'https://www.google.com/search?q=motion-to-photon+latency' },
